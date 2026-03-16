@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "705f301636f1c52d",
+        "id": "3cb53c97e7548025",
         "type": "tabs",
         "children": [
           {
-            "id": "8720df6d9467be67",
+            "id": "49edb7307e9f5586",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -184,7 +184,7 @@
       "bases:Create new base": false
     }
   },
-  "active": "8720df6d9467be67",
+  "active": "49edb7307e9f5586",
   "lastOpenFiles": [
     "LIFESTYLE/Wenn es GOTT gibt, ....pdf",
     "LIFESTYLE/Wenn es GOTT gibt, ....md",
