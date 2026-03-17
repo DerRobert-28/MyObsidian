@@ -69,6 +69,9 @@ tags:
 		Die n&auml;chste Generation ist unsere Zukunft.
 	</li>
 	<li>
+		Kinder und Jugendliche geh&ouml;ren dem <b>HERRN</b>.
+	</li>
+	<li>
 		Wir m&uuml;ssen Kinder lieben!
 	</li>
 	<li>
@@ -93,7 +96,7 @@ tags:
 	</li>
 </ul>
 
-<h1>Kinder brauchen Schutz, denn ...</h1>
+<h1>Warum brauchen Kinder Schutz?</h1>
 <ul>
 	<li>
 		Der Widersacher hasst Kinder,
