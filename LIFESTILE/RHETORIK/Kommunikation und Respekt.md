@@ -103,7 +103,10 @@ tags:
 	</li>
 	<li>
 		Im Gespr&auml;ch konkuriere ich nicht.
-		Im Gespr&auml;ch bitte ich nicht.
+		<br>
+		Im Gespr&auml;ch bitte ich nur aus H&ouml;flichkeit und Respekt
+		- jedoch nicht aus Unsicherheit und Unterw&uuml;rfigkeit.
+		<br>
 		Im Gespr&auml;ch bin ich einfach da.
 		<br>
 		Respekt ist keine Technik,
@@ -170,6 +173,7 @@ tags:
 	<li>
 		Ich setze Grenzen ohne H&auml;rte.
 		Denn Grenzen werden eher respektiert,
+		<br>
 		wenn man sie klar und deutlich,
 		aber auch ruhig setzt,
 		anstatt dass man sie laut herausschreit.
@@ -180,7 +184,7 @@ tags:
 		und halte Blickkontakt.
 	</li>
 	<li>
-		Ich verzichte auf
+		Ich vermeide
 		- meist unn&ouml;tige
 		- Entschuldigungen und Rechtfertigungen.
 		<br>
@@ -188,7 +192,18 @@ tags:
 		wenn ich tats&auml;chlich einen Fehler gemacht habe.
 	</li>
 	<li>
-		Ich verzichte auf folgende,
+		Ich wiederhole meine Grenzen maximal ein- oder zweimal,
+		je nach Wichtigkeit.
+		<br>
+		Wenn es nicht schwerwiegend ist,
+		oder schwer verst&auml;ndlich,
+		dann ausnahmsweise auch dreimal.
+		<br>
+		Wenn Gespr&auml;che jedoch dauerhaft respektlos sind,
+		beende ich sie.
+	</li>
+	<li>
+		Ich vermeide folgende,
 		relativierende,
 		unsicher wirkende Einleitungen,
 		Formen,
@@ -324,16 +339,21 @@ tags:
 				<br>
 				Er erzeugt zwar Aufmerksamkeit,
 				hat aber tats&auml;chlich eher Unrecht,
-				und zeugt von mangelndem Respekt.
+				<br>
+				oder zeigt zumindest fehlende Klarheit oder Kontrolle,
+				<br>
+				und es zeugt von mangelndem Respekt.
 			</li>
 			<li>
 				Wer ruhig und gelassen bleibt,
 				und selbst Angriffe und Unterbrechungen nicht pers&ouml;nlich nimmt,
-				hat tendenziell eher Recht,
 				<br>
-				und zeigt Respekt dem anderen Gegen&uuml;ber.
-				Denn wer im Recht ist,
-				braucht nicht laut werden.
+				wirkt &uuml;berzeugender,
+				wird eher ernst genommen und zeigt Respekt dem anderen Gegen&uuml;ber.
+				<br>
+				Und wer im Recht ist,
+				bzw. wer Recht hat,
+				braucht auch nicht laut werden.
 			</li>
 		</ol>
 	</li>
