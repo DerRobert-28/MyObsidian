@@ -2,15 +2,11 @@
 created: 20.03.2026 13:38
 tags:
 - application
-- applications
 - apply
 - bewerben
 - bewerbung
-- bewerbungen
-- bewerbungs
 - default
 - job
-- jobs
 - ref
 - reference
 - referenz
@@ -37,28 +33,40 @@ tags:
 	nach mehreren Monaten intensiver Jobsuche bewerbe ich mich bei Ihnen,
 	<br>
 	weil die ausgeschriebene Position gut zu meinen bisherigen Erfahrungen als
-	<b>Fachinformatiker</b>
+	<b>
+		Fachinformatiker
+	</b>
 	passt
 	<br>
 	und ich meine
-	<b>fundierten IT-Kenntnisse</b>
+	<b>
+		fundierten IT-Kenntnisse
+	</b>
 	aus
-	<b>13 Jahren Berufserfahrung</b>
+	<b>
+		13 Jahren Berufserfahrung
+	</b>
 	bei Ihnen gezielt einbringen kann.
 	<br>
 	&nbsp;
 	<br>
 	Diese beinhalten neben diversen
-	<b>Markup- und Programmiersprachen</b>
-	(C#,
-	HTML,
-	Java,
-	JavaScript,
-	<br>
-	TypeScript,
-	usw.)
+	<b>
+		Markup- und Programmiersprachen
+	</b>
+	<i>
+		(C#,
+		HTML,
+		Java,
+		JavaScript,
+		<br>
+		TypeScript,
+		usw.)
+	</i>
 	auch
-	<b>g&auml;ngige Anwendungen</b>
+	<b>
+		g&auml;ngige Anwendungen
+	</b>
 	wie bspw. Git/GitHub,
 	MS-Office
 	und
@@ -78,7 +86,9 @@ tags:
 	&nbsp;
 	<br>
 	Gerne erl&auml;utere ich Ihnen in einem
-	<b>pers&ouml;nlichen Gespr&auml;ch</b>,
+	<b>
+		pers&ouml;nlichen Gespr&auml;ch
+	</b>,
 	wie ich meine F&auml;higkeiten bei Ihnen einbringen kann.
 	<br>
 	Meine Bewerbungsunterlagen finden Sie anbei im Anhang.
