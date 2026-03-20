@@ -26,7 +26,7 @@ tags:
 - zusammen
 ---
 # &quot;Schach&quot; in Excel
-[![Schach](../FILES/Excel-Schach.png)](../FILES/Excel-Schach.xlsx)
+[![Schach](/SYSTEM/FILES/Excel-Schach.png)](/SYSTEM/FILES/Excel-Schach.xlsx)
 
 # &quot;Stadt, Land, Fluss&quot; in Excel
-[![Stadt, Land, Fluss](../FILES/Excel-StadtLandFluss.png)](../FILES/Excel-StadtLandFluss.xlsx)
+[![Stadt, Land, Fluss](/SYSTEM/FILES/Excel-StadtLandFluss.png)](/SYSTEM/FILES/Excel-StadtLandFluss.xlsx)

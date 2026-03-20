@@ -15,8 +15,8 @@ tags:
 - vorlage
 ---
 # Jetzt bewerben ...
-- [[../FILES/Bewerbungsvorlage.docx|... mit gesondertem Anschreiben]]
-- [[../FILES/Bewerbungsvorlage.eml|... per E-Mail]]
+- [[/SYSTEM/FILES/Bewerbungsvorlage.docx|... mit gesondertem Anschreiben]]
+- [[/SYSTEM/FILES/Bewerbungsvorlage.eml|... per E-Mail]]
 
 <h1>BETREFF: Bewerbung als ____ (Ref.-Nr.: ____)</h1>
 <p style="font-family: Arial; font-size: 14pt;">

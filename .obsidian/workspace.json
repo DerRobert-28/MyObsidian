@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "f650ced97ee13b67",
+        "id": "43b3a4fd71fc72e4",
         "type": "tabs",
         "children": [
           {
-            "id": "08f83eae01817adc",
+            "id": "d321fd236fc792bc",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "SYSTEM/INBOX/Rhett & Link.md",
+                "file": "SYSTEM/INBOX/Bewerbungsvorlage.md",
                 "mode": "preview",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "Rhett & Link"
+              "title": "Bewerbungsvorlage"
             }
           }
         ]
@@ -184,33 +184,39 @@
       "bases:Create new base": false
     }
   },
-  "active": "08f83eae01817adc",
+  "active": "d321fd236fc792bc",
   "lastOpenFiles": [
+    "SYSTEM/INBOX/Excel-Spiele.md",
+    "SYSTEM/FILES/~$Excel-StadtLandFluss.xlsx",
+    "SYSTEM/FILES/~$Excel-Schach.xlsx",
+    "SYSTEM/INBOX/Bewerbungsvorlage.md",
+    "LIFESTILE/CHRISTLICH/Wenn es GOTT gibt, ....md",
+    "SYSTEM/FILES/Wenn es GOTT gibt, ....pdf",
+    "SYSTEM/FILES/Excel-StadtLandFluss.xlsx",
+    "SYSTEM/FILES/Excel-StadtLandFluss.png",
+    "SYSTEM/FILES/Excel-Schach.xlsx",
+    "SYSTEM/FILES/Excel-Schach.png",
+    "SYSTEM/FILES/Bewerbungsvorlage.eml",
+    "SYSTEM/FILES/Bewerbungsvorlage.docx",
+    "SYSTEM/FILES",
+    "FILES/Wenn es GOTT gibt, ....pdf",
+    "FILES/Excel-StadtLandFluss.xlsx",
+    "FILES/Excel-Schach.png",
+    "FILES/Excel-StadtLandFluss.png",
+    "SYSTEM/INBOX/Rhett & Link.md",
     "SYSTEM/INBOX/Jammerfasten.md",
     "SYSTEM/INBOX/irgendwelche unbekannten Zugangsdaten.md",
     "SYSTEM/INBOX/Größte, bekannte Primzahl.md",
-    "SYSTEM/INBOX/Excel-Spiele.md",
     "SYSTEM/INBOX/Die 10 A's der Leiter zum Erfolg.md",
     "SYSTEM/INBOX/Die 10 Gebote erfolgreicher Führung.md",
     "SYSTEM/INBOX/Das allererste Videospiel.md",
-    "SYSTEM/INBOX/Bewerbungsvorlage.md",
-    "SYSTEM/FILES/~$Excel-StadtLandFluss.xlsx",
-    "SYSTEM/FILES/~$Excel-Schach.xlsx",
     "LIFESTILE/YOUTUBE/THE GRIM/VIDEOS/qKXAzllD4ds.md",
     "LIFESTILE/YOUTUBE/BrotDesLebens ASMR/VIDEOS/zju8_pSgunU.md",
     "LIFESTILE/YOUTUBE/BrotDesLebens ASMR/VIDEOS/8iCgvvpLhvM.md",
     "LIFESTILE/CHRISTLICH/BrotDesLebens ASMR/8iCgvvpLhvM.md",
-    "LIFESTILE/YOUTUBE/BrotDesLebens ASMR/VIDEOS",
-    "LIFESTILE/YOUTUBE/BrotDesLebens ASMR/New folder",
     "LIFESTILE/YOUTUBE/BrotDesLebens ASMR/zju8_pSgunU.md",
     "LIFESTILE/YOUTUBE/BrotDesLebens ASMR/8iCgvvpLhvM.md",
-    "LIFESTILE/YOUTUBE/BrotDesLebens ASMR",
     "LIFESTILE/YOUTUBE/THE GRIM/VIDEOS/Td9tYfG8cpQ.md",
-    "LIFESTILE/YOUTUBE/THE GRIM/GRIM Execution Sheet.pdf",
-    "LIFESTILE/YOUTUBE/THE GRIM/VIDEOS",
-    "LIFESTILE/YOUTUBE/THE GRIM/Grim Execution Sheet.xlsx",
-    "LIFESTILE/YOUTUBE/THE GRIM",
-    "LIFESTILE/YOUTUBE/RING OF GRIM/VIDEOS",
     "LIFESTILE/CHRISTLICH/BrotDesLebens ASMR/zju8_pSgunU.md",
     "LIFESTILE/THE GRIM/VIDEOS/qKXAzllD4ds.md",
     "LIFESTILE/CHRISTLICH/BrotDesLebens ASMR/VIDEOS/zju8_pSgunU.md",
@@ -219,19 +225,12 @@
     "LIFESTILE/YOUTUBE/BrotDesLebens ASMR/VIDEOS/zju8_pSgunU - Copy.md",
     "LIFESTILE/YOUTUBE/BROT DES LEBENS/New Text Document.md",
     "LIFESTILE/CHRISTLICH/BROT DES LEBENS/New Text Document.md",
-    "SYSTEM/FILES/Excel-StadtLandFluss.png",
-    "SYSTEM/FILES/Excel-Schach.png",
     "SYSTEM/INBOX/Excel-StadtLandFluss.png",
     "SYSTEM/INBOX/Excel-Schach.png",
-    "SYSTEM/INBOX/REF - Bewerbungsvorlage.md",
     "README/Notizen [Typen].jpg",
-    "README/Welcome.md",
-    "README/create a link.md",
     "README/Notizen [Ordner].jpg",
     "SYSTEM/INBOX/Excel-Spiele.png",
     "SYSTEM/INBOX/(IDEE) Chess.png",
-    "SYSTEM/INBOX/(IDEE) Excel-Spiele.png",
-    "SYSTEM/INBOX/Chess.png",
     "Untitled.canvas",
     "Untitled 1.canvas",
     "NOTES/INBOX/Untitled.canvas"
