@@ -25,10 +25,8 @@ tags:
 - und
 - zusammen
 ---
-# Inhalt:
-- Schach
-- Stadt/Land/Fluss
----
-# [Hier klicken, um die Excel-Spiele zu &ouml;ffnen](./Excel-Spiele.xlsx)
+# &quot;Schach&quot; in Excel
+[![Schach](../FILES/Excel-Schach.png)](../FILES/Excel-Schach.xlsx)
 
-<img src="./Excel-Spiele.png" />
+# &quot;Standt, Land, Fluss&quot; in Excel
+[![Stadt, Land, Fluss](../FILES/Excel-StadtLandFluss.png)](../FILES/Excel-StadtLandFluss.xlsx)
