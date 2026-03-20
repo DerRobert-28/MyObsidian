@@ -28,5 +28,5 @@ tags:
 # &quot;Schach&quot; in Excel
 [![Schach](../FILES/Excel-Schach.png)](../FILES/Excel-Schach.xlsx)
 
-# &quot;Standt, Land, Fluss&quot; in Excel
+# &quot;Stadt, Land, Fluss&quot; in Excel
 [![Stadt, Land, Fluss](../FILES/Excel-StadtLandFluss.png)](../FILES/Excel-StadtLandFluss.xlsx)
