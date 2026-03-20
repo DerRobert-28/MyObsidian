@@ -70,6 +70,7 @@ tags:
 - LP / Schallplatte / Vinyl
 - Lupe / Vergr&ouml;&szlig;erungsglas
 - Mannen / M&auml;nner
+- mannig(e) / mannigfaltig(e) / viel(e)
 - Ordner / Verzeichnis _&rarr; beim PC_
 - Popmusik / U-Musik / Unterhaltungsmusik
 - Pr&auml;sident / Vorsitzender
@@ -139,3 +140,34 @@ tags:
 - classisch / klassisch
 - gehauen / gehaut
 - telefonieren / telephonieren
+
+# Liste mit englischen Archaismen
+- ...ary _(...&auml;r)_ / ...ble _(...fach)_ / ...ce(t) _(...mal/...st)_ / ...fold _(...fach)_ / ...ple(x) _(...fach)_ / ...tuple _(...fach)_ / ...tuply _(...mal)_
+  - erst / once / onct / unary
+  - binary / double / dual / twice(t) / twofold
+  - threefold / thrice / ternary / treble / trine / triple(x) / triply
+  - fourfold / quadruple / quadruply
+  - fivefold / quintuple / quintuply
+  - hextuple / hextuply / senary / sextuple / sextuply
+  - heptuple / heptuply / septuple / septuply
+  - eightfold / octuple / octuply
+  - ninefold
+  - decuple / decuply / tenfold
+  - manifold / manyfold / multiple / multiply / severalfold
+- albeit _(obgleich/wenngleich)_
+- behold _(siehe)_ / lo _(siehe)_
+- ereyesterday _(vorgestern)_ / the day before yesterday
+- far / farther/further / farthest/furthest
+- hence _(daher/hierher)_ / thence _(dorther)_ / whence _(woher)_
+- henceforth _(fortan/nunmehr)_ / thenceforth _(fortan/seitdem)_
+- herefrom _(hierher)_ / therefrom _(dorther)_ / wherefrom _(woher)_
+- hereof _(hiervon)_ / thereof _(davon)_ / whereof _(wovon)_
+- hither _(dahin/hierhin)_ / thither _(dorthin)_ / whither _(wohin)_
+- nigh _(nah)_
+- overmorrow _(&uuml;bermorgen)_ / the day after tomorrow
+- therefore _(daf&uuml;r/deshalb)_ / wherefore _(wof&uuml;r)_
+- thou _(du)_ / thine/thy _(dein(e))_ / thee _(dich/dir)_
+- thus _(also/daher/folglich/so/sprich)_
+- wrath _(Grimm/grimmig/Zorn/zornig)_
+- ye _(dich/dir/du/euch/ihr)_
+- yon(d) _(jebe(r/s) da/dort dr&uuml;ben)_ / yonder _(jene(r/s))_
