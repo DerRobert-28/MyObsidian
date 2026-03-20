@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "5ba6e2a1643c87cb",
+        "id": "9c8d23d406776e2f",
         "type": "tabs",
         "children": [
           {
-            "id": "08b2b2403d93934f",
+            "id": "5c475ed0215bcb1a",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "LIFESTILE/RHETORIK/Kommunikation und Respekt.md",
+                "file": "LIFESTILE/RHETORIK/Übung - Aktiver Wortschatz.md",
                 "mode": "preview",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "Kommunikation und Respekt"
+              "title": "Übung - Aktiver Wortschatz"
             }
           }
         ]
@@ -184,11 +184,13 @@
       "bases:Create new base": false
     }
   },
-  "active": "08b2b2403d93934f",
+  "active": "5c475ed0215bcb1a",
   "lastOpenFiles": [
+    "LIFESTILE/THE GRIM/VIDEOS/qKXAzllD4ds.md",
+    "LIFESTILE/RHETORIK/Übung - Aktiver Wortschatz.md",
+    "LIFESTILE/RHETORIK/Kommunikation und Respekt.md",
     "README/Welcome.md",
     "create a link.md",
-    "LIFESTILE/RHETORIK/Kommunikation und Respekt.md",
     "LIFESTILE/CHRISTLICH/Wenn es GOTT gibt, ....md",
     "README/Das simpelste Notiz-System.md",
     "SYSTEM/INBOX/Die 10 Gebote erfolgreicher Führung.md",
@@ -204,7 +206,6 @@
     "LIFESTILE/CHRISTLICH/Das Böse hasst Kinder.md",
     "LIFESTILE/CHRISTLICH/PDF",
     "LIFESTILE/THE GRIM/VIDEOS/Td9tYfG8cpQ.md",
-    "LIFESTILE/THE GRIM/VIDEOS/qKXAzllD4ds.md",
     "LIFESTILE/THE GRIM/WATCH/qKXAzllD4ds.md",
     "LIFESTILE/THE GRIM/GRIM Execution Sheet.pdf",
     "LIFESTILE/THE GRIM/WATCH",
@@ -224,7 +225,6 @@
     "SYSTEM/INBOX/Jammerfasten.md",
     "SYSTEM/INBOX/Excel-Spiele.md",
     "SYSTEM/INBOX/Excel-Spiele.png",
-    "SYSTEM/INBOX/irgendwelche unbekannten Zugangsdaten.md",
     "SYSTEM/INBOX/(IDEE) Chess.png",
     "SYSTEM/INBOX/(IDEE) Excel-Spiele.png",
     "SYSTEM/INBOX/Chess.png",

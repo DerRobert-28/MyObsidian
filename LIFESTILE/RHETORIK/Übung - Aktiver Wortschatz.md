@@ -1,0 +1,141 @@
+---
+created: 19.03.2026 22:05
+tags:
+- aktiv
+- aktive
+- aktiver
+- aktiver-wortschatz
+- ref
+- reference
+- referenz
+- schatz
+- wort
+- wortschatz
+---
+# Liste mit Synonymen
+> Worte in derselben Zeile haben jeweils die gleiche oder eine &auml;hnliche Bedeutung.
+- (&auml;u&szlig;erer) Hals / Nacken
+- (Musik-)Kassette / MC
+- (Post-)Adresse / Anschrift
+- (den) Beischlaf aus&uuml;ben / (sich) erkennen / Geschlechtsverkehr haben / (beieinander) liegen / (miteinander) schlafen / Sex haben
+- (ein) Ferngespr&auml;ch f&uuml;hren / fernsprechen / telefonieren
+- (innerer) Hals / Rachen
+- (m&auml;nnliches) Glied / Penis
+- (zu)hauen / (zu)schlagen
+- Adresse / Speicheradresse / Speicherort / Speicherzelle _&rarr; beim PC_
+- Akte / Datei / Ordner
+- Akte / Datei _&rarr; beim PC_
+- Anschreiben / Brief / Dokument / Epistel / Schriftst&uuml;ck
+- Anwendung / Applikation / Software / Programm
+- Applaus / Beifall
+- Arm / Bein / Extremit&auml;t / Glied(ma&szlig;e)
+- B&uuml;rge / Garant
+- B&uuml;rgschaft / Garantie
+- Backe (im Gesicht) / Wange
+- Bein / Gebein / Knochen
+- Beischlaf / Geschlechtsverkehr / Schlaf / Sex
+- Beitrag / Darbietung / Film / Lichtspiel / Sendung / Serie / Video / Vorf&uuml;hrung
+- Beitrag / Nachricht / (der/ein) Post
+- Beitrag schreiben/verfassen / beitragen / posten
+- Beleg / Bon / Quittung / Rechnung
+- Bewilligung / Erlaubnis / Gestattung
+- Bild / Foto(grafie) / Lichtbild
+- Bl&ouml;&szlig;e / Blo&szlig;heit / Nacktheit / Nacktsein
+- Bl&ouml;&szlig;e / Genitalien / Scham(bereich)
+- Bussi / Knutscher / Kuss
+- Bussi geben / knutschen / Kuss geben / k&uuml;ssen
+- Darbietung / Pr&auml;sentation / Vorf&uuml;hrung
+- E-Mail / elektronisches Anschreiben
+- E-Mail schreiben / elektronisch (an-)schreiben
+- E-Musik / ernst(haft)e Musik / Klassik / klassische Musik
+- EDV / IT
+- Erlaubnis / Genehmigung / Lizenz / Schein _&rarr; offiziell_
+- Essen / Fressen / Futter
+- Essen / Mahlzeit / Speise
+- Exkrement(e) / Schei&szlige _(vulg&auml;r)_
+- Fahrerlaubnis / Fahrlizenz / F&uuml;hrerschein
+- Feder(halter) / F&uuml;ller / F&uuml;llfeder(halter)
+- Ferngespr&auml;ch / Telefonat
+- Fernsehen / Fernseher / Fernsehger&auml;t / TV / TV-Ger&auml;t
+- Fernsehen / TV
+- Fernsprechapparat / Fernsprecher / Fernsprechger&auml;t / Telefon
+- Ges&auml;&szlig; / Hintern / Po(po)
+- Geschenk / (die) Gift / Mitgift / Pr&auml;sent
+- Hieb / Schlag
+- Hurerei / Prostitution / (sexuelle) Unmoral / Unzucht
+- Internet / (weltweites) Netz / WWW 
+- Kalkulation / (Aus-)Rechnung
+- Kugelschreiber / Kugelstift / Kuli
+- Kurznachricht / (der/ein) Post / SMS(-Nachricht) / WhatsApp(-Nachricht)
+- LP / Schallplatte / Vinyl
+- Lupe / Vergr&ouml;&szlig;erungsglas
+- Mannen / M&auml;nner
+- Ordner / Verzeichnis _&rarr; beim PC_
+- Popmusik / U-Musik / Unterhaltungsmusik
+- Pr&auml;sident / Vorsitzender
+- Sabbat / Samstag / Sonnabend
+- Schreibmaschine / Typenschreiber / Typograf
+- Tinte / Tusche
+- Worte / W&ouml;rter
+- als / denn _&rarr; beim Komparativ_
+- als / wie _&rarr; vergleichend_
+- andere Umst&auml;nde / schwanger
+- applaudieren / (Beifall) klatschen
+- aufnehmen / (auf einer Schreibmaschine) schreiben / (ein)tippen
+- aufnehmen / aufzeichnen
+- aufnehmen / notieren / (nieder)schreiben / verfassen
+- aufrichtig / ehrlich / wahrheitsgem&auml;&szlig;
+- aufs Klo gehen / auf die Toilette gehen / eine Notdurft verrichten (m&uuml;ssen)
+- aus(er)w&auml;hlen / kiesen / (er)k&uuml;ren / w&auml;hlen
+- auserw&auml;hlt / ausgew&auml;hlt / erkoren / gekoren / gew&auml;hlt
+- b&uuml;rgen / garantieren
+- beibringen / lehren
+- bewilligen / (Bewilligung) erteilen / erlauben / genehmigen / lizenzieren _&rarr; offiziell_
+- bewilligen / erlauben / gestatten
+- bl&uuml;merant / schlecht / schwindelig
+- blo&szlig;(gestellt) / entbl&ouml;&szlig;t / nackend / nackt
+- bösartig / böse / boshaft / schlecht / übel
+- delikat / delizi&ouml;s / k&ouml;stlich / lecker / vorz&uuml;glich
+- demonstrieren / zeigen
+- die Pflicht haben (zu) / in der Pflicht sein (zu) / m&uuml;ssen / obliegen
+- dinieren / (Essen) einnehmen / essen / (zu sich) nehmen / speisen / verzehren
+- egal / gleich(g&uuml;ltig)
+- egal sein / gleich(g&uuml;ltig) sein / nicht k&uuml;mmern
+- einfach / simpel / trivial
+- ejakulieren / Same(n) abgehen / Samenerguss haben
+- essen / fressen / futtern
+- gegen / wider
+- gut / gutartig / g&uuml;tig
+- humorvoll / k&ouml;stlich / lustig / witzig
+- ich bin erschrocken  / ich habe mich erschrocken _&rarr; Beispielform von &quot;erschrecken&quot;_
+- ich erschrak  / ich erschreckte (mich) _&rarr; Beispielform von &quot;erschrecken&quot;_
+- j&uuml;ngst / k&uuml;rzlich / rezent
+- jemand hat die Pflicht (zu) / jemand muss / jemandem obliegt (zu)
+- k&uuml;mmern / nicht egal sein / nicht gleich(g&uuml;ltig) sein
+- kalkulieren / (aus)rechnen
+- liebhaben / liebkosen / lieben
+- per Brief / per Post / postalisch
+- untersagen / verbieten / (sich) verbitten
+
+# Liste mit Abk&uuml;rzungen und alternativen Schreibweisen
+> Bei der obigen Liste mit den Synonymen ist der Einfachheit halber immer nur eine Schreibweise angegeben.
+- (jemand) haute / (jemand) hieb
+- App / Application / Applikation
+- Cassette / Kassette
+- Classic / Klassik
+- DV / Datenverarbeitung
+- EDV / (elektronische) Datenverarbeitung
+- Foto(grafie) / Photo(graphie)
+- Fotograf / Photoghraph
+- Friede / Frieden
+- Glaube / Glauben
+- Haar / Haare
+- Informatik / Informationstechnologie / IT
+- Langspielplatte / LP
+- MC / Music Cassette
+- Music / Musik
+- Telefon / Telephon
+- Television / TV
+- classisch / klassisch
+- gehauen / gehaut
+- telefonieren / telephonieren
