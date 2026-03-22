@@ -8,8 +8,19 @@ tags:
 - video
 - videohandy
 ---
-<hr>
-<h1>Christliches ASMR - Gnade pur - nicht Werke, sondern Jesus rettet dich - nimm sein Geschenk an 🤲</h1>
-<hr>
-<iframe width="1600" height="900" src="https://www.youtube.com/embed/zju8_pSgunU" title="Christliches ASMR - Gnade pur - nicht Werke, sondern Jesus rettet dich - nimm sein Geschenk an 🫶🏽" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-<hr>
+# Christliches ASMR - Gnade pur - nicht Werke, sondern Jesus rettet dich - nimm sein Geschenk an 🤲
+<iframe
+	allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+	allowfullscreen
+	frameborder="0"
+	height="900"
+	referrerpolicy="strict-origin-when-cross-origin"
+	src="https://www.youtube.com/embed/zju8_pSgunU"
+	title="Christliches ASMR - Gnade pur - nicht Werke, sondern Jesus rettet dich - nimm sein Geschenk an 🤲"
+	width="1600">
+</iframe>
+
+# Transkript anzeigen/ausblenden
+<p style="text-align:justify">
+	...
+</p>

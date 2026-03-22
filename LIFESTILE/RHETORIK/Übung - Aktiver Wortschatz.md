@@ -14,132 +14,211 @@ tags:
 ---
 # Liste mit Synonymen
 > Worte in derselben Zeile haben jeweils die gleiche oder eine &auml;hnliche Bedeutung.
+> Bei Personenbezeichnungen wird zur Einfachheit das generische Maskulinum verwendet.
+- _(es)_ erfreut (jemanden) / (jemand) freut sich _(&uuml;ber)_ / (jemand) ist entz&uuml;ckt _(&uuml;ber)_
 - (&auml;u&szlig;erer) Hals / Nacken
-- (Musik-)Kassette / MC
-- (Post-)Adresse / Anschrift
+- (An-)F&uuml;hrer / Leiter
+- (aus)ruhen / pennen / schlafen
+- (dahin)scheiden / entschlafen / fallen / gehen / sterben / verleben
 - (den) Beischlaf aus&uuml;ben / (sich) erkennen / Geschlechtsverkehr haben / (beieinander) liegen / (miteinander) schlafen / Sex haben
 - (ein) Ferngespr&auml;ch f&uuml;hren / fernsprechen / telefonieren
+- (Elektronische) Datenverarbeitung / Informatik / Informationstechnologie
 - (innerer) Hals / Rachen
+- (innerlich) sauber / n&uuml;chtern
+- (jemand) erschrak  / (jemand) erschreckte (sich) _&rarr; Beispielform von &quot;erschrecken&quot;_
+- (jemand) haute / (jemand) hieb
+- (jemand) ist erschrocken  / (jemand) hat sich erschrocken _&rarr; Beispielform von &quot;erschrecken&quot;_
+- (Koch-)Topf / Pott
 - (m&auml;nnliches) Glied / Penis
+- (Post-)Adresse / Anschrift
 - (zu)hauen / (zu)schlagen
+- &quot;Das geht dich einen (feuchten) Kehrricht an.&quot; / &quot;Das geht dich (&uuml;berhaupt) nichts an.&quot; / &quot;Das ist nicht deine Angelegenheit.&quot;
+- Brunch / Gabelfr&uuml;hst&uuml;ck
+- bequem / gem&uuml;tlich / kommod
+- &quot;H&ouml;r auf!&quot; / &quot;Papperlapapp!&quot; / &quot;Quatsch!&quot;
+- Aderlass / Blutabnahme
 - Adresse / Speicheradresse / Speicherort / Speicherzelle _&rarr; beim PC_
-- Akte / Datei / Ordner
+- Advokat / Anwalt
 - Akte / Datei _&rarr; beim PC_
-- Anschreiben / Brief / Dokument / Epistel / Schriftst&uuml;ck
-- Anwendung / Applikation / Software / Programm
-- Applaus / Beifall
-- Arm / Bein / Extremit&auml;t / Glied(ma&szlig;e)
-- B&uuml;rge / Garant
-- B&uuml;rgschaft / Garantie
-- Backe (im Gesicht) / Wange
-- Bein / Gebein / Knochen
-- Beischlaf / Geschlechtsverkehr / Schlaf / Sex
-- Beitrag / Darbietung / Film / Lichtspiel / Sendung / Serie / Video / Vorf&uuml;hrung
-- Beitrag / Nachricht / (der/ein) Post
-- Beitrag schreiben/verfassen / beitragen / posten
-- Beleg / Bon / Quittung / Rechnung
-- Bewilligung / Erlaubnis / Gestattung
-- Bild / Foto(grafie) / Lichtbild
-- Bl&ouml;&szlig;e / Blo&szlig;heit / Nacktheit / Nacktsein
-- Bl&ouml;&szlig;e / Genitalien / Scham(bereich)
-- Bussi / Knutscher / Kuss
-- Bussi geben / knutschen / Kuss geben / k&uuml;ssen
-- Darbietung / Pr&auml;sentation / Vorf&uuml;hrung
-- E-Mail / elektronisches Anschreiben
-- E-Mail schreiben / elektronisch (an-)schreiben
-- E-Musik / ernst(haft)e Musik / Klassik / klassische Musik
-- EDV / IT
-- Erlaubnis / Genehmigung / Lizenz / Schein _&rarr; offiziell_
-- Essen / Fressen / Futter
-- Essen / Mahlzeit / Speise
-- Exkrement(e) / Schei&szlige _(vulg&auml;r)_
-- Fahrerlaubnis / Fahrlizenz / F&uuml;hrerschein
-- Feder(halter) / F&uuml;ller / F&uuml;llfeder(halter)
-- Ferngespr&auml;ch / Telefonat
-- Fernsehen / Fernseher / Fernsehger&auml;t / TV / TV-Ger&auml;t
-- Fernsehen / TV
-- Fernsprechapparat / Fernsprecher / Fernsprechger&auml;t / Telefon
-- Ges&auml;&szlig; / Hintern / Po(po)
-- Geschenk / (die) Gift / Mitgift / Pr&auml;sent
-- Hieb / Schlag
-- Hurerei / Prostitution / (sexuelle) Unmoral / Unzucht
-- Internet / (weltweites) Netz / WWW 
-- Kalkulation / (Aus-)Rechnung
-- Kugelschreiber / Kugelstift / Kuli
-- Kurznachricht / (der/ein) Post / SMS(-Nachricht) / WhatsApp(-Nachricht)
-- LP / Schallplatte / Vinyl
-- Lupe / Vergr&ouml;&szlig;erungsglas
-- Mannen / M&auml;nner
-- mannig(e) / mannigfaltig(e) / viel(e)
-- Ordner / Verzeichnis _&rarr; beim PC_
-- Popmusik / U-Musik / Unterhaltungsmusik
-- Pr&auml;sident / Vorsitzender
-- Sabbat / Samstag / Sonnabend
-- Schreibmaschine / Typenschreiber / Typograf
-- Tinte / Tusche
-- Worte / W&ouml;rter
+- Akte / Datei / Ordner
 - als / denn _&rarr; beim Komparativ_
 - als / wie _&rarr; vergleichend_
 - andere Umst&auml;nde / schwanger
+- anf&uuml;hren / f&uuml;hren (zu)
+- angehen / Angelegenheit sein / Sache sein
+- Angelegenheit / Sache
+- Anschreiben / Brief / Dokument / Epistel / Schriftst&uuml;ck
+- Anwendung / Applikation / Programm / Software
 - applaudieren / (Beifall) klatschen
+- Applaus / Beifall
+- Arbeit / (Tage-)Werk
+- beleidigen / pikieren
+- Kitsch / Tand / Zeug(s)
+- Firlefanz / (unn&ouml;tiges) Zeug(s)
+- Bl&ouml;dsinn (machen) / Fisimatenten (machen) / Unsinn (machen)
+- (hart) arbeiten / malochen / schaffen / werken
+- Arbeitsort / Arbeitsst&auml;tte / Arbeitsstelle / Werkstatt / Werkst&auml;tte
+- Arm / Bein / Extremit&auml;t / Glied(ma&szlig;e)
+- Arzt / (medizinischer) Doktor / Medikus / Midiziner
+- aufh&ouml;ren / unterlassen
 - aufnehmen / (auf einer Schreibmaschine) schreiben / (ein)tippen
 - aufnehmen / aufzeichnen
 - aufnehmen / notieren / (nieder)schreiben / verfassen
 - aufrichtig / ehrlich / wahrheitsgem&auml;&szlig;
 - aufs Klo gehen / auf die Toilette gehen / eine Notdurft verrichten (m&uuml;ssen)
 - aus(er)w&auml;hlen / kiesen / (er)k&uuml;ren / w&auml;hlen
+- ausarbeiten / (e)laborieren
+- ausarbeiten / debattieren / diskutieren / er&ouml;rtern / nachdenken
 - auserw&auml;hlt / ausgew&auml;hlt / erkoren / gekoren / gew&auml;hlt
+- ausl&ouml;schen / eliminieren / (das) Leben nehmen / morden / t&ouml;ten
+- Auto(mobil) / Fahrzeug / Wagen
+- b&ouml;sartig / b&ouml;se / boshaft / schlecht / &uuml;bel
+- B&uuml;rge / Garant
 - b&uuml;rgen / garantieren
+- B&uuml;rgschaft / Garantie
+- Backe (im Gesicht) / Wange
+- Abort / Bad(ezimmer) / Klo(sett) / Lokus / WC
+- Bad(ezimmer) / Waschraum / Waschzimmer
+- Bader / Barbier / Friseur
 - beibringen / lehren
+- Bein / Gebein / Knochen
+- Beischlaf / Geschlechtsverkehr / Schlaf / Sex
+- Beitrag / Darbietung / Film / Lichtspiel / Sendung / Serie / Video / Vorf&uuml;hrung
+- Beitrag / Nachricht / (der/ein) Post
+- Beitrag schreiben/verfassen / beitragen / posten
+- Beleg / Bon / Quittung / Rechnung
 - bewilligen / (Bewilligung) erteilen / erlauben / genehmigen / lizenzieren _&rarr; offiziell_
 - bewilligen / erlauben / gestatten
+- Bewilligung / Erlaubnis / Gestattung
+- Bild / Foto(grafie) / Lichtbild
+- Bl&ouml;&szlig;e / Blo&szlig;heit / Nacktheit / Nacktsein
+- Bl&ouml;&szlig;e / Genitalien / Scham(bereich)
 - bl&uuml;merant / schlecht / schwindelig
 - blo&szlig;(gestellt) / entbl&ouml;&szlig;t / nackend / nackt
-- bösartig / böse / boshaft / schlecht / übel
+- Bussi / Knutscher / Kuss
+- Bussi geben / knutschen / Kuss geben / k&uuml;ssen
+- Camera (Obscura) / Dunkelkammer / (Foto-)Kamera
+- Cember _(neol.)_ / Cimmer _(neol.)_ / Kammer / Zimmer
+- Cemmerpott _(neol.)_ / Kammerpott / Klosch&uuml;ssel / Nachttopf
+- Chauffeur / Fahrer
+- Chemise / Hemd
+- Chemisette / (kurz&auml;rmeliges) Hemd
+- Chieste _(neol.)_ / Kieste _(neol.)_ / Kiste
+- Computer / Rechenmaschine / Rechner
+- Darbietung / Pr&auml;sentation / Vorf&uuml;hrung
 - delikat / delizi&ouml;s / k&ouml;stlich / lecker / vorz&uuml;glich
 - demonstrieren / zeigen
 - die Pflicht haben (zu) / in der Pflicht sein (zu) / m&uuml;ssen / obliegen
 - dinieren / (Essen) einnehmen / essen / (zu sich) nehmen / speisen / verzehren
+- Doktor / Gelehrter
+- Dreck / Kehrricht / Mist / Schei&szlig;e _(vulg&auml;r)_
+- E-Mail / elektronisches Anschreiben
+- E-Mail schreiben / elektronisch (an-)schreiben
 - egal / gleich(g&uuml;ltig)
 - egal sein / gleich(g&uuml;ltig) sein / nicht k&uuml;mmern
+- Ehrenerweis / Hommage / Huldigung / Verweis
 - einfach / simpel / trivial
 - ejakulieren / Same(n) abgehen / Samenerguss haben
+- erfreut / entz&uuml;ckt
+- Erlaubnis / Genehmigung / Lizenz / Schein _&rarr; offiziell_
+- ernst(haft)e Musik / Klassik / klassische Musik
+- erwerben / kaufen
+- Essen / Fressen / Futter
 - essen / fressen / futtern
+- Essen / Mahlzeit / Speise
+- Exkrement(e) / Schei&szlig;e _(vulg&auml;r)_
+- Fahrerlaubnis / Fahrlizenz / F&uuml;hrerschein
+- Feder(halter) / F&uuml;ller / F&uuml;llfeder(halter)
+- Ferngespr&auml;ch / Telefonat
+- Fernsehen / Fernseher / Fernsehger&auml;t / TV-Ger&auml;t
+- Fernsehen / Television
+- Fernsprechapparat / Fernsprecher / Fernsprechger&auml;t / Telefon
+- fix / hurtig / schnell
+- Friede / Frieden
+- Funk / Radio
+- Funkger&auml;t / Funkwellenempf&auml;nger / Funkwellenger&auml;t / Radio(ger&auml;t)
+- Funkwellen / Radiowellen
+- Gefangenschaft / Gef&auml;ngnis
 - gegen / wider
+- gehauen / gehaut
+- geheim / intim / vertraulich
+- Ges&auml;&szlig; / Hintern / Po(po)
+- Geschenk / (die) Gift / Mitgift / Pr&auml;sent
+- Glaube / Glauben
+- griechisches I / griechisches Y / Ypsilon
 - gut / gutartig / g&uuml;tig
+- Haar / Haare
+- Hieb / Schlag
+- Hohn / Parodie / Prank _(dengl.)_ / Scherz / Spott
 - humorvoll / k&ouml;stlich / lustig / witzig
-- ich bin erschrocken  / ich habe mich erschrocken _&rarr; Beispielform von &quot;erschrecken&quot;_
-- ich erschrak  / ich erschreckte (mich) _&rarr; Beispielform von &quot;erschrecken&quot;_
+- Fornikation / Hurerei / Prostitution / (sexuelle) Unmoral / Unzucht
+- Internet / (weltweites) Netz / World Wide Web
+- intim / (sehr) nahe / (sehr) vertraut
 - j&uuml;ngst / k&uuml;rzlich / rezent
 - jemand hat die Pflicht (zu) / jemand muss / jemandem obliegt (zu)
 - k&uuml;mmern / nicht egal sein / nicht gleich(g&uuml;ltig) sein
+- Kalkulation / (Aus-)Rechnung
 - kalkulieren / (aus)rechnen
+- Kammer / Raum / Zimmer
+- Kassette / Musikkassette
+- Kassette / Videokassette
+- Kaste(n) / Keste _(neol.)_ / Kiste
+- Kugelschreiber / Kugelstift / Kuli
+- Kurznachricht / (der/ein) Post / SMS(-Nachricht) / WhatsApp(-Nachricht)
+- Langspielplatte / Schallplatte / Vinyl
 - liebhaben / liebkosen / lieben
+- Lupe / Vergr&ouml;&szlig;erungsglas
+- Mannen / M&auml;nner
+- mannig(e) / mannigfaltig(e) / viel(e)
+- Medikament(e) / Medizin / Tablette(n)
+- Minne(sang) / Musik
+- Nerven... / Neuro(nal)...
+- Ordner / Verzeichnis _&rarr; beim PC_
 - per Brief / per Post / postalisch
+- pers&ouml;nlich / privat / vertraulich
+- Popmusik / Unterhaltungsmusik
+- Pott / (Klo-)Schüssel / Topf
+- Pr&auml;sident / Vorsitzender
+- Pullover / &Uuml;berzieher
+- Sabbat / Samstag / Sonnabend
+- scherzen / (ver)spotten / ver&auml;ppeln / verarschen _(vulg&auml;)_ / verh&ouml;hnen
+- Schreibmaschine / Typenschreiber / Typograf
+- Tinte / Tusche
 - untersagen / verbieten / (sich) verbitten
+- USA / Vereinigte Staaten _(von Amerika)_
+- verpennen / verschlafen
+- Worte / W&ouml;rter
+- Zet(t) / Zet(t)a
+- ABC / Abece(h) / Alphabet
+- Taxi / Taxometer
+- Augenweide / etwas besonders sch&ouml;nes
+- Kokolores / (v&ouml;lliger) Bl&ouml;dsinn / (v&ouml;lliger) Unsinn
+- Kaffee(-Ersatz) / Muckefuck
+- beleben / erfrischen / erquicken
 
 # Liste mit Abk&uuml;rzungen und alternativen Schreibweisen
 > Bei der obigen Liste mit den Synonymen ist der Einfachheit halber immer nur eine Schreibweise angegeben.
-- (jemand) haute / (jemand) hieb
-- App / Application / Applikation
-- Cassette / Kassette
-- Classic / Klassik
-- DV / Datenverarbeitung
-- EDV / (elektronische) Datenverarbeitung
-- Foto(grafie) / Photo(graphie)
-- Fotograf / Photoghraph
-- Friede / Frieden
-- Glaube / Glauben
-- Haar / Haare
-- Informatik / Informationstechnologie / IT
-- Langspielplatte / LP
-- MC / Music Cassette
-- Music / Musik
-- Telefon / Telephon
-- Television / TV
-- classisch / klassisch
-- gehauen / gehaut
-- telefonieren / telephonieren
+- -c- / -k- _&rarr; bei englischen oder lateinischen Fremdw&ouml;rtern_
+- -f- / -ph- _&rarr; bei griechischen Fremdw&ouml;rtern_
+- -fon(o)- / -phon(o)-
+- -fot(o)- / -phot(o)-
+- -graf- / -graph-
+- -ic / -ik _&rarr; bei englischen oder lateinischen Fremdw&ouml;rtern_
+- -r- / -rh- _&rarr; bei griechischen Fremdw&ouml;rtern_
+- CD _&rarr; Abk&uuml;rzung f&uuml;r &quot;Compact Disk&quot;_
+- DVD _&rarr; Abk&uuml;rzung f&uuml;r &quot;Digital Versatile Disk&quot;_
+- E-Mail _&rarr; Abk&uuml;rzung f&uuml;r &quot;Electronic Mail&quot;_
+- E-Musik _&rarr; Abk&uuml;rzung f&uuml;r &quot;ernst(haft)e Musik&quot;_
+- IT _&rarr; Abk&uuml;rzung f&uuml;r &quot;Information Technology&quot;_
+- LP _&rarr; Abk&uuml;rzung f&uuml;r &quot;Langspielplatte&quot;_
+- MC _&rarr; Abk&uuml;rzung f&uuml;r &quot;Music Cassette&quot;_
+- PC _&rarr; Abk&uuml;rzung f&uuml;r &quot;Personal Computer&quot;_
+- TV _&rarr; Abk&uuml;rzung f&uuml;r &quot;Television&quot;_
+- U-Musik _&rarr; Abk&uuml;rzung f&uuml;r &quot;Unterhaltungsmusik&quot;_
+- USB _&rarr; Abk&uuml;rzung f&uuml;r &quot;Universal Serial Bus&quot;_
+- VC _&rarr; Abk&uuml;rzung f&uuml;r &quot;Video Cassette&quot;_
+- WC _&rarr; Abk&uuml;rzung f&uuml;r &quot;Water Closet&quot;_
+
 
 # Liste mit englischen Archaismen
 - ...ary _(...&auml;r)_ / ...ble _(...fach)_ / ...ce(t) _(...mal/...st)_ / ...fold _(...fach)_ / ...ple(x) _(...fach)_ / ...tuple _(...fach)_ / ...tuply _(...mal)_
