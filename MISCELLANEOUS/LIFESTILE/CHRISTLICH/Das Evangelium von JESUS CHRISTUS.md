@@ -3,11 +3,11 @@ created: 17.03.2026 14:36
 tags:
 - botschaft
 - drei
-- drei_woerter
-- drei_worte
-- drei_wörter
+- drei-woerter
+- drei-worte
+- drei-wörter
 - ein
-- ein_wort
+- ein-wort
 - eins
 - euangelium
 - evangelium
@@ -15,28 +15,28 @@ tags:
 - freudenbotschaft
 - froh
 - frohbotschaft
-- frohe_botschaft
-- four_words
+- frohe-botschaft
+- four-words
 - gnade
 - good
-- good_news
+- good-news
 - goodnews
 - gospel
 - grace
 - jesus
 - mercy
 - news
-- one_word
-- three_words
-- two_words
+- one-word
+- three-words
+- two-words
 - vier
-- vier_woerter
-- vier_worte
-- vier_wörter
+- vier-woerter
+- vier-worte
+- vier-wörter
 - zwei
-- zwei_woerter
-- zwei_worte
-- zwei_wörter
+- zwei-woerter
+- zwei-worte
+- zwei-wörter
 ---
 <ul>
 	<li>

@@ -2,24 +2,24 @@
 created: 15.05.2022
 tags:
 - goodfellas
-- russian_mafia
+- russian-mafia
 - TED
 - inspirational
 - inspiration
 - motivational
-- al_pacino
-- how_to_be_happy
-- happy_together
-- mafia_movies
-- mafia_boss_interview
-- mafia_boss_full_movie
-- cosa_nostra
+- al-pacino
+- how-to-be-happy
+- happy-together
+- mafia-movies
+- mafia-boss-interview
+- mafia-boss-full-movie
+- cosa-nostra
 - ndrghenta
-- shortfilm_2020
+- shortfilm-2020
 - short
 - sopranos
-- Russian_mafia_boss
-- Life_advice
+- Russian-mafia-boss
+- Life-advice
 ---
 <hr>
 <h1>9 Rules for Life by Russian Mafia Boss</h1>

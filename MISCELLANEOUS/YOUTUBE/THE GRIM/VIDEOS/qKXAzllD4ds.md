@@ -1,27 +1,27 @@
 ---
 created: 10.01.2016
 tags:
-- how_to
+- how-to
 - tutorial
 - happiness
 - goodfellas
-- russian_mafia
-- The_Science_of_Happiness
+- russian-mafia
+- The-Science-of-Happiness
 - TED
-- The_secret_to_happiness
+- The-secret-to-happiness
 - inspirational
 - inspiration
 - motivational
-- will_smith
-- al_pacino
-- how_to_be_happy
-- happy_together
-- mafia_movies
-- mafia_boss_interview
-- mafia_boss_full_movie
-- cosa_nostra
+- will-smith
+- al-pacino
+- how-to-be-happy
+- happy-together
+- mafia-movies
+- mafia-boss-interview
+- mafia-boss-full-movie
+- cosa-nostra
 - ndrghenta
-- shortfilm_2020
+- shortfilm-2020
 - short
 - sopranos
 ---

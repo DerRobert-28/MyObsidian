@@ -9,6 +9,11 @@ tags:
 - reference
 - referenz
 - schatz
+- synonym
+- synonym-von
+- synonyme
+- synonyme-von
+- von
 - wort
 - wortschatz
 ---
@@ -19,189 +24,222 @@ tags:
 - Die Liste erhebt <u>keinen Anspruch</u> auf sprachwissenschaftliche Genauigkeit; sie dient als <u>einfaches Hilfsmittel</u> zur Erweiterung des eigenen Wortschatzes.
 
 # Liste mit Synonymen
-- "Das geht dich einen (feuchten) Kehrricht an." / "Das geht dich (überhaupt) nichts an." / "Das ist nicht deine Angelegenheit."
-- "Hör auf!" / "Papperlapapp!" / "Quatsch!"
-- (An-)Führer / Leiter
-- (Arbeits-)Gruppe / Mannschaft / Team
-- (aus)ruhen / pennen / schlafen
-- (äußerer) Hals / Nacken
-- (dahin)scheiden / entschlafen / fallen / gehen / sterben / verleben
-- (den) Beischlaf ausüben / (sich) erkennen / Geschlechtsverkehr haben / (beieinander) liegen / (miteinander) schlafen / Sex haben
-- (den) Mund halten / nichts sagen / (still) schweigen
-- (die) Ehe brechen / ehebrechen / fremdgehen
-- (ein) Ferngespräch führen / fernsprechen / telefonieren
-- (Elektronische) Datenverarbeitung / Informatik / Informationstechnologie
-- (etwas) tun gehen / (etwas) tun werden
-- (große) Freude haben / (köstlich) amüsieren
-- (hart) arbeiten / malochen / schaffen / werken
-- (innerer) Hals / Rachen
-- (innerlich) sauber / nüchtern
-- (jemand) erschrak  / (jemand) erschreckte (sich) _&rarr; Beispielform von "erschrecken"_
-- (jemand) hat Durst / (jemandem) dürstet
-- (jemand) hat Hunger / (jemandem) hungert
-- (jemand) haute / (jemand) hieb
-- (jemand) ist erschrocken / (jemand) hat sich erschrocken _&rarr; Beispielform von "erschrecken"_
-- (Koch-)Topf / Pott
-- (männliches) Glied / Penis
-- (nicht) dürfen / (nicht) können
-- (niederes) Volk / Plebs / Pöbel
-- (Post-)Adresse / Anschrift
-- (zu)hauen / (zu)schlagen
-- (zu)hauen / (zu)schlagen
-- ABC / Abece(h) / Alphabet
-- Abort / Bad(ezimmer) / Klo(sett) / Lokus / Toilette / WC
+- ABC / Alphabet
+- Abendessen / Abendmahl
+- Abort / Badezimmer / Klosett / Lokus / Toilette
 - Aderlass / Blutabnahme
+- Adresse / Anschrift / Postadresse
 - Adresse / Speicheradresse / Speicherort / Speicherzelle _&rarr; beim PC_
 - Advokat / Anwalt
-- Akte / Datei _&rarr; beim PC_
 - Akte / Datei / Ordner
+- Alkoholiker / Säufer / Trinksüchtiger / Trunkenbold
+- Alkoholismus / Sauferei / Trinksucht / Trunkenheit / Trunksucht
 - Allemane / Deutscher / Germane / Teutone / Teutscher
 - allemannisch / deutsch / dietsch / germanisch / teutonisch / teutsch
 - als / denn _&rarr; beim Komparativ_
 - als / wie _&rarr; vergleichend_
-- Amüsement / Belustigung / (große) Freude / Spaß / Unterhaltung / Vergnügen
-- amüsieren  / belustigen / entzücken / (er)freuen / unterhalten / vergnügen
+- Amüsement / Belustigung / Freude / Spaß / Unterhaltung / Vergnügen
+- amüsieren  / belustigen / entzücken / erfreuen / freuen / gefallen / unterhalten / vergnügen
 - andere Umstände / schwanger
-- anführen / führen (zu)
+- andeuten / assoziieren / besetzen / bewerten / konnotieren / mitschwingen
+- anfangen / angehen / beginnen / loslegen
+- anführen / anleiten / führen / leiten
+- Anführer / Führer  _(negativ konnotiert)_ / Leiter _(m)_
 - angehen / Angelegenheit sein / Sache sein
-- Angelegenheit / Sache
+- Angelegenheit / Ding / Geschäft / Sache
 - Anschreiben / Brief / Dokument / Epistel / Schriftstück
+- anständig / ordentlich / richtig / sittenhaft / vollwertig
 - Anwendung / Applikation / Programm / Software
 - applaudieren / (Beifall) klatschen
 - Applaus / Beifall
-- Arbeit / (Tage-)Werk
+- Arbeit / Tagewerk / Werk
+- arbeiten / malochen / schaffen / werken
+- Arbeitsgruppe / Gruppe / Mannschaft / Team
 - Arbeitsort / Arbeitsstätte / Arbeitsstelle / Werkstatt / Werkstätte
 - Arm / Bein / Extremität / Glied(maße)
-- Arzt / (medizinischer) Doktor / Medikus / Midiziner
+- Arzt / Doktor _(medizinisch)_ / Medikus / Midiziner
 - aufhören / unterlassen
-- aufnehmen / (auf einer Schreibmaschine) schreiben / (ein)tippen
 - aufnehmen / aufzeichnen
-- aufnehmen / notieren / (nieder)schreiben / verfassen
+- aufnehmen / eintippen / schreiben / tippen
+- aufnehmen / notieren / niederschreiben / schreiben / verfassen
 - aufrichtig / ehrlich / wahrheitsgemäß
-- aufs Klo gehen / auf die Toilette gehen / eine Notdurft verrichten (müssen) / (sich) erfrischen / (sich) frisch machen
-- aufsuchen / konsultieren / Rat (ein)holen
+- aufsuchen / konsultieren / Rat einholen
 - Augenweide / etwas besonders schönes
-- aus(er)wählen / kiesen / (er)küren / wählen
-- ausarbeiten / (e)laborieren
 - ausarbeiten / debattieren / diskutieren / erörtern / nachdenken
+- ausarbeiten / elaborieren
+- auserwählen / auswählen / erküren / kiesen / küren / wählen
 - auserwählt / ausgewählt / erkoren / gekoren / gewählt
 - Ausländer / Fremder /  Wallone
 - ausländisch / fremd / welsch
 - ausländisch / kauderwelsch / unverständlich
-- auslöschen / eliminieren / (das) Leben nehmen / morden / töten
-- Auto(mobil) / Fahrzeug / Wagen
-- Backe (im Gesicht) / Wange
-- Bad(ezimmer) / Waschraum / Waschzimmer
+- auslöschen / eliminieren / Leben nehmen / morden / töten
+- ausrechnen / berechnen / kalkulieren / rechnen
+- ausruhen / ruhen / pennen / schlafen
+- Automobil / Fahrzeug / Wagen
+- Backe _(im Gesicht)_ / Wange
 - Bader / Barbier / Friseur
+- Badezimmer / Waschraum / Waschzimmer
+- Band _(engl., f)_ / Ensemble / Kapelle / Orchester / Spielmannszug
 - Begleitung / Komposition / Musik
 - beibringen / lehren
+- beieinander liegen / Beischlaf ausüben / beischlafen / Geschlechtsverkehr haben / miteinander schlafen / Sex haben
 - Bein / Gebein / Knochen
+- Beischlaf / Geschlechsverkehr / Sex
 - Beischlaf / Geschlechtsverkehr / Schlaf / Sex
 - Beitrag / Darbietung / Film / Lichtspiel / Sendung / Serie / Video / Vorführung
-- Beitrag / Nachricht / (der/ein) Post
+- Beitrag / Nachricht / Post _(m)_
 - Beitrag schreiben/verfassen / beitragen / posten
 - beleben / erfrischen / erquicken
 - Beleg / Bon / Quittung / Rechnung
 - beleidigen / beschimpfen / insultieren
 - beleidigen / pikieren
+- belieben / gerne tun
 - bequem / gemütlich / kommod
-- bestehen (auf) / insistieren
+- beraten / konsultieren
+- Beratung / Konsultation
+- Berechnung / Kalkulation / Rechnung
+- bestehen _(auf)_ / insistieren
 - betrügerischer/unseriöser Anwalt / Winkeladvokat
-- bewilligen / (Bewilligung) erteilen / erlauben / genehmigen / lizenzieren _&rarr; offiziell_
+- bewegen / fahren / fortbewegen / gehen
+- bewilligen / _(Bewilligung)_ erteilen / erlauben / genehmigen / lizenzieren _&rarr; offiziell_
 - bewilligen / erlauben / gestatten
 - Bewilligung / Erlaubnis / Gestattung
 - Bild / Foto(grafie) / Lichtbild
+- Bildung / Intelligenz / Klugheit / Weisheit
 - blöd / dumm / idiotisch / närrisch / törich / ungebildet / unklug
 - Blödmann / Dummkopf / Idiot / Narr / Tor
-- Blödsinn (machen) / Fisimatenten (machen) / Unsinn (machen)
-- bloß(gestellt) / entblößt / nackend / nackt
+- Blödsinn / Fisimatenten / Käse _(symbolisch)_ / Mist / Papperlapapp / Quatsch / Unfug / Unsinn
+- bloß / bloßgestellt / entblößt / nackend / nackt
 - Blöße / Bloßheit / Nacktheit / Nacktsein
-- Blöße / Genitalien / Scham(bereich)
+- Blöße / Genitalien / Scham / Schambereich
 - blümerant / schlecht / schwindelig
 - bösartig / böse / boshaft / schlecht / übel
-- Boutique / (kleines) Geschäft / (kleiner) Laden
-- brauchen (zu) / (die) Pflicht haben (zu) / dürfen / in der Pflicht sein (zu) / müssen / obliegen
-- Brunch / Gabelfrühstück
+- Boutique / Geschäft / Laden
+- brauchen / dürfen / Pflicht haben / in der Pflicht sein / müssen / obliegen _(m. Dat.)_
+- Brot / Essen / Nahrung
+- Brunch / Gabelfrühstück / Spätstück _(neol.)_
+- bücken / ducken
 - Bürge / Garant
 - bürgen / garantieren
 - Bürgschaft / Garantie
 - Bussi / Knutscher / Kuss
 - Bussi geben / knutschen / Kuss geben / küssen
-- Camera (Obscura) / Dunkelkammer / (Foto-)Kamera
+- Butter _(m)_ / Butter _(f)_ / Margarine
+- Camcorder / Filmkamera / Videokamera
+- Camera Obscura / Dunkelkammer / Fotokamera
 - Cember _(neol.)_ / Cimmer _(neol.)_ / Kammer / Zimmer
 - Cemmerpott _(neol.)_ / Kammerpott / Kloschüssel / Nachttopf
 - Chauffeur / Fahrer
 - Chemise / Hemd
-- Chemisette / (kurzärmeliges) Hemd
+- Chemisette / _(kurzärmeliges)_ Hemd
 - Chieste _(neol.)_ / Kieste _(neol.)_ / Kiste
 - Chorleiter / Kantor / Musiker / Sänger
 - Computer / Rechenmaschine / Rechner
+- dahinscheiden / entschlafen / fallen / gehen / scheiden / sterben / verleben
 - Darbietung / Präsentation / Vorführung
 - delikat / deliziös / köstlich / lecker / vorzüglich
 - demonstrieren / zeigen
-- denken / glauben / vermuten
+- denken / glauben _(allg.)_ / vermuten
 - deutlich / deutsch / dietsch / teutonisch / teutsch
+- Diner / Essen / Mahlzeit / Speise
 - dinieren / (Essen) einnehmen / essen / (zu sich) nehmen / speisen / verzehren
+- Directory _(engl.)_ / Ordner / Verzeichnis
 - Doktor / Gelehrter
-- Dreck / Kehrricht / Mist / Scheiße _(vulgär)_
+- doppelmoralisch / heuchlerisch / hypokratisch / scheinheilig
+- doppelmoralisch sein / heucheln / scheinheilig sein
+- Dreck / Exkremente / Kehrricht / Mist / Scheiße _(vulgär)_
+- du _(indirekt)_ / Er / Sie
+- du _(respektvoll)_ / Du / Ihr
 - dufte / sehr gut / toll
-- dürfen / müssen / sollen / werden
-- Durst haben / dürsten
-- Dusche(n) / Reinigung / (Morgen-)Toilette / Waschen / Waschung
+- dürfen / können / müssen / sollen / werden
+- Durst haben / dürsten _(m. Dat.)_
+- Dusche(n) / Morgentoilette / Reinigung / Toilette / Waschen / Waschung
 - E-Mail / elektronisches Anschreiben
-- E-Mail schreiben / elektronisch (an-)schreiben
-- egal / gleich(gültig)
-- egal sein / gleich(gültig) sein / nicht kümmern
+- E-Mail schreiben / elektronisch (an)schreiben
+- egal / gleich / gleichgültig
+- egal sein / gleich sein / gleichgültig sein / nicht kümmern
+- Ehe brechen / ehebrechen / fremdgehen
 - Ehrenerweis / Hommage / Huldigung / Verweis
+- einander / gegenseitig / gemeinsam / miteinander / zusammen
 - Eindruck haben / gefühlt
-- einfach / simpel / trivial
+- einfach / gemein / gewöhnlich / simpel / trivial
+- Ejakulat / Same / Samen / Samenerguss / Sperma
+- Ejakulation / Samenerguss
 - ejakulieren / Same(n) abgehen / Samenerguss haben
-- Ensemble / Kapelle / (Musik-)Band / Orchester / Spielmannszug
+- elektronische Datenverarbeitung / Informatik / Informationstechnologie
+- entschuldigen / um Verzeihung bitten
+- Entschuldigung / Vergebung / Verzeihung
 - erfreut / entzückt
+- erfrischen / frisch machen / Klo gehen / Notdurft verrichten (müssen) / Toilette gehen
 - Erlaubnis / Genehmigung / Lizenz / Schein _&rarr; offiziell_
-- ernst(haft)e Musik / Klassik / klassische Musik
+- ernste Musik / ernsthafte Musik / Klassik / klassische Musik
+- erschaffen / fertigbringen / kreieren / schaffen
+- erschrak  / erschreckte _&rarr; Präteritum von "erschrecken"_
+- erschrocken sein / _(sich)_ erschrocken haben _&rarr; Perfekt von "erschrecken"_
 - erwerben / kaufen
-- Essen / Fressen / Futter &rarr; _bei Tieren_
-- essen / fressen / futtern
-- Essen / Mahlzeit / Speise
-- Exkrement(e) / Scheiße _(vulgär)_
+- Erzeugnis / Kreation / Schöpfung / Werk
+- Essen / Fressen / Futter _&rarr; bei Tieren_
+- essen / fressen / futtern _&rarr; bei Tieren_
+- etwas tun gehen / etwas tun werden
 - Fahrerlaubnis / Fahrlizenz / Führerschein
 - fair / gerecht / rechtens / regelkonform
 - fake / falsch / pseudo / unecht
+- fallen / hinfallen / stürzen
 - falsch / gemein / link / pseudo
-- Feder(halter) / Füller / Füllfeder(halter)
+- Feder / Federhalter / Füller / Füllfeder / Füllfederhalter
+- Fehler / Schuld / Sünde / Unmoral / Verfehlung
+- fehlerhaft / sündighaft / unmoralisch
 - Ferngespräch / Telefonat
+- Ferngespräch führen / fernsprechen / telefonieren
 - Fernsehen / Fernseher / Fernsehgerät / TV-Gerät
 - Fernsehen / Television
 - Fernsprechapparat / Fernsprecher / Fernsprechgerät / Telefon
+- fies / gemein / link / nicht nett / rüde
 - Filiale / Firma / (kaufmännisches) Büro / Kontor
 - Firlefanz / (unnötiges) Zeug(s)
 - fix / hurtig / schnell
-- Fornikation / Hurerei / Prostitution / (sexuelle) Unmoral / Unzucht
+- Fornikation / Hurerei / Pornie / Prostitution / (sexuelle) Unmoral / Unzucht
+- Fornikationsfilm / Hurereifilm / Pornofilm / Prostitutionsfilm / Sexfilm / unzüchtiger Film
 - Freizeit / Faulheit / Muße
 - Friede / Frieden
 - Funk / Radio
-- Funkgerät / Funkwellenempfänger / Funkwellengerät / Radio(gerät)
+- Funkgerät / Funkwellenempfänger / Funkwellengerät / Radiogerät
 - Funkwellen / Radiowellen
 - gebildet / intelligent / klug / weise
 - Gefangenschaft / Gefängnis
 - gegen / wider
 - gehauen / gehaut
 - geheim / intim / vertraulich
+- gehorchen / gehören
+- gehören / geschicken
+- gemein / gemeinsam / gleichzeitig
+- Genus / Geschlecht / Sex
 - gerecht / gesetzlich / pflichtbewusst / legal / loyal / rechtens
-- Gesäß / Hintern / Po(po)
-- Geschenk / (die) Gift / Mitgift / Präsent
+- gesandt / gesendet
+- Gesäß / Hintern / Po
+- Geschenk / Gift _(f)_ / Mitgift / Präsent
 - Getränk / Trinken
-- Glaube / Glauben
-- glauben / vertrauen
+- Glaube / Glauben / Vertrauen _(n) &rarr; meist rel._
+- glauben / vertrauen _&rarr; meist rel._
+- Glied _(männl.)_ / Penis
 - griechisches I / griechisches Y / Ypsilon
+- große Freude haben / köstlich amüsieren
 - gut / gutartig / gütig
 - Haar / Haare
+- Hals _(außen)_ / Nacken
+- Hals _(innen)_ / Rachen
+- hauen / schlagen
+- haute / hieb _&rarr; Präteritum von "hauen"_
+- Heuchler / Hypokrat / Pharisäer _(symbolisch)_ / Scheinheiliger
 - Hieb / Schlag
-- Hohn / Parodie / Prank _(dengl.)_ / Scherz / Spott
+- Hohn / Parodie / Prank _(dengl.)_ / Scherz / Spaß / Spott / Ulk
 - horchen / hören
+- horchen / hören / lauschen / zuhören
 - humorvoll / köstlich / lustig / witzig
-- Hunger haben / hungern
+- Hunger haben / hungern _(m. Dat.)_
+- Hurenfilm / Hurerei(abbildung) / Pornografie
+- ich _(Adelige & GOTT)_ / Ich / Wir
+- Ihr / Sie _(direkt)_
 - illegal / illoyal / ungesetzlich / unrecht
 - illoyal / untreu
 - Internet / (weltweites) Netz / World Wide Web
@@ -209,10 +247,7 @@ tags:
 - jemand hat die Pflicht (zu) / jemand muss / jemandem obliegt (zu)
 - jüngst / kürzlich / rezent
 - Kaffee(-Ersatz) / Muckefuck
-- Kalkulation / (Aus-)Rechnung
-- kalkulieren / (aus)rechnen
 - Kammer / Raum / Zimmer
-- Käse / Quatsch / Unsinn
 - Kassette / Musikkassette
 - Kassette / Videokassette
 - Kaste(n) / Keste _(neol.)_ / Kiste
@@ -222,46 +257,56 @@ tags:
 - Kitsch / Tand / Zeug(s)
 - Klavier / Piano
 - Kleinhändler / Kleinunternehmer / Kramer / Krämer
+- Kochtopf / Pott / Topf
 - Kokolores / (völliger) Blödsinn / (völliger) Unsinn
 - kostbar / wertvoll
 - Kugelschreiber / Kugelstift / Kuli
 - kümmern / nicht egal sein / nicht gleich(gültig) sein
 - Kurznachricht / (der/ein) Post / SMS(-Nachricht) / WhatsApp(-Nachricht)
+- Laden / Markt / Supermarkt
 - Langspielplatte / Schallplatte / Vinyl
-- lauschen / (zu)hören
-- liebhaben / liebkosen / lieben
+- Lebensmittelkontor / Supermarkt
+- lieb haben / liebhaben / liebkosen / lieben / umarmen
 - loyal / treu
 - Lupe / Vergrößerungsglas
 - Mannen / Männer
-- mannig(e) / mannigfaltig(e) / viel(e)
-- Medicamen / Medikament(e) / Medizin / Tablette(n)
-- Minne(sang) / Musik / Muße / Tonkunst
+- mannig / mannigfaltig / viel
+- Medicamen / Medikamente / Medizin / Tabletten
+- Minnesang / Musik / Muße / Tonkunst
+- Mund halten / nichts sagen / (still) schweigen
 - Musiker / Spielmann
-- Nahrung / (täglich_[es]_) Brot
-- Nerven... / Neuro(nal)...
-- nicht gehören / schändlich / unangebracht 
-- Ordner / Verzeichnis _&rarr; beim PC_
+- Nerven... / Neuro... / neuronal
+- nicht dürfen / nicht können
+- nüchtern / (innerlich) sauber
 - per Brief / per Post / postalisch
 - persönlich / privat / vertraulich
+- pervers / unnatürlich / widernatürlich
 - Pflicht / Verantwortung
 - pflichtbewusst / verantwortungsvoll
+- Plebs / Pöbel / (niederes) Volk
 - Popmusik / Unterhaltungsmusik
-- Pott / (Klo-)Schüssel / Topf
+- Pott / Schüssel / Topf
 - Präsident / Vorsitzender
 - Pullover / Überzieher
 - Sabbat / Samstag / Sonnabend
-- scherzen / (ver)spotten / veräppeln / verarschen _(vulgä)_ / verhöhnen
+- schändlich sein / (sich) nicht gehören / unangebracht sein
+- scheiden / trennen
+- Scherze machen / scherzen / Spaß machen / spotten / ulken / veräppeln / verarschen _(vulgä)_ / verhöhnen / verspotten
+- schicken / senden / zukommen lassen
 - schmerzen / Schmerzen haben / weh tun &nbsp; _(passiv)_
 - Schreibmaschine / Typenschreiber / Typograf
+- sündigen / verfehlen / unmoralisch handeln/sein
 - Taxi / Taxometer
 - Tinte / Tusche
 - unfair / ungerecht / unrecht / wider die Regeln
-- untersagen / verbieten / (sich) verbitten
+- untersagen / verbieten / verbitten _(m. Dat.)_
 - USA / Vereinigte Staaten (von Amerika)
+- vergeben / verzeihen
 - verletzen / weh tun &nbsp; _(aktiv)_
 - verpennen / verschlafen
 - Worte / Wörter
-- Zet(t) / Zet(t)a
+- Zeta / Zett
+- zuhauen / zuschlagen
 
 # Liste mit Abkürzungen und alternativen Schreibweisen
 - -c- / -k- _&rarr; bei englischen oder lateinischen Fremdwörtern_
@@ -271,33 +316,38 @@ tags:
 - -graf- / -graph-
 - -ic / -ik _&rarr; bei englischen oder lateinischen Fremdwörtern_
 - -r- / -rh- _&rarr; bei griechischen Fremdwörtern_
+- Auto _&rarr; Kurzwort für "Automobil"_
+- Bad _&rarr; Kurzwort für "Badezimmer"_
+- Camera _&rarr; Kurzwort für "Camera Obscura"_
+- Kamera _&rarr; Kurzwort für "Fotokamera" oder "Videokamera"_
 - CD _&rarr; Abkürzung für "Compact Disk"_
 - DVD _&rarr; Abkürzung für "Digital Versatile Disk"_
 - E-Mail _&rarr; Abkürzung für "Electronic Mail"_
 - E-Musik _&rarr; Abkürzung für "ernst(haft)e Musik"_
 - IT _&rarr; Abkürzung für "Information Technology"_
+- Klo _&rarr; Kurzwort für "Closett" oder "Klosett"_
 - LP _&rarr; Abkürzung für "Langspielplatte"_
 - MC _&rarr; Abkürzung für "Music Cassette"_
 - PC _&rarr; Abkürzung für "Personal Computer"_
-- TV _&rarr; Abkürzung für "Television"_
+- TV _&rarr; Abkürzung für "Television" und Kurzwort für "Fernseh(en)" oder "Fernseher"_
 - U-Musik _&rarr; Abkürzung für "Unterhaltungsmusik"_
 - USB _&rarr; Abkürzung für "Universal Serial Bus"_
 - VC _&rarr; Abkürzung für "Video Cassette"_
-- WC _&rarr; Abkürzung für "Water Closet"_
+- WC _&rarr; Abkürzung für "Water Closet" und Synonym für "Klo"_
 
 # Liste mit englischen Archaismen
 - ...ary _(...är)_ / ...ble _(...fach)_ / ...ce(t) _(...mal/...st)_ / ...fold _(...fach)_ / ...ple(x) _(...fach)_ / ...tuple _(...fach)_ / ...tuply _(...mal)_
-  - erst / once / onct / unary
-  - binary / double / dual / twice(t) / twofold
-  - threefold / thrice / ternary / treble / trine / triple(x) / triply
-  - fourfold / quadruple / quadruply
-  - fivefold / quintuple / quintuply
-  - hextuple / hextuply / senary / sextuple / sextuply
-  - heptuple / heptuply / septuple / septuply
-  - eightfold / octuple / octuply
-  - ninefold
-  - decuple / decuply / tenfold
-  - manifold / manyfold / multiple / multiply / severalfold
+	- erst / once / onct / unary
+	- binary / double / dual / twice(t) / twofold
+	- threefold / thrice / ternary / treble / trine / triple(x) / triply
+	- fourfold / quadruple / quadruply
+	- fivefold / quintuple / quintuply
+	- hextuple / hextuply / senary / sextuple / sextuply
+	- heptuple / heptuply / septuple / septuply
+	- eightfold / octuple / octuply
+	- ninefold
+	- decuple / decuply / tenfold
+	- manifold / manyfold / multiple / multiply / severalfold
 - albeit _(obgleich/wenngleich)_
 - behold _(siehe)_ / lo _(siehe)_
 - ereyesterday _(vorgestern)_ / the day before yesterday
