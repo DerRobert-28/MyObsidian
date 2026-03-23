@@ -1,6 +1,9 @@
 {
   "theme": "obsidian",
   "accentColor": "#0080ff",
-  "cssTheme": "Things",
-  "nativeMenus": false
+  "cssTheme": "GitHub Theme",
+  "nativeMenus": false,
+  "enabledCssSnippets": [
+    "default"
+  ]
 }

@@ -1,0 +1,12 @@
+{
+  "styles": {
+    "SYSTEM": {
+      "backgroundColor": "#ff0000",
+      "applyToSubfolders": true,
+      "textColor": "#ffffff",
+      "applyToFiles": true
+    }
+  },
+  "presets": {},
+  "presetOrder": []
+}

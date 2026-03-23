@@ -1,0 +1,35 @@
+---
+created: 23.03.2026 10:50
+tags:
+- arbeit
+- arbeiten
+- bau
+- baustelle
+- baustellen
+- christ
+- christian
+- christlich
+- christly
+- develop
+- development
+- entwicklung
+- improvement
+- performance
+- persoenlichkeit
+- persoenlichkeitsentwicklung
+- personal
+- personality
+- persönlichkeit
+- persönlichkeitsentwicklung
+- self
+- stelle
+- stellen
+- suende
+- suenden
+- sünde
+- sünden
+---
+- [ ] Ich will **GOTT** mehr in meinen Alltag integrieren.
+- [ ] Ich will die sexuelle Selbstbefriedigung stark reduzieren bzw. im Optimalfall sogar ganz darauf verzichten.
+- [ ] Ich will regelmäßiger _gemäß meines Bibelleseplans_ in der Bibel lesen.
+- [ ] Ich will wieder zum **GOTT** gewollten, ehelichen Geschlechtsverkehr zurück.

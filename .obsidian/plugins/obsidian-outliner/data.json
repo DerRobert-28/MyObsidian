@@ -1,0 +1,13 @@
+{
+  "styleLists": false,
+  "debug": false,
+  "stickCursor": "bullet-and-checkbox",
+  "betterEnter": true,
+  "betterVimO": false,
+  "betterTab": false,
+  "selectAll": false,
+  "listLines": false,
+  "listLineAction": "toggle-folding",
+  "dnd": true,
+  "previousRelease": null
+}
