@@ -1,5 +1,5 @@
 ---
-created: 17.03.2026 14:17
+created: 2026-03-17T14:17
 tags:
 - god
 - gott

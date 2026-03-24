@@ -1,7 +1,7 @@
 {
   "theme": "obsidian",
   "accentColor": "#0080ff",
-  "cssTheme": "GitHub Theme",
+  "cssTheme": "Wasp",
   "nativeMenus": false,
   "enabledCssSnippets": [
     "default"

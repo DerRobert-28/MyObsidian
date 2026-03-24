@@ -1,8 +1,13 @@
 ---
-created: 23.03.2026 21:29
+created: 2026-03-23T21:29
 tags:
+- gesetz
+- gesetze
 - grund
 - grundrechte
+- jura
+- juristisch
+- recht
 - rechte
 - ref
 - reference

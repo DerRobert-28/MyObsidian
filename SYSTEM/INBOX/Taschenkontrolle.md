@@ -1,0 +1,34 @@
+---
+created: 2026-03-23T21:41
+tags:
+- gesetz
+- gesetze
+- jura
+- jurist
+- juristisch
+- kontrolle
+- personen
+- personenkontrolle
+- recht
+- rechte
+- ref
+- reference
+- referenz
+- taschen
+- taschenkontrolle
+---
+- &sect;105 StPO Strafverfolgung
+- Art. 2 GG
+- BGH VII ZR 221/95
+- StGB:
+	- &sect;132 Amtsanma&szlig;ung
+	- &sect;164 Falsche Verd&auml;chtigung
+	- &sect;223 K&ouml;rperverletzung
+	- &sect;239 Freiheitsberaubung
+	- &sect;240 N&ouml;tigung (schwerer Fall)
+	- &sect;241 Bedrohung
+	- &sect;242 Diebstahl
+	- &sect;253 Erpressung
+	- &sect;340 K&ouml;rperverletzung (Amt)
+	- &sect;343 Aussageerpressung
+	- &sect;344 Verfolgung Unschuldiger

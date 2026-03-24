@@ -1,5 +1,5 @@
 ---
-created: 15.03.2026 22:09
+created: 2026-03-15T22:09
 tags:
 - akzeptance
 - akzeptanz

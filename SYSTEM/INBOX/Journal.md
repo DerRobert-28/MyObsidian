@@ -1,5 +1,5 @@
 ---
-created: 23.03.2026 20:55
+created: 2026-03-23T20:55
 tags:
 - daily
 - day

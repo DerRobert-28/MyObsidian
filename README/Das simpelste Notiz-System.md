@@ -1,5 +1,5 @@
 ---
-created: 14.03.2026 00:24
+created: 2026-03-14T00:24
 ---
 <iframe
 	allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"

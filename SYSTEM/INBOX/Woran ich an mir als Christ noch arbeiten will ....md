@@ -1,5 +1,5 @@
 ---
-created: 23.03.2026 10:50
+created: 2026-03-23T10:50
 tags:
 - arbeit
 - arbeiten
@@ -19,17 +19,22 @@ tags:
 - persoenlichkeitsentwicklung
 - personal
 - personality
+- personlichkeit
 - persönlichkeit
+- personlichkeitsentwicklung
 - persönlichkeitsentwicklung
 - self
 - stelle
 - stellen
 - suende
 - suenden
+- sunde
 - sünde
+- sunden
 - sünden
 ---
 - [ ] Ich will **GOTT** mehr in meinen Alltag integrieren.
 - [ ] Ich will die sexuelle Selbstbefriedigung stark reduzieren bzw. im Optimalfall sogar ganz darauf verzichten.
-- [ ] Ich will regelmäßiger _gemäß meines Bibelleseplans_ in der Bibel lesen.
+- [ ] Ich will regelm&auml;&szlig;iger _gem&auml;&szlig; meines Bibelleseplans_ in der Bibel lesen.
 - [ ] Ich will wieder zum **GOTT** gewollten, ehelichen Geschlechtsverkehr zurück.
+- [ ] Ich will mehr an bedingungsloser Liebe und Respekt gegen&uuml;ber meinen Mitmenschen (&quot;N&auml;chstenliebe&quot; bzw. &quot;Feindesliebe&quot;) arbeiten;<br>&rarr; zugegebenerma&szlig;en gibt es immer noch Menschen, durch die diese sehr auf die Probe gestellt wird.

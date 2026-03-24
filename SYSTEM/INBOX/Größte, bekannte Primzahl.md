@@ -1,5 +1,5 @@
 ---
-created: 14.03.2026 01:28
+created: 2026-03-141-T01:28
 tags:
 - math
 - mathe

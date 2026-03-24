@@ -1,5 +1,5 @@
 ---
-created: 14.03.2026 20:18
+created: 2026-03-14T20:18
 tags:
 - erfolg
 - erfolgreich

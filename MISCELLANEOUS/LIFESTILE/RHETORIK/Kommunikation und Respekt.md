@@ -1,5 +1,5 @@
 ---
-created: 17.03.2026 23:19
+created: 2026-03-17T23:19
 tags:
 - communication
 - communication-rule

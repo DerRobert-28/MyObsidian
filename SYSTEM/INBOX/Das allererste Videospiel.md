@@ -1,5 +1,5 @@
 ---
-created: 14.03.2026 19:41
+created: 2026-03-14T19:41
 tags:
 - all
 - alle

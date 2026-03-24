@@ -1,5 +1,5 @@
 ---
-created: 14.03.2026 02:07
+created: 2026-03-14T02:07
 tags:
   - angst
   - beer

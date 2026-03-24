@@ -1,5 +1,5 @@
 ---
-created: 14.03.2026 00:23
+created: 2026-03-14T00:23
 ---
 This is your new *vault*.
 
