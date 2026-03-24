@@ -1,0 +1,101 @@
+---
+created: 2026-03-17T02:03
+tags:
+- god
+- gott
+- herr
+- ieshua
+- iesos
+- iesous
+- iesua
+- iesus
+- ioshua
+- iosua
+- jeshua
+- jesos
+- jesous
+- jesua
+- jesus
+- joshua
+- josua
+- lord
+- name
+- namen
+- bezeichnung
+- bezeichnungen
+- bezeichnen
+- yeshua
+- yesua
+- yoshua
+- yosua
+---
+- (der) &quot;Ich bin&quot; (&quot;Ich bin der &apos;Ich bin&apos;.&quot;)
+- (der), der **ER** ist (&quot;Ich bin der, der ich bin.&quot;)
+- (stellvertretendes) S&uuml;hneopfer
+- **CHRISTUS**
+- **GOTT**
+- **GOTTVATER**
+- **HERR** (der Herren)
+- **HERRGOTT**
+- **JESUS** (von Nazareth)
+- **JHWH** / **YHWH**
+- **VATER**
+- absolut
+- Adonai (**mein HERR**)
+- allm&auml;chtig (_El Schaddai_)
+- barmherzig
+- Beistand (**Heiliger Geist**)
+- Brot des Lebens (**JESUS**)
+- Burg (_symbolisch_)
+- El (**GOTT**)
+- Elohim
+- Erl&ouml;ser
+- Alpha und Omega
+- Anfang und Ende
+- Erster und Letzter
+- ewig (_El Olam_)
+- Fels (_symbolisch_)
+- Geist (**GOTTES**)
+- Geist (des **HERRN**)
+- Geist der Wahrheit
+- gerecht
+- gesalbt
+- gnädig
+- gut
+- H&ouml;chster (_El Elyon_)
+- heilig
+- Heiliger Geist
+- himmlisch
+- Hirte (_Psalm 23: &quot;Der **HERR** ist mein Hirte.&quot;_)
+- Hoherpriester (**JESUS**)
+- Immanuel (_aus der Prophezeiung_)
+- Jahwe (_oder &quot;Yahwe&quot;_)
+- JHWH (_oder &quot;YHWH&quot;_)
+- K&ouml;nig (der K&ouml;nige)
+- K&ouml;nig der Juden (**JESUS**)
+- Lamm (**GOTTES**)
+- Leben (**JESUS**)
+- lebendig
+- Ebenbild (**GOTTES**)
+- Licht (der Welt)
+- Logos / Wort (**GOTTES**)
+- Menschensohn (**JESUS**)
+- Messias
+- ehrlich / wahr(haftig)
+- Mittler (**JESUS**)
+- Paraklet (**Heiliger Geist**)
+- Retter
+- Richter
+- Sch&ouml;pfer
+- Schild (_symbolisch_)
+- Sohn (**JESUS**)
+- treu
+- Tröster (**Heiliger Geist**)
+- Vater (**GOTT**)
+- Wahrheit (**JESUS**)
+- Weg (**JESUS**)
+- Weinstock (**JESUS**)
+- wiederauferstanden
+- Yeshua (von Nazareth)
+- Zebaoth
+- Zuflucht (_symbolisch_)

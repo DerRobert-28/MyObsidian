@@ -4,17 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "4b08834293b845ad",
+        "id": "85051b4d8536f456",
         "type": "tabs",
         "children": [
           {
-            "id": "5ba7f7cbd21d0378",
+            "id": "74508cda23ab0fb1",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "MISCELLANEOUS/LIFESTILE/CHRISTLICH/Bezechnungen und Eigenschaften von GOTT.md",
+                "mode": "preview",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Bezechnungen und Eigenschaften von GOTT"
             }
           }
         ]
@@ -180,8 +184,12 @@
       "bases:Create new base": false
     }
   },
-  "active": "5ba7f7cbd21d0378",
+  "active": "74508cda23ab0fb1",
   "lastOpenFiles": [
+    "MISCELLANEOUS/LIFESTILE/CHRISTLICH/GOTTes Namen.md",
+    "MISCELLANEOUS/LIFESTILE/CHRISTLICH/Bezechnungen und Eigenschaften von GOTT.md",
+    "MISCELLANEOUS/LIFESTILE/CHRISTLICH/GOTT.md",
+    "MISCELLANEOUS/LIFESTILE/CHRISTLICH/JESUS - Copy.md",
     "SYSTEM/INBOX/Radikale Ehrlichkeit.md",
     "MISCELLANEOUS/LIFESTILE/CHRISTLICH/Das Evangelium von JESUS CHRISTUS.md",
     "SYSTEM/INBOX/Radikale Akzeptanz #2.md",
@@ -204,10 +212,6 @@
     "SYSTEM/INBOX/Bewusst sprechen #2.md",
     "SYSTEM/INBOX/Bewusst sprechen #1.md",
     "SYSTEM/INBOX/Das allererste Videospiel.md",
-    "SYSTEM/INBOX/Größte, bekannte Primzahl.md",
-    "SYSTEM/INBOX/Bewusst sprechen #2 - Copy.md",
-    "SYSTEM/INBOX/Bewusst sprechen #1 - Copy.md",
-    "SYSTEM/INBOX/Achtsames Essen.md",
     "CALENDAR/New Text Document.txt",
     "CALENDAR/Yearly - Copy",
     "CALENDAR/Yearly",
