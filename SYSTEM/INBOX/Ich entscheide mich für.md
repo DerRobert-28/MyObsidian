@@ -1,0 +1,56 @@
+---
+created: 2026-03-24T01:25
+tags:
+- achtsam
+- achtsamkeit
+- bewusst
+- bewusstsein
+- buddhismus
+- buddhist
+- buddhistisch
+- christ
+- christian
+- christlich
+- christlus
+- entscheiden
+- entscheidung
+- geist
+- gott
+- heilig
+- heilige
+- heiliger
+- heiliger-geist
+- jesus
+- ref
+- reference
+- referenz
+---
+- Achtsamkeit
+- Akzeptanz
+- Barmherzigkeit
+- Bewusstsein
+- Bu&szlig;e
+- Demut
+- Disziplin
+- Ehrlichkeit
+- Freundlichkeit
+- Friede(n) 
+- Geduld
+- Gehorsam
+- Glaube(n)
+- Gnade
+- **GOTT**, den **Himmlischen Vater**,
+	den **Sohn JESUS CHRISTUS**
+	und den **Heiligen Geist**
+- G&uuml;te / Gutm&uuml;tigkeit
+- Liebe
+- Mitgef&uuml;hl / Mitleid
+- Moral
+- Positivit&auml;t
+- Respekt
+- Reue
+- Selbstlosigkeit
+- Verantwortung
+- Vergebung
+- Vertrauen
+- Wahrheit

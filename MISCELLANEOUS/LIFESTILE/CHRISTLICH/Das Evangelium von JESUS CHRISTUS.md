@@ -65,6 +65,13 @@ tags:
 		<i>(Evangelium in 4 Worten)</i>
 	</li>
 	<li>
+		JESUS starb f&uuml;r dich.
+		<br>
+		Du kannst freigesprochen werden.
+		<br>
+		<i>(Evangelium in 8 Worten)</i>
+	</li>
+	<li>
 		Denn so sehr hat <b>GOTT</b> diese Welt geliebt,
 		dass er seinen eingeborenen <b>SOHN</b> hergab,
 		damit alle,

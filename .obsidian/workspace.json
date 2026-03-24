@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "231285993eedae43",
+        "id": "4b08834293b845ad",
         "type": "tabs",
         "children": [
           {
-            "id": "859a1af9ffd753c4",
+            "id": "5ba7f7cbd21d0378",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "MISCELLANEOUS/YOUTUBE/THE GRIM/VIDEOS/qKXAzllD4ds.md",
-                "mode": "preview",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "qKXAzllD4ds"
+              "title": "New tab"
             }
           }
         ]
@@ -184,10 +180,24 @@
       "bases:Create new base": false
     }
   },
-  "active": "859a1af9ffd753c4",
+  "active": "5ba7f7cbd21d0378",
   "lastOpenFiles": [
-    "MISCELLANEOUS/YOUTUBE/THE GRIM/VIDEOS/Td9tYfG8cpQ.md",
+    "SYSTEM/INBOX/Radikale Ehrlichkeit.md",
+    "MISCELLANEOUS/LIFESTILE/CHRISTLICH/Das Evangelium von JESUS CHRISTUS.md",
+    "SYSTEM/INBOX/Radikale Akzeptanz #2.md",
+    "SYSTEM/INBOX/Radikale Akzeptanz #1.md",
+    "SYSTEM/INBOX/Radikale Akzeptanz #2 - Copy.md",
+    "SYSTEM/INBOX/Radikale Akzeptanz #1 - Copy.md",
+    "SYSTEM/INBOX/Jammerfasten #2.md",
+    "SYSTEM/INBOX/Jammerfasten #2 - Copy.md",
+    "SYSTEM/INBOX/Ich entscheide mich für.md",
+    "SYSTEM/INBOX/Jammerfasten #1 - Copy.md",
+    "SYSTEM/INBOX/Jammerfasten #1.md",
+    "SYSTEM/INBOX/Woran ich an mir als CHRIST noch arbeiten will ....md",
+    "SYSTEM/INBOX/Achtsames Essen - Copy.md",
     "MISCELLANEOUS/YOUTUBE/THE GRIM/VIDEOS/qKXAzllD4ds.md",
+    "SYSTEM/INBOX/Woran ich an mir als CHRIDTT noch arbeiten will ....md",
+    "MISCELLANEOUS/YOUTUBE/THE GRIM/VIDEOS/Td9tYfG8cpQ.md",
     "2016-01-10.md",
     "SYSTEM/INBOX/Drei Siebe des Sokrates.md",
     "SYSTEM/INBOX/Excel-Spiele.md",
@@ -197,21 +207,7 @@
     "SYSTEM/INBOX/Größte, bekannte Primzahl.md",
     "SYSTEM/INBOX/Bewusst sprechen #2 - Copy.md",
     "SYSTEM/INBOX/Bewusst sprechen #1 - Copy.md",
-    "SYSTEM/INBOX/Achtsames Essen - Copy.md",
     "SYSTEM/INBOX/Achtsames Essen.md",
-    "SYSTEM/INBOX/Woran ich an mir als Christ noch arbeiten will ....md",
-    "SYSTEM/INBOX/Achtsames essen.md",
-    "SYSTEM/INBOX/Achtsames Eessen.md",
-    "SYSTEM/INBOX/Grundrechte - Copy.md",
-    "MISCELLANEOUS/LIFESTILE/CHRISTLICH/Das Evangelium von JESUS CHRISTUS.md",
-    "SYSTEM/INBOX/Bewerbungsvorlage.md",
-    "SYSTEM/INBOX/Wegnahme von Besitz und Eigentum.md",
-    "SYSTEM/INBOX/Taschenkontrolle.md",
-    "2026-03-23.md",
-    "SYSTEM/INBOX/Personenkontrolle.md",
-    "SYSTEM/INBOX/Taschenkontrolle - Copy.md",
-    "SYSTEM/INBOX/Personalausweis-Kopie.md",
-    "SYSTEM/INBOX/Personenkontrolle - Copy.md",
     "CALENDAR/New Text Document.txt",
     "CALENDAR/Yearly - Copy",
     "CALENDAR/Yearly",
