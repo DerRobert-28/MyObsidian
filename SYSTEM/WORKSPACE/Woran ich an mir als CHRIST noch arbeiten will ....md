@@ -33,11 +33,14 @@ tags:
 - sunden
 - sünden
 ---
-- [ ] Ich will **GOTT** mehr gehorchen.
-- [ ] Ich will **GOTT** mehr in meinen Alltag integrieren.
+- [ ] Ich will **GOTT** mehr gehorchen, mich mehr **SEINEM** Weg angleichen.
+- [ ] Ich will **GOTT** mehr in meinen Alltag integrieren (bspw. durch Gebet).
+- [ ] Ich will allgemein achtsamer und bewusster leben.
 - [ ] Ich will auf&ouml;ren, andere st&auml;ndig und unn&ouml;tigerweise zu verbessern oder gar zu berichtigen.
 - [ ] Ich will die sexuelle Selbstbefriedigung stark reduzieren bzw. im Optimalfall sogar ganz darauf verzichten.
 - [ ] Ich will mehr an bedingungsloser Liebe und Respekt gegen&uuml;ber meinen Mitmenschen (&quot;N&auml;chstenliebe&quot; bzw. &quot;Feindesliebe&quot;) arbeiten;<br>&rarr; zugegebenerma&szlig;en gibt es immer noch Menschen, durch welche diese Liebe <u>sehr</u> auf die Probe gestellt wird.
+- [ ] Ich will mein Ego und meinen Stolz m&ouml;glichst vernichten _(Stichwort: t&auml;glich sein Kreuz auf sich nehmen)_
+- [ ] Ich will mich weniger auf KI, also auf k&uuml;nstliche, sondern mehr auf (meine) nat&uuml;rliche Intelligenz verlassen.
 - [ ] Ich will regelm&auml;&szlig;iger _gem&auml;&szlig; meines Bibelleseplans_ in der Bibel lesen.
 - [ ] Ich will weniger &quot;immer Recht haben&quot; wollen
 - [ ] Ich will wieder zum **GOTT** gewollten, ehelichen Geschlechtsverkehr zurück.

@@ -29,11 +29,12 @@ tags:
 - yoshua
 - yosua
 ---
-- (der) &quot;Ich bin&quot; (&quot;Ich bin der &apos;Ich bin&apos;.&quot;)
-- (der), der **ER** ist (&quot;Ich bin der, der ich bin.&quot;)
-- (stellvertretendes) S&uuml;hneopfer
+- (der) &quot;**ICH** bin&quot; _(&quot;**ICH** bin der &apos;**ICH** bin&apos;.&quot;)_
+- (der), der **ER** ist _(&quot;**ICH** bin der, der **ICH** bin.&quot;)_
 - **CHRISTUS**
 - **GOTT**
+- **GOTT** Israels
+- **GOTT** vom Sinai
 - **GOTTVATER**
 - **HERR** (der Herren)
 - **HERRGOTT**
@@ -42,60 +43,60 @@ tags:
 - **VATER**
 - absolut
 - Adonai (**mein HERR**)
-- allm&auml;chtig (_El Schaddai_)
-- barmherzig
-- Beistand (**Heiliger Geist**)
-- Brot des Lebens (**JESUS**)
-- Burg (_symbolisch_)
-- El (**GOTT**)
-- Elohim
-- Erl&ouml;ser
+- allm&auml;chtig _(El Schaddai)_ / der Allm&auml;chtige
 - Alpha und Omega
 - Anfang und Ende
+- barmherzig / der Barmherzige
+- Beistand _(**Heiliger Geist**)_
+- Brot des Lebens _(**JESUS**)_
+- Burg _(symbolisch)_
+- Ebenbild (**GOTTES**)
+- ehrlich / wahr(haftig)
+- El _(**GOTT**)_ / Elohim
+- Erl&ouml;ser
 - Erster und Letzter
-- ewig (_El Olam_)
-- Fels (_symbolisch_)
+- ewig _(El Olam)_ / der Ewige
+- Fels _(symbolisch)_
 - Geist (**GOTTES**)
 - Geist (des **HERRN**)
 - Geist der Wahrheit
-- gerecht
-- gesalbt
-- gnädig
-- gut
-- H&ouml;chster (_El Elyon_)
-- heilig
+- gerecht / der (absolut) Gerechte
+- gesalbt / der Gesalbte
+- gnädig / der Gnädige
+- gut / Guter **GOTT**
+- H&ouml;chster _(El Elyon)_
+- heilig / der Heilige
 - Heiliger Geist
 - himmlisch
-- Hirte (_Psalm 23: &quot;Der **HERR** ist mein Hirte.&quot;_)
-- Hoherpriester (**JESUS**)
-- Immanuel (_aus der Prophezeiung_)
-- Jahwe (_oder &quot;Yahwe&quot;_)
-- JHWH (_oder &quot;YHWH&quot;_)
-- K&ouml;nig (der K&ouml;nige)
-- K&ouml;nig der Juden (**JESUS**)
+- Hirte _(Psalm 23: &quot;Der **HERR** ist mein Hirte.&quot;)_
+- Hoherpriester _(**JESUS**)_
+- Immanuel _(aus der Prophezeiung)_
+- Jahwe _(oder &quot;Yahwe&quot;)_
+- JHWH _(oder &quot;YHWH&quot;)_
+- K&ouml;nig _(der K&ouml;nige)_
+- K&ouml;nig der Juden _(**JESUS**)_
 - Lamm (**GOTTES**)
-- Leben (**JESUS**)
-- lebendig
-- Ebenbild (**GOTTES**)
+- Leben _(**JESUS**)_
+- lebendig / der lebendige **GOTT**
 - Licht (der Welt)
 - Logos / Wort (**GOTTES**)
 - Menschensohn (**JESUS**)
 - Messias
-- ehrlich / wahr(haftig)
-- Mittler (**JESUS**)
-- Paraklet (**Heiliger Geist**)
+- Mittler _(**JESUS**)_
+- Paraklet _(**Heiliger Geist**)_
 - Retter
-- Richter
+- Richter _(absolut gerechtt)_
+- S&uuml;hneopfer _(stellvertretend)_
 - Sch&ouml;pfer
-- Schild (_symbolisch_)
-- Sohn (**JESUS**)
-- treu
-- Tröster (**Heiliger Geist**)
-- Vater (**GOTT**)
-- Wahrheit (**JESUS**)
-- Weg (**JESUS**)
-- Weinstock (**JESUS**)
+- Schild _(symbolisch)_
+- Sohn _(**JESUS**)_
+- treu / der Treue
+- Tröster _(**Heiliger Geist**)_
+- Vater _(**GOTT**)_
+- Wahrheit _(**JESUS**)_
+- Weg _(**JESUS**)_
+- Weinstock _(**JESUS**)_
 - wiederauferstanden
 - Yeshua (von Nazareth)
 - Zebaoth
-- Zuflucht (_symbolisch_)
+- Zuflucht _(symbolisch)_
