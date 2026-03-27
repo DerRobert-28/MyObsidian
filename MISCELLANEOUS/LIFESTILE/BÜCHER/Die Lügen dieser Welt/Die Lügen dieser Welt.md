@@ -3,10 +3,23 @@ created: 2026-03-26T04:25
 tags:
 - article
 - artikel
+- black
+- blackandwhite
+- blackandwhitethink
+- blackandwhitethinking
+- blackwhite
+- blackwhitethink
+- blackwhitethinking
 - book
 - buch
+- conspiracy
+- conspiracy-theory
+- conspiracytheory
+- denken
 - e-book
 - ebook
+- gedacht
+- gedanke
 - lie
 - lies
 - luege
@@ -15,23 +28,64 @@ tags:
 - lüge
 - lugen
 - lügen
+- micro
 - microsoft
+- microsoft-powerpoint
 - microsoft-word
 - ms
+- ms-powerpoint
 - ms-word
 - pdf
+- point
+- power
+- powerpoint
+- practical
+- practise
+- praesentation
+- praktisch
+- prasentation
+- präsentation
+- prasentieren
+- präsentieren
+- praxis
+- present
+- presentate
+- presentation
+- schwarz
+- schwarz-weis-denken
+- schwarz-weiss-denken
+- schwarz-weiß-denken
+- schwarzweisdenken
+- schwarzweissdenken
+- schwarzweißdenken
+- soft
+- theoretical
+- theoretisch
+- theorie
+- theory
+- thought
 - truth
 - truths
+- verschwoerung
+- verschwoerungstheorie
+- verschworung
+- verschwörung
+- verschworungstheorie
+- verschwörungstheorie
 - wahr
 - wahres
 - wahrheit
 - wahrheiten
+- weiss
+- weiß
+- white
 - word
 ---
 
 # ARTIKEL
-- [L&uuml;gen und Wahrheiten](../../CHRISTLICH/Lügen%20und%20Wahrheiten.md)
+- ~~[L&uuml;gen und Wahrheiten](../../CHRISTLICH/Lügen%20und%20Wahrheiten.md)~~
 
 # BUCH
-- [Die L&uuml;gen dieser Welt (in WORD bearbeiten)](./Die%20Lügen%20dieser%20Welt.docx)
+- [Die L&uuml;gen dieser Welt (in POWERPOINT bearbeiten)](./Die%20Lügen%20dieser%20Welt.pptx)
+- ~~[Die L&uuml;gen dieser Welt (in WORD bearbeiten)](./Die%20Lügen%20dieser%20Welt.docx)~~
 - [Die L&uuml;gen dieser Welt (PDF)](./Die%20Lügen%20dieser%20Welt.pdf)
