@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "2e5ff4217f37e184",
+        "id": "516dd9b2bd3154b9",
         "type": "tabs",
         "children": [
           {
-            "id": "ca84905478d9b00d",
+            "id": "a485fc93aa655707",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "MISCELLANEOUS/LIFESTILE/CHRISTLICH/Lügen und Wahrheiten.md",
-                "mode": "preview",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Lügen und Wahrheiten"
+              "title": "New tab"
             }
           }
         ]
@@ -184,22 +180,24 @@
       "bases:Create new base": false
     }
   },
-  "active": "ca84905478d9b00d",
+  "active": "a485fc93aa655707",
   "lastOpenFiles": [
-    "MISCELLANEOUS/LIFESTILE/BÜCHER/Die Lügen dieser Welt/ppt1C40.tmp",
-    "MISCELLANEOUS/LIFESTILE/BÜCHER/Die Lügen dieser Welt/pptBC92.tmp",
-    "MISCELLANEOUS/LIFESTILE/BÜCHER/Die Lügen dieser Welt/48D944D.tmp",
-    "MISCELLANEOUS/LIFESTILE/BÜCHER/Die Lügen dieser Welt/mso2B62.tmp",
-    "MISCELLANEOUS/LIFESTILE/BÜCHER/Die Lügen dieser Welt/mso1549.tmp",
-    "MISCELLANEOUS/LIFESTILE/BÜCHER/Die Lügen dieser Welt/pptA651.tmp",
-    "MISCELLANEOUS/LIFESTILE/BÜCHER/Die Lügen dieser Welt/C52B5CA7.tmp",
-    "MISCELLANEOUS/LIFESTILE/BÜCHER/Die Lügen dieser Welt/ppt96EF.tmp",
-    "MISCELLANEOUS/LIFESTILE/BÜCHER/Die Lügen dieser Welt/ppt855A.tmp",
-    "MISCELLANEOUS/LIFESTILE/BÜCHER/Die Lügen dieser Welt/ppt33AF.tmp",
-    "MISCELLANEOUS/LIFESTILE/BÜCHER/Die Lügen dieser Welt/pptD429.tmp",
+    "MISCELLANEOUS/LIFESTILE/BÜCHER/Der freie Christ/download.png",
+    "MISCELLANEOUS/LIFESTILE/BÜCHER/Der freie Christ/download.png.opdownload",
+    "MISCELLANEOUS/LIFESTILE/BÜCHER/Der freie Christ/Cover.zip",
+    "MISCELLANEOUS/LIFESTILE/BÜCHER/Der freie Christ/Cover.zip.opdownload",
+    "MISCELLANEOUS/LIFESTILE/BÜCHER/Der freie Christ/Der freie Christ.docx.html",
+    "MISCELLANEOUS/LIFESTILE/BÜCHER/Der freie Christ/~$r freie Christ.docx",
+    "MISCELLANEOUS/LIFESTILE/BÜCHER/Der freie Christ/FreeChristian.jpeg",
+    "MISCELLANEOUS/LIFESTILE/BÜCHER/Der freie Christ/FreeChristian.jpeg.opdownload",
+    "MISCELLANEOUS/LIFESTILE/BÜCHER/Der freie Christ/FreeChristian.htm",
+    "MISCELLANEOUS/LIFESTILE/BÜCHER/Der freie Christ/FreeChristian.htm.opdownload",
+    "MISCELLANEOUS/LIFESTILE/BÜCHER/Der freie Christ/Der freie Christ.docx",
+    "MISCELLANEOUS/LIFESTILE/BÜCHER/Der freie Christ/Der freie Christ.docx.opdownload",
+    "MISCELLANEOUS/LIFESTILE/BÜCHER/Die Lügen dieser Welt/75204d01-caa8-4875-b936-639990d79bf0.png",
+    "MISCELLANEOUS/LIFESTILE/CHRISTLICH/Lügen und Wahrheiten.md",
     "MISCELLANEOUS/LIFESTILE/BÜCHER/Die Lügen dieser Welt/meme69.png",
     "MISCELLANEOUS/LIFESTILE/BÜCHER/Die Lügen dieser Welt/Die Lügen dieser Welt.md",
-    "MISCELLANEOUS/LIFESTILE/CHRISTLICH/Lügen und Wahrheiten.md",
     "MISCELLANEOUS/LIFESTILE/CHRISTLICH/image.png",
     "MISCELLANEOUS/LIFESTILE/CHRISTLICH/Licht vs. Dunkelheit.md",
     "MISCELLANEOUS/LIFESTILE/RHETORIK/Kommunikation und Respekt.md",
@@ -212,7 +210,6 @@
     "MISCELLANEOUS/YOUTUBE/Curiosa/VIDEOS/The butler trick to fix your discipline instantly.md",
     "SYSTEM/INBOX/The butler trick to fix your discipline instantly.md",
     "MISCELLANEOUS/YOUTUBE/Curiosa/The butler trick to fix your discipline instantly.md",
-    "MISCELLANEOUS/LIFESTILE/BÜCHER/Die Lügen dieser Welt/75204d01-caa8-4875-b936-639990d79bf0.png",
     "MISCELLANEOUS/BÜCHER/Die Lügen dieser Welt/Die Lügen dieser Welt.md",
     "MISCELLANEOUS/BÜCHER/Die Lügen dieser Welt/75204d01-caa8-4875-b936-639990d79bf0.png",
     "MISCELLANEOUS/LIFESTILE/BÜCHER/Lügen und Wahrheiten.md",
@@ -231,7 +228,6 @@
     "README/Notizen [Ordner].jpg",
     "README/Notizen [Typen].jpg",
     "SYSTEM/FILES/Excel-StadtLandFluss.png",
-    "SYSTEM/FILES/Excel-Schach.png",
     "Untitled.canvas",
     "Untitled 1.canvas",
     "NOTES/INBOX/Untitled.canvas"

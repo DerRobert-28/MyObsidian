@@ -195,7 +195,7 @@ tags:
 - Fernsehen / Television
 - Fernsprechapparat / Fernsprecher / Fernsprechgerät / Telefon
 - fies / gemein / link / nicht nett / rüde
-- Filiale / Firma / (kaufmännisches) Büro / Kontor
+- Filiale / Firma / (kaufmänisches) Büro / Kontor / Niederlassung
 - Firlefanz / (unnötiges) Zeug(s)
 - fix / hurtig / schnell
 - Fornikation / Hurerei / Pornie / Prostitution / (sexuelle) Unmoral / Unzucht
@@ -212,6 +212,7 @@ tags:
 - geheim / intim / vertraulich
 - gehorchen / gehören
 - gehören / geschicken
+- Geländewagen / Jeep
 - gemein / gemeinsam / gleichzeitig
 - Genus / Geschlecht / Sex
 - gerecht / gesetzlich / pflichtbewusst / legal / loyal / rechtens
