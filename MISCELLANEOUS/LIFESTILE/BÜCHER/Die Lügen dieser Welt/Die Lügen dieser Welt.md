@@ -86,6 +86,6 @@ tags:
 - ~~[L&uuml;gen und Wahrheiten](../../CHRISTLICH/Lügen%20und%20Wahrheiten.md)~~
 
 # BUCH
-- [Die L&uuml;gen dieser Welt (in POWERPOINT bearbeiten)](./Die%20Lügen%20dieser%20Welt%20(A5).pptx)
+- [Die L&uuml;gen dieser Welt (in POWERPOINT bearbeiten)](./Die%20Lügen%20dieser%20Welt.pptx)
 - ~~[Die L&uuml;gen dieser Welt (in WORD bearbeiten)](./Die%20Lügen%20dieser%20Welt.docx)~~
 - [Die L&uuml;gen dieser Welt (PDF)](./Die%20Lügen%20dieser%20Welt.pdf)
