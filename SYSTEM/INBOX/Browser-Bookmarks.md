@@ -29,6 +29,9 @@ tags:
 ---
 # BOOKMARKS
 
+## HTML
+- [Exported from OperaGX](./bookmarks_4_3_26.html)
+
 ## 0-9
 - [(124) AllSpuffyScenes 6x08 Scoobies - The Identities - YouTube](https://www.youtube.com/watch?v=1PHdzz4HLyI)
 - [1. Mose 1 - Lutherbibel 2017 (LU17) - die-bibel.de](https://www.die-bibel.de/bibeln/online-bibeln/lesen/LU17/GEN.1/1.-Mose-1)
