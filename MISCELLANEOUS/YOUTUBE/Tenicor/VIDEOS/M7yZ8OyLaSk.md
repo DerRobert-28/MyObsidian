@@ -39,14 +39,14 @@ tags:
 	Somewhere,
 	an accident or act of negligence occurred,
 	and someone died or was seriously injured.
-	That’s why these rules exist.
+	That&apos;s why these rules exist.
 	Someone has died for the rules
 	- so who are you to dismiss them as irrelevant or unimportant?
 	<br>
 	In this video,
-	we’ll cover the universal firearm handling rules:
+	we&apos;ll cover the universal firearm handling rules:
 	what they are and how they must guide your actions every time you handle a firearm.
-	We’ll also discuss common range rules and introduce principles of positions of the gun. 
+	We&apos;ll also discuss common range rules and introduce principles of positions of the gun. 
 	<ol>
 		<li>
 			All guns are always loaded.
@@ -79,318 +79,328 @@ tags:
 
 ## Transkript
 <p style="text-align:justify">
-	The only reason these rules exist is cuz they're written in blood.
+	The only reason these rules exist is,
+	&apos;cause they&apos;re written in blood.
 	Somewhere,
-	sometime an act of negligence occurred and someone was seriously injured or died.
-	That's why these rules exist.
+	sometime an act of negligence occurred,
+	and someone was seriously injured or died.
+	That&apos;s why these rules exist.
 	Someone died for them.
 	So,
 	who are you to dismiss them as irrelevant or unimportant?
 	So,
 	in this video,
-	we'll cover the universal firearms handling rules,
+	we&apos;ll cover the Universal Firearms Handling Rules,
 	what they are,
 	and how they should guide your actions anytime you handle a firearm.
-	We'll also discuss common range rules and introduce principles for positions of the gun.
+	We&apos;ll also discuss common range rules,
+	and introduce principles for positions of the gun.
+	<br>
+	<br>
 	So,
 	first off,
-	what are the universal firearm handling rules?
-	Number one,
-	all guns are always loaded.
-	Number two,
-	never point a gun at anything you're not willing to shoot or destroy.
-	Number three,
-	keep your finger off the trigger until your sights are on the target.
-	And number four,
-	be sure of your target and what's behind and beyond it.
-	Let's look at the name,
-	universal firearms handling rules.
-	The first component there is universal.
-	Universal means they're for all places,
-	all times,
-	everywhere.
-	They're not just range rules or not just match rules.
-	They are to affect all areas of your life,
-	ot just when you're at the range,
-	but when you're getting ready for the day.
-	And they also even apply in the middle of a gunfight.
-	The second part of this is that they're for firearms,
-	actual guns,
-	not gun parts,
-	not dummy guns,
-	not toy guns.
-	They only apply to actual working firearms.
-	If you have a toy gun,
-	the purpose of the toy gun is to go do toy gun things and have fun.
-	The purpose of the dummy training gun is to not use your actual real gun,
-	but use the dummy training gun for weapons retention and other fighting stuff.
-	So to try to apply these rules to that doesn't really make any sense.
-	In the same manner,
-	if I have just a part of a gun,
-	the universal firearm handling rules don't apply to a part of the gun.
-	They only apply to the actual working gun.
-	So then the next part is that there are handling rules.
-	So they're only things for handling the gun.
-	[wip]
-	So if the gun is sitting on the
-	table and I walk in front of the gun,
-	that is not a violation of the universal
-	firearm handling rules cuz I'm not
-	holding the gun. If the gun is in my
-	holster, it is secure in the holster and
-	it's pointed at myself or it's securing
-	the holster at the hip and I bend over
-	and it points it at someone else, it is
-	not a violation of the universal
-	firearms handling rules cuz I'm not
-	actually handling the gun at that point.
-	So, let's break down each individual
-	rule to try to understand them better.
-	So, the first one is going to be all
-	guns are always loaded. I'm going to get
-	a lot of hate on that one cuz people
-	don't like that version. That version is
-	the classical version. Most people
-	change it into something like treat all
-	guns as if they're loaded or treat all
-	guns as if loaded unless you've verified
-	that they're not. The problem I have
-	with that is you end up with two sets of
-	gun handling rules. You have a set of
-	gun handling rules for dangerous loaded
-	guns and then another set of gun
-	handling rules for safe unloaded guns.
-	But the problem is they end up mixing it
-	up and the gun's actually loaded and
-	they end up shooting themselves or they
-	end up shooting someone else. And I know
-	people who have done that. They have
-	thought the gun is unloaded and they
-	shot themselves in the hand. They
-	thought the gun was unloaded. They shot
-	their friend in the side of the head.
-	Stuff like that happens on the regular.
-	Typically what you see in a news article
-	is after like the uncle shot his nephew
-	when he was showing them a gun. He's
-	like, "Oh, I didn't think it was
-	loaded." What typically happens before
-	the accident, someone hands you the gun
-	and and they're like, "Hey, is that
-	loaded?" And they're like, "No, don't
-	worry. It's unloaded." And then that
-	changes behavior and the accident
-	happens. So, what you don't want to have
-	is two sets of gun handling rules. one
-	for dangerous guns that are loaded and a
-	different one for supposed safe guns
-	that are unloaded. You want to have one
-	way of thinking about the gun and one
-	way to handle the gun. All guns are
-	always loaded is my preference and it's
-	my preference because that phrasiology,
-	that terminology bothers me because I
-	know it's not true, but it forces me to
-	act a certain way and believe about the
-	gun a certain way so that I don't mix
-	things up. And all guns are always
-	loaded. So number two is never point a
-	gun at anything you're not willing to
-	shoot or destroy. The key there is like
-	the willingness of the thing. Do I
-	really want to shoot the floor of my
-	house or the wall of my house? No, I
-	don't want to. But given the
-	circumstances, I'd rather shoot the
-	floor than shoot my hand. Shooting the
-	floor is not catastrophic. It is a safe
-	place and we can fix that. Whereas
-	shooting myself in the hand is really
-	hard to fix. Shooting my friend in the
-	foot is really hard to fix. So never
-	point the gun at anything you're not
-	willing to shoot or destroy. Number
-	three is keep your finger off the
-	trigger until your sights are on the
-	target. Another way to talk about that
-	is to keep your finger indexed. And what
-	I mean by indexed is your finger is not
-	just off the trigger because technically
-	this is off the trigger, right? But
-	obviously my finger is inside the
-	trigger guard but not touching the
-	trigger. This is also off the trigger.
-	This is what we mean is I'm indexed high
-	not just on the frame but probably
-	touching the slide. And if I look
-	through the trigger guard from the
-	opposite side, you can't see any trigger
-	finger. It's nice and high. And the
-	reason why we don't want it to drift
-	down here low is a couple reasons. One
-	is like human startle reflex. So when
-	you're surprised, your body has a
-	natural inclination to clinch up. And so
-	if my finger is floating inside the
-	trigger guard or just outside the
-	trigger guard and I tense up, what's
-	going to happen is I might pull the
-	trigger. If my finger is offline from
-	that, it's much more difficult for me to
-	do that. The other one is going to be
-	sympathetic response or overflow effect.
-	So this rule wasn't always there. This
-	is the last one that was added. People
-	used to run around with their fingers on
-	the trigger and people oftentimes they
-	had either an active safety or they had
-	this 800lb double-action revolver
-	trigger and it was really hard to break
-	the shot. But then with the introduction
-	of semi-autos and lighter trigger pulls
-	in the '8s, cops went around NDing all
-	the time and they're like, "Well, that's
-	a bad idea cuz you might ND into
-	somebody, which happened, and we
-	shouldn't do that." And so, how about we
-	keep our finger off the trigger until
-	our sights are on the target. The reason
-	these rules exist is cuz they're written
-	in blood. somebody died or something
-	catastrophic happened and that's why
-	these rules exist. With rule number
-	three, a common argument against it is
-	well, you're violating the rule if
-	you're shooting from retention because
-	you're not looking through your sights.
-	And the rule isn't keep your finger off
-	the trigger until you are looking
-	through the sights and have verified
-	your target. It's keep your finger off
-	the trigger until your sights are on the
-	target. And so if you've done retention
-	shooting and you know where this bullet
-	is going to go, it is not a violation of
-	the universal firearm handling rules to
-	pull the trigger in this instance,
-	right? Cuz I know with reasonable
-	accuracy exactly where my bullet's going
-	to go. And obviously that only works for
-	a target that is right in front of me.
-	That doesn't work for a target that is
-	10 yards away. So the final rule is be
-	sure of your target and what's behind
-	and beyond it. You want to understand
-	that you are responsible for the final
-	resting place of every bullet that comes
-	out of the gun. So whether that is at
-	the range or whether that is out hunting
-	or whether that's in the middle of a
-	gunfight, you're responsible for the
-	final resting place of the bullet. If
-	you're shooting at some sort of indoor
-	range or something like that, insurance
-	companies and lawyers have already
-	decided as long as you shoot into the
-	burm, you're good to go. And the same
-	way if you go out into the woods and you
-	have a nice big hill or back stop, you
-	kind of set I know I'm okay with where
-	the rounds are going to impact. But if
-	you're hunting or if you are in the
-	middle of a gunfight, you need to be
-	certain of where those rounds land. So
-	be sure of your target and what's behind
-	and beyond it. So you need to understand
-	what is your ability to aim in and pull
-	the trigger and break a shot and what
-	level of accuracy do you need at a given
-	distance to ensure that the bullet
-	impacts what you intend it to and not
-	just impacts what you intend it to, but
-	doesn't overpenetrate and hit something
-	beyond your intended target. One of the
-	things you may need to do is maneuver.
-	If it's just you lined up with the
-	target you intend to shoot, pretty
-	straightforward. But if you have other
-	people or innocent people that are
-	between you and the target, you might
-	have to maneuver right or left or
-	maneuver high or low in order to get the
-	proper angle so that you can engage that
-	target without hitting something you
-	don't intend to. So that would be an
-	application of this rule. Be sure of
-	your target and what's behind and beyond
-	it. So those are the universal firearm
-	healing rules. And often times people
-	will they'll be like four rules is too
-	many. I can't remember them. Or I think
-	we could make it simpler because they're
-	redundant. But the whole point is, yes,
-	they are redundant. You have to violate
-	two rules. You have to be pointing at
-	something with your finger on the
-	trigger for something catastrophic to
-	happen. Cuz you could walk around all
-	day with your finger off the trigger
-	pointing the gun at everybody and you'd
-	just be a jerk and nothing bad's going
-	to happen. And in like manner, you could
-	walk around all day with your finger on
-	the trigger and as long as you keep it
-	pointed a safe direction, you could be
-	firing rounds off all day into the floor
-	or whatever and nothing catastrophic is
-	going to happen. So it is redundant. you
-	have to do multiple things. So the first
-	rule you have a mindset piece. The
-	second two rules you have applying
-	safety so that nothing catastrophic
-	happens and the fourth rule is like
-	practical application in and around
-	things. It is a pretty wellthoughtout
-	system of rules and it works pretty well
-	if you actually follow them. So another
-	thing people try to replace rule one
-	with know the condition of your weapon
-	system at all times with the idea that
-	if you know the condition of your weapon
-	system at all times that you don't have
-	to worry about the other stuff. And I
-	get that and it seems like a more mature
-	approach. The problem with it is it's
-	dependent upon you. It's dependent upon
-	you being right. And it's dependent upon
-	the idea that you are right all the
-	time. And I know that I'm not right all
-	the time. And I know that in other parts
-	of my life, particularly in business,
-	like building systems and processes that
-	run without me or ensure that we do the
-	right thing even though we might intend
-	to do the right thing, but we fail in
-	certain areas. I know that is a better,
-	more efficient and more productive way
-	to do things. That's why the rules or
-	the system is better than just knowing
-	the condition of your weapon system at
-	all times. It doesn't mean that's not
-	important. In fact, when I talk about
-	it, I usually like add that to the end
-	because it is a safety thing. Because if
-	you are getting ready for the day and
-	you don't actually verify the condition
-	of your gun and then you go out and
-	something catastrophic happens and you
-	need to use your gun in a lethal force
-	confrontation, but it's not loaded, that
-	is obviously a pretty significant safety
-	violation. On the range, if we're
-	training and the drill is set up your
-	gun a certain way with a round in the
-	chamber and two rounds in the magazine
+	what are the Universal Firearm Handling Rules?
+	<ol>
+		<li>
+			Number one,
+			all guns are always loaded.
+		</li>
+		<li>
+			Number two,
+			never point a gun at anything you&apos;re not willing to shoot or destroy.
+		</li>
+		<li>
+			Number three,
+			keep your finger off the trigger until your sights are on the target.
+		</li>
+		<li>
+			And number four,
+			be sure of your target and what&apos;s behind and beyond it.
+		</li>
+	</ol>
+	Let&apos;s look at the name:
+	&quot;Universal Firearms Handling Rules&quot;.
+	<ul>
+		<li>
+			The first component there is &quot;Universal&quot;.
+			Universal means,
+			they&apos;re for all places,
+			all times,
+			everywhere.
+			They&apos;re not just range rules,
+			or not just match rules.
+			They are to affect all areas of your life,
+			or just when you&apos;re at the range,
+			but when you&apos;re getting ready for the day.
+			And they also even apply in the middle of a gunfight.
+		</li>
+		<li>
+			The second part of this is,
+			that they&apos;re for firearms,
+			actual guns,
+			not gun parts,
+			not dummy guns,
+			not toy guns.
+			They only apply to actual working firearms.
+			If you have a toy gun,
+			the purpose of the toy gun is to go do toy gun things and have fun.
+			The purpose of the dummy training gun is to not use your actual real gun,
+			but use the dummy training gun for weapons retention and other fighting stuff.
+			So,
+			to try to apply these rules to that doesn&apos;t really make any sense.
+			In the same manner,
+			if I have just a part of a gun,
+			the Universal Firearm Handling Rules don&apos;t apply to a part of the gun.
+			They only apply to the actual working gun.
+		</li>
+		<li>
+			So,
+			then the next part is that there are &quot;Handling Rules&quot;.
+			So,
+			they&apos;re only things for handling the gun.
+			So,
+			if the gun is sitting on the table,
+			and I walk in front of the gun,
+			that is not a violation of the Universal Firearm Handling Rules,
+			&apos;cause I&apos;m not holding the gun.
+			If the gun is in my holster,
+			it is secure in the holster,
+			and it&apos;s pointed at myself;
+			or it&apos;s securing the holster at the hip,
+			and I bend over,
+			and it points it at someone else,
+			it is not a violation of the Universal Firearms Handling Rules,
+			&apos;cause I&apos;m not actually handling the gun at that point.
+		</li>
+	</ul>
+	So,
+	let&apos;s break down each individual rule to try to understand them better.
+	<ol>
+		<li>
+			So,
+			the first one is going to be all guns are always loaded.
+			I&apos;m going to get a lot of hate on that one,
+			&apos;cause people don&apos;t like that version.
+			That version is the classical version.
+			Most people change it into something like
+			&quot;Treat all guns as if they&apos;re loaded.&quot;,
+			or
+			&quot;Treat all guns as if loaded,
+			unless you&apos;ve verified that they&apos;re not.&quot;
+			The problem I have with that,
+			is you end up with two sets of gun handling rules.
+			You have a set of gun handling rules for dangerous loaded guns,
+			and then another set of gun handling rules for safe unloaded guns.
+			But the problem is,
+			they end up mixing it up,
+			and the gun&apos;s actually loaded,
+			and they end up shooting themselves,
+			or they end up shooting someone else.
+			And I know people,
+			who have done that.
+			They have thought the gun is unloaded,
+			and they shot themselves in the hand.
+			They thought the gun was unloaded.
+			They shot their friend in the side of the head.
+			Stuff like that happens on the regular.
+			Typically,
+			what you see in a news article is after,
+			like the uncle shot his nephew when he was showing them a gun,
+			he&apos;s like,
+			&nbsp;
+			&quot;Oh,
+			I didn&apos;t think it was loaded.&quot;
+			What typically happens before the accident,
+			someone hands you the gun,
+			and and they&apos;re like,
+			&quot;Hey,
+			is that loaded?&quot;
+			And they&apos;re like,
+			&quot;No,
+			don&apos;t worry.
+			It&apos;s unloaded.&quot;
+			And then that changes behavior,
+			and the accident happens.
+			So,
+			what you don&apos;t want to have is two sets of gun handling rules:
+			one for dangerous guns that are loaded,
+			and a different one for supposed safe guns that are unloaded.
+			You want to have one way of thinking about the gun,
+			and one way to handle the gun.
+			All guns are always loaded is my preference,
+			and it&apos;s my preference,
+			because that phrasiology,
+			that terminology bothers me,
+			because I know it&apos;s not true,
+			but it forces me to act a certain way,
+			and believe about the gun a certain way so that I don&apos;t mix things up.
+			And all guns are always loaded.
+		</li>
+		<li>
+			So number two is never point a gun at anything you're not willing to shoot or destroy.
+			The key there is like the willingness of the thing.
+			Do I really want to shoot the floor of my house or the wall of my house?
+			No,
+			I don't want to.
+			But given the circumstances,
+			I'd rather shoot the floor than shoot my hand.
+			Shooting the floor is not catastrophic.
+			It is a safe place and we can fix that.
+			Whereas shooting myself in the hand is really hard to fix.
+			Shooting my friend in the foot is really hard to fix.
+			So never point the gun at anything you're not willing to shoot or destroy.
+		</li>
+		<li>
+			Number three is keep your finger off the trigger until your sights are on the target.
+			Another way to talk about that is to keep your finger indexed.
+			And what I mean by indexed is your finger is not just off the trigger,
+			because technically this is off the trigger,
+			right?
+			But obviously my finger is inside the trigger guard,
+			but not touching the trigger.
+			This is also off the trigger.
+			This is what we mean is I'm indexed high not just on the frame but probably touching the slide.
+			And if I look through the trigger guard from the opposite side,
+			you can't see any trigger finger.
+			It's nice and high.
+			And the reason why we don't want it to drift down here low is a couple reasons.
+			One is like human startle reflex.
+			So when you're surprised,
+			your body has a natural inclination to clinch up.
+			And so if my finger is floating inside the trigger guard or just outside the trigger guard and I tense up,
+			what's going to happen is I might pull the trigger.
+			If my finger is offline from that,
+			it's much more difficult for me to do that.
+			The other one is going to be sympathetic response or overflow effect.
+			So this rule wasn't always there.
+			This is the last one that was added.
+			People used to run around with their fingers on the trigger and people oftentimes they had either an active safety,
+			or they had this 800lb double-action revolver trigger,
+			and it was really hard to break the shot.
+			But then with the introduction of semi-autos and lighter trigger pulls in the '8s,
+			cops went around NDing all the time and they're like,
+			"Well,
+			that's a bad idea cuz you might ND into somebody,
+			which happened,
+			and we shouldn't do that."
+			And so,
+			how about we keep our finger off the trigger until our sights are on the target.
+			The reason these rules exist is,
+			'cause they're written in blood.
+			somebody died or something catastrophic happened and that's why these rules exist.
+			With rule number three,
+			a common argument against it is well,
+			you're violating the rule if you're shooting from retention because you're not looking through your sights.
+			And the rule isn't keep your finger off the trigger until you are looking through the sights,
+			and have verified your target.
+			It's keep your finger off the trigger until your sights are on the target.
+			And so if you've done retention shooting,
+			and you know where this bullet is going to go,
+			it is not a violation of the universal firearm handling rules to pull the trigger in this instance,
+			right?
+			'Cause I know with reasonable accuracy exactly where my bullet's going to go.
+			And obviously that only works for a target that is right in front of me.
+			That doesn't work for a target that is 10 yards away.
+		</li>
+		<li>
+			So the final rule is be sure of your target and what's behind and beyond it.
+			You want to understand that you are responsible for the final resting place of every bullet that comes out of the gun.
+			So whether that is at the range or whether that is out hunting or whether that's in the middle of a gunfight,
+			you're responsible for the final resting place of the bullet.
+			If you're shooting at some sort of indoor range or something like that,
+			insurance companies and lawyers have already decided as long as you shoot into the burm,
+			you're good to go.
+			And the same way if you go out into the woods and you have a nice big hill or back stop,
+			you kind of set I know I'm okay with where the rounds are going to impact.
+			But if you're hunting or if you are in the middle of a gunfight,
+			you need to be certain of where those rounds land.
+			So be sure of your target and what's behind and beyond it.
+			So you need to understand what is your ability to aim in,
+			and pull the trigger and break a shot,
+			and what level of accuracy do you need at a given distance to ensure that the bullet impacts what you intend it to,
+			and not just impacts what you intend it to,
+			but doesn't overpenetrate,
+			and hit something beyond your intended target.
+			One of the things you may need to do is maneuver.
+			If it's just you lined up with the target you intend to shoot,
+			pretty straightforward.
+			But if you have other people or innocent people that are
+			between you and the target,
+			you might have to maneuver right or left or maneuver high,
+			or low in order to get the proper angle so that you can engage that target without hitting something you don't intend to.
+			So that would be an application of this rule.
+			Be sure of your target and what's behind and beyond it.
+		</li>
+	</ol>
+	So those are the
+	&quot;Universal Firearm Healing Rules&quot;.
+	And often times people will they'll be like:
+	&quot;Four rules is too many.
+	I can't remember them.&quot;
+	Or:
+	&quot;I think we could make it simpler,
+	because they're redundant.&quot;
+	But the whole point is,
+	yes,
+	they are redundant.
+	You have to violate two rules.
+	You have to be pointing at something with your finger on the trigger,
+	for something catastrophic to happen.
+	'Cause you could walk around all day with your finger off the trigger,
+	pointing the gun at everybody,
+	and you'd just be a jerk,
+	and nothing bad's going to happen.
+	And in like manner,
+	you could walk around all day with your finger on the trigger,
+	and as long as you keep it pointed a safe direction,
+	you could be firing rounds off all day into the floor or whatever,
+	and nothing catastrophic is going to happen.
+	So,
+	it is redundant.
+	you have to do multiple things.
+	So,
+	the first rule you have a mindset piece.
+	The second two rules you have applying safety so that nothing catastrophic happens,
+	and the fourth rule is like practical application in and around things.
+	It is a pretty wellthoughtout system of rules and it works pretty well,
+	if you actually follow them.
+	So,
+	another thing people try to replace rule one with
+	&quot;know the condition of your weapon system at all times&quot;
+	with the idea,
+	that if you know the condition of your weapon system at all times,
+	that you don't have to worry about the other stuff.	
+	And I get that,
+	and it seems like a more mature approach.
+	The problem with it is,
+	it's dependent upon you.
+	It's dependent upon you being right.
+	And it's dependent upon the idea,
+	that you are right all the time.
+	And I know,
+	that I'm not right all the time.
+	And I know,
+	that in other parts of my life,
+	particularly in business,
+	like building systems and processes that run without me,
+	or ensure that we do the right thing even though we might intend to do the right thing,
+	but we fail in certain areas.
+	I know that is a better,
+	;
+	<WIP>
+	;
+	more efficient and more productive way to do things.
+	That's why the rules or the system is better than just knowing the condition of your weapon system at all times.
+	It doesn't mean that's not important.
+	In fact,
+	when I talk about it,
+	I usually like add that to the end,
+	because it is a safety thing.
+	Because if you are getting ready for the day and you don't actually verify the condition of your gun and then you go out and something catastrophic happens and you need to use your gun in a lethal force confrontation,
+	but it's not loaded,
+	that is obviously a pretty significant safety violation.
+	On the range,
+	if we're training and the drill is set up your gun a certain way with a round in the chamber and two rounds in the magazine
 	and then a fully loaded magazine to
 	reload from. And you draw your gun and
 	you go 1 2 3 four. You're supposed to
@@ -603,17 +613,13 @@ tags:
 	that you don't intend to. Thanks for
 	watching. If you want to continue
 	learning or improving your skills, then
-	go check out these
-	[Music]
-	videos. And someone was seriously
+	go check out these videos. And someone was seriously
 	injured or or died. Injured. Someone was
 	injured. what they are and how they
 	should what they are and how they should
 	we should should just have what they are
 	what they are what they are on a
 	continuous
-	loop. What they are and how they should
-	guide your actions anytime you handle a
-	firearm.
-	[Music]
+	loop.
+	What they are and how they should guide your actions anytime you handle a firearm.
 </p>
