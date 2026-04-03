@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "516dd9b2bd3154b9",
+        "id": "3f5d7284b06fcad7",
         "type": "tabs",
         "children": [
           {
-            "id": "a485fc93aa655707",
+            "id": "cd1ba9b2ddc5da59",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "MISCELLANEOUS/YOUTUBE/Tenicor/VIDEOS/M7yZ8OyLaSk.md",
+                "file": "SYSTEM/INBOX/Browser-Bookmarks.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "M7yZ8OyLaSk"
+              "title": "Browser-Bookmarks"
             }
           }
         ]
@@ -184,14 +184,18 @@
       "bases:Create new base": false
     }
   },
-  "active": "a485fc93aa655707",
+  "active": "cd1ba9b2ddc5da59",
   "lastOpenFiles": [
+    "SYSTEM/INBOX/Das allererste Videospiel.md",
+    "SYSTEM/INBOX/www.youtube.com.md",
+    "SYSTEM/INBOX/Browser-Bookmarks.md",
+    "SYSTEM/INBOX/bookmarks_4_3_26.html",
+    "MISCELLANEOUS/YOUTUBE/Tenicor/VIDEOS/M7yZ8OyLaSk.md",
     "SYSTEM/INBOX/Achtsames Essen.md",
     "SYSTEM/INBOX/First-Canvas.canvas",
     "SYSTEM/INBOX/Drei Siebe des Sokrates.md",
     "SYSTEM/INBOX/Excel-Spiele.md",
     "SYSTEM/INBOX/Taschenkontrolle.md",
-    "MISCELLANEOUS/YOUTUBE/Tenicor/VIDEOS/M7yZ8OyLaSk.md",
     "MISCELLANEOUS/YOUTUBE/Curiosa/VIDEOS/dQLKVAPrtlc.md",
     "MISCELLANEOUS/YOUTUBE/BrotDesLebens ASMR/VIDEOS/zju8_pSgunU.md",
     "MISCELLANEOUS/YOUTUBE/Tenicor/VIDEOS/dQLKVAPrtlc.md",
@@ -207,7 +211,6 @@
     "MISCELLANEOUS/LIFESTILE/BÜCHER/Der Freie Christ/ppt239A.tmp",
     "MISCELLANEOUS/LIFESTILE/BÜCHER/Der Freie Christ/CFCD37FB.tmp",
     "MISCELLANEOUS/LIFESTILE/BÜCHER/Der Freie Christ/pptF182.tmp",
-    "MISCELLANEOUS/LIFESTILE/BÜCHER/Der Freie Christ/pptCD20.tmp",
     "MISCELLANEOUS/LIFESTILE/BÜCHER/Die Lügen dieser Welt/meme69.png",
     "MISCELLANEOUS/LIFESTILE/BÜCHER/Die Lügen dieser Welt/75204d01-caa8-4875-b936-639990d79bf0.png",
     "MISCELLANEOUS/LIFESTILE/BÜCHER/Der Freie Christ/FreeChristian.jpeg",
@@ -230,8 +233,6 @@
     "MISCELLANEOUS/LIFESTILE/CHRISTLICH/Luegen und Wahrheiten.md",
     "MISCELLANEOUS/YOUTUBE/Curiosa/VIDEOS/The butler trick to fix your discipline instantly.md",
     "SYSTEM/INBOX/The butler trick to fix your discipline instantly.md",
-    "MISCELLANEOUS/YOUTUBE/Curiosa/The butler trick to fix your discipline instantly.md",
-    "MISCELLANEOUS/BÜCHER/Die Lügen dieser Welt/Die Lügen dieser Welt.md",
     "Untitled.canvas",
     "Untitled 1.canvas",
     "NOTES/INBOX/Untitled.canvas"
