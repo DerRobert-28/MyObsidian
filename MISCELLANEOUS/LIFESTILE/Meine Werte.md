@@ -109,7 +109,7 @@ tags:
 	meine Mitmenschen,
 	und auch mich selbst,
 	immer besser,
-	immer mehr bedingunslos zu lieben und zu respektieren.
+	immer mehr bedingungslos zu lieben und zu respektieren.
 	Das gilt auch f&uuml;r meine
 	&quot;Feinde&quot;,
 	also Menschen,
