@@ -34,6 +34,8 @@ tags:
 		<a href="obsidian://open?vault=Obsidian&file=LIFESTILE%2FCHRISTLICH%2FWenn%20es%20GOTT%20gibt%2C%20...">
 			<b style="color:#00aaff">Leid</b>
 		</a>.
+		<br>
+		<br>
 	</li>
 	<li>
 		Ich darf ausreden.
@@ -65,6 +67,7 @@ tags:
 				&quot;Lass' mich bitte noch kurz ausreden!&quot;
 			</li>
 		</ol>
+		<br>
 	</li>
 	<li>
 		Ich h&ouml;re aktiv in folgenden Schritten zu:
@@ -100,6 +103,7 @@ tags:
 				und eine vernünftige Antwort zu geben.
 			</li>
 		</ol>
+		<br>
 	</li>
 	<li>
 		Im Gespr&auml;ch konkuriere ich nicht.
@@ -115,6 +119,8 @@ tags:
 		<br>
 		Wer sich selbst ernst nimmt,
 		wird mit der Zeit ernst genommen.
+		<br>
+		<br>
 	</li>
 	<li>
 		Ich sende keine <b>DU-Botschaften</b>,
@@ -169,6 +175,7 @@ tags:
 				<i>&quot;Darf ich bitte ausreden?!&quot;</i>
 			</li>
 		</ol>
+		<br>
 	</li>
 	<li>
 		Ich setze Grenzen ohne H&auml;rte.
@@ -177,11 +184,15 @@ tags:
 		wenn man sie klar und deutlich,
 		aber auch ruhig setzt,
 		anstatt dass man sie laut herausschreit.
+		<br>
+		<br>
 	</li>
 	<li>
 		Ich spreche langsam und deutlich,
 		nutze kurze Pausen,
 		und halte Blickkontakt.
+		<br>
+		<br>
 	</li>
 	<li>
 		Ich vermeide
@@ -190,6 +201,8 @@ tags:
 		<br>
 		Selbstverst&auml;ndlich bitte ich nat&uuml;rlich um Verzeihung,
 		wenn ich tats&auml;chlich einen Fehler gemacht habe.
+		<br>
+		<br>
 	</li>
 	<li>
 		Ich wiederhole meine Grenzen maximal ein- oder zweimal,
@@ -201,6 +214,8 @@ tags:
 		<br>
 		Wenn Gespr&auml;che jedoch dauerhaft respektlos sind,
 		beende ich sie.
+		<br>
+		<br>
 	</li>
 	<li>
 		Ich vermeide folgende,
@@ -324,9 +339,12 @@ tags:
 				...)
 			</li>
 		</ul>
+		<br>
 	</li>
 	<li>
 		<b>Jeder darf ausreden!</b>
+		<br>
+		<br>
 	</li>
 	<li>
 		Klarheit wirkt st&auml;rker als Lautst&auml;rke.
@@ -356,6 +374,7 @@ tags:
 				braucht auch nicht laut werden.
 			</li>
 		</ol>
+		<br>
 	</li>
 	<li>
 		Respekt beginnt <b>nicht</b> mit dem Versuch,
@@ -367,6 +386,8 @@ tags:
 		wird relativiert.
 		Wer sich ruhig positioniert,
 		wird positioniert wahrgenommen.
+		<br>
+		<br>
 	</li>
 	<li>
 		Unterbrechungen sind nicht immer persönlich gemeint,
@@ -390,6 +411,7 @@ tags:
 				Ungeduld
 			</li>
 		</ol>
+		<br>
 	</li>
 	<li>
 		Wer (gen&uuml;gend) Fragen stellt,
