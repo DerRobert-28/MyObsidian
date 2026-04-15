@@ -51,6 +51,46 @@ tags:
 - yeshua-messiah
 - yeshua-messias
 ---
+# Einleitung
+<p style="text-align:justify">
+	Solange ich lebe,
+	wird dieses Dokument dauerhaft in Entwicklung sein!
+	Das hei&szlig;t,
+	es wird nie perfekt,
+	also vollkommen sein.
+	Und es kann durchaus auch vorkommen,
+	dass bestimmte Prinzipien vorübergehend an ihre Grenzen stoßen,
+	oder auch mit anderen Prinzipien kollidieren.
+	Darauf will ich achten,
+	und dann die entsprechenden Prinzipien &uuml;berarbeiten,
+	oder ein besser Prinzip ausarbeiten.
+	Die Prinzipien dürfen niemals willk&uuml;rlich sein,
+	und schon gar nicht
+	&quot;einfach so&quot;
+	dem Zeitgeist unterliegen.
+	Sie d&uuml;rfen <b>nur</b>,
+	und auch nur <b>dann</b> dem aktuellen Zeitgeist angepasst werden,
+	wenn sie <b>GOTTES</b> Willen nicht widersprechen,
+	und sie mich auch nicht von <b>IHM</b> entfernen!
+	Schon im R&ouml;merbrief der <b>BIBEL</b>,
+	dem Wort <b>GOTTES</b>,
+	in Kapitel 12,
+	Vers 2 steht:
+	&quot;Deshalb orientiert euch nicht am Verhalten und an den Gewohnheiten dieser Welt,
+	sondern lasst euch von <b>GOTT</b> durch die Ver&auml;nderung eurer Denkweise in neue Menschen verwandeln.
+	Dann werdet ihr wissen,
+	was <b>GOTT</b> von euch will:
+	Es ist das,
+	was gut ist und <b>IHN</b> freut und <b>SEINEM</b> Willen vollkommen entspricht.&quot;
+	Dennoch bem&uuml;he ich mich,
+	nach bestem Wissen und Gewissen,
+	und nach bester M&ouml;glichkeit im Sinne von <b>GOTT</b>,
+	dem <b>HERRN</b>,
+	zu handeln,
+	im Bewusstsein,
+	dass mein Verst&auml;ndnis begrenzt ist und wachsen darf.
+</p>
+
 # Be honourable!
 <p style="text-align:justify">
 	Handle immer nach dem kategorischen Imperativ;
@@ -96,15 +136,19 @@ tags:
 	<i>(= &quot;Sei ehrenhaft!&quot;)</i>
 	Das hei&szlig;t:
 	<ul>
-		<li>Was immer du <i>(an)</i>schaust - schaue es an, um <b>GOTT</b> damit zu ehren!</li>
+		<li>Was immer du <i>(an)</i>h&ouml;rst - h&ouml;r es an, um <b>GOTT</b> damit zu ehren!</li>
+		<li>Was immer du <i>(an)</i>schaust - schau es an, um <b>GOTT</b> damit zu ehren!</li>
 		<li>Was immer du arbeitest - arbeite, um <b>GOTT</b> damit zu ehren!</li>
 		<li>Was immer du denkst - denk, um <b>GOTT</b> damit zu ehren!</li>
+		<li>Was immer du isst <i>(oder trinkst)</i> - iss <i>(bzw. trink)</i>, um <b>GOTT</b> damit zu ehren!</li>
 		<li>Was immer du liest - lies, um <b>GOTT</b> damit zu ehren!</li>
 		<li>Was immer du sagst - sag es, um <b>GOTT</b> damit zu ehren!</li>
 		<li>Was immer du schreibst - schreib es, um <b>GOTT</b> damit zu ehren!</li>
+		<li>Was immer du singst - sing, um <b>GOTT</b> damit zu ehren!</li>
 		<li>Was immer du tust - tu es, um <b>GOTT</b> damit zu ehren!</li>
 		<li>Wie immer du lebst - lebe, um <b>GOTT</b> damit zu ehren!</li>
 		<li>Wie immer du liebst - liebe, um <b>GOTT</b> damit zu ehren!</li>
+		<li>Wo immer du hingehst - geh dorthin, um <b>GOTT</b> damit zu ehren!</li>
 	</ul>
 	Wenn du <b>GOTT</b>,
 	den <b>HERRN</b>,
@@ -191,6 +235,84 @@ tags:
 	></iframe>
 </p>
 
+# Die 3 Siebe des Sokrates
+<p style="text-align:justify">
+	Es wird nicht gejammert!
+	Jammern
+	- besonders,
+	wenn es st&auml;ndig ist
+	- ist eine ganze Kategorie von Arten und Weisen zu reden.
+	<br>
+	Konkret damit gemeint ist ...
+	<ul>
+		<li><i>(ab)</i>l&auml;stern.</li>
+		<li>fluchen <i>(nicht immer)</i>.</li>
+		<li>jammern.</li>
+		<li>klagen.</li>
+		<li>klatschen / tratschen.</li>
+		<li>kritisieren <i>(ausgenommen ist sachliche Kritik)</i>.</li>
+		<li>maulen.</li>
+		<li>meckern.</li>
+		<li>n&ouml;rgeln.</li>
+		<li>schimpfen <i>(nicht gemeint ist beleidigen)</i>.</li>
+	</ul>
+	Es ist durchaus in Ordnung,
+	wenn es jemandem einmal wirklich schlecht geht,
+	sei es emotional,
+	körperlich oder seelisch,
+	dass man demjenigen dann auch ein offenes Ohr schenkt,
+	damit er
+	<i>(oder sie)</i>
+	sich
+	&quot;auskotzen&quot;
+	kann.
+	Aber st&auml;ndig dieses negative Gerede setzt alle beteiligten unter Stress,
+	und macht auf lange Frist gesehen krank.
+	Wenn man nichts Positives,
+	oder wenigstens etwas Neutrales zu sagen hat,
+	dann sollte man lieber gar ncihts sagen!
+	<br>
+	Als Maßstab,
+	ob eine
+	<i>(angebliche/sogenannte)</i>
+	Information geteilt werden sollte,
+	helfen auch die drei Siebe des
+	<a href="https://de.wikipedia.org/wiki/Sokrates">Sokrates</a>:
+	<ul>
+		<li>
+			Ist das,
+			was man sagen will,
+			etwas <b>Gutes</b>?
+			Will man &uuml;ber Freundlichkeit,
+			G&uuml;te,
+			Sch&ouml;nheit
+			reden
+			oder ist das,
+			was man sagen will,
+			eher negativ belastet?
+		</li>
+		<li>
+			Ist das,
+			was man sagen will,
+			<b>nachweislich wahr</b>?
+			Oder hat man das nur <i>irgendwo</i> geh&ouml;rt oder gelesen?
+		</li>
+		<li>
+			Ist das,
+			was man sagen will,
+			<b>notwendig</b> oder sonstwie <b>relevant</b>?
+			Oder ist es unwichtig genug,
+			damit man es aufschieben kann?			
+		</li>
+	</ul>
+	Wenn es also weder wahr noch gut noch notwendig ist,
+	dann soll man es f&uuml;r sich behalten!
+	Wenigstens <b>ein Punkt</b>,
+	im Idealfall sollten jedoch zwei der obigen Punkte erf&uuml;llt sein.
+	Der Optimalfall w&auml;re nat&uuml;rlich,
+	wenn alle drei Punkte erf&uuml;llt sind.
+</p>
+
 # Die 10 Gebote
 <p style="text-align:justify">
 	Die
@@ -256,7 +378,10 @@ tags:
 	</i>
 	und der <b>HEILIGE GEIST</b>,
 	der uns allen, die wir an <b>IHN</b> glauben, innewohnt.
+	Siehe weiter oben bei
+	<b>&quot;Be honourable!&quot;</b>
 </p>
+
 
 # N&auml;chstenliebe
 <p style="text-align:justify">
@@ -275,6 +400,10 @@ tags:
 	oder mir auf sonst eine Weise nicht
 	<i>(immer)</i>
 	wohlgesonnen sind.
+	Zu N&auml;chstenliebe geh&ouml;rt immer auch Respekt.
+	Und Respekt beginnt grunds&auml;tzlich bei:
+	Ich bin in Ordnung
+	- du bist in Ordnung!
 </p>
 
 # Rechenschaft
@@ -296,3 +425,31 @@ tags:
 	&quot;weil ich es kann&quot;.
 </p>
 
+# Was darf ich?
+<p style="text-align:justify">
+	<ol>
+		<li>
+			Ich darf
+			&quot;nein&quot;
+			sagen.
+			Ich muss
+			&quot;ja&quot;
+			sagen,
+			um es jedem Recht zu machen,
+			bzw. um jedem zu gefallen.
+			<br>
+			Das ist praktisch unm&ouml;glich,
+			denn dabei mache ich es dem wichtigsten Menschen in meinem Leben mit der Zeit unrecht:
+			mir selbst!
+		</li>
+		<li>
+			Ich darf auch &apos;mal schwach sein;
+			nicht nur k&ouml;rperlich,
+			sondern auch emotional.
+		</li>
+		<li>
+			Ich darf um Hilfe bitten
+			- und ich darf mir auch helfen lassen.
+		</li>
+	</ol>
+</p>
