@@ -43,6 +43,9 @@ tags:
 - prinzip
 - prinzipien
 - prinzipium
+- reflection
+- reflektion
+- reflexion
 - value
 - values
 - wert
@@ -231,11 +234,11 @@ tags:
 		referrerpolicy="strict-origin-when-cross-origin"
 		src="https://www.youtube.com/embed/cpaqectI9m8"
 		title="Robert Betz - Was ist deine Angelegenheit und was nicht"
-		width="1600"
-	></iframe>
+		width="1600">
+	</iframe>
 </p>
 
-# Die 3 Siebe des Sokrates
+# Die 3 Siebe des Sokrates / Jammerfasten
 <p style="text-align:justify">
 	Es wird nicht gejammert!
 	Jammern
@@ -382,6 +385,311 @@ tags:
 	<b>&quot;Be honourable!&quot;</b>
 </p>
 
+# Ein kleiner Alltagsknigge
+<p style="text-align:justify">
+	Hier ein paar einfache kleine Regeln für den Alltag,
+	als kleine Etiquette bzw. als kleiner &quot;Knigge&quot;.
+	Sie sind zwar in der <b>ICH</b>-Form ausformuliert,
+	solten aber f&uuml;r alle Menschen gelten!
+	<ol>
+		<li>
+			Alles,
+			was ich mir von jemandem borge oder leihe,
+			sei es ein Gegenstand oder Geld,
+			gebe ich immer im selben,
+			wenn nicht,
+			dann in einem besseren Zustand wieder zur&uuml;ck.
+			Das heißt,
+			ich gehe achtsam bzw. behutsam damit um.
+			Und sollte trotz aller Vorsicht dennoch etwas passiseren,
+			dass ich bspw. den Gegenstand besch&auml;dige,
+			dann &uuml;bernehme ich entsprechend die Verantwortung,
+			dass ich f&uuml;r den entstandenen Schaden aufkomme
+			- und zwar pr&auml;ventiv!
+			Das hei&szlig;t,
+			ich gebe vor der R&uuml;ckgabe bereits zu,
+			was passiert ist,
+			noch bevor der eigentliche Besitzer
+			(oder Eigent&uuml;mer)
+			etwas feststellt!
+		</li>
+		<li>
+			Als Besucher geziemt es sich
+			- in der Regel
+			-, als Zeichen der Dankbarkeit,
+			dem Gastgeber eine kleine Aufmerksamkeit mitzubringen.
+		</li>
+		<li>
+			Als Besucher habe ich mich dem Hausrecht des Gastgebers unterzuordnen.
+			Das hei&szlig;t auch,
+			dass ich nicht einfach von irgendetwas ausgehe,
+			sondern im Zweifel immer um Erlaubnis bitte.
+			Und wenn der Gastgeber
+			&quot;Nein.&quot;
+			sagt,
+			ist das ein vollst&auml;ndiger Satz.
+			Ich habe das weder zu hinterfragen,
+			noch ist der Gastgeber verpflichtet,
+			seine Entscheidung zu begr&uuml;nden.
+			Das kann bspw. auch sein,
+			dass ich frage,
+			ob es in Ordnung ist,
+			zu rauchen
+			- oder etwas anderes zu konsumieren,
+			was Dampf oder Rauch erzeugt.
+			Das hat in diesem konkreten Fall auch damit zu tun,
+			dass es eine Geruchsbel&auml;stigung ist
+			- und schlecht f&uuml;r die Gesundheit!
+		</li>
+		<li>
+			Bevor ich einen Raum betrete,
+			worin sich jemand befindet
+			(oder befinden k&ouml;nnte)
+			- besonders,
+			wenn die T&uuml;re geschlossen ist
+			-, klopfe ich an,
+			und warte darauf,
+			hereingebeten zu werden
+			<i>(siehe unten)</i>.
+			Das hat damit zu tun,
+			dass jeder Mensch das Recht auf Privatsph&auml;re hat.
+			Es k&ouml;nnte aber auch bspw. sein,
+			dass derjenige gerade dabei ist,
+			einen Gedanken auszuarbeiten,
+			f&uuml;r den er Konzentration braucht.
+			Und dann ist jede St&ouml;rung unangebracht!
+		</li>
+		<li>
+			Ein Telefon egal,
+			welcher Art,
+			hat an oder auf einem Tisch,
+			an dem Menschen miteinander sitzen,
+			sei es bspw. zum Essen oder zum gem&uuml;tlichen Kaffee trinken,
+			nichts verloren!
+			Ebenso hat ein Handy nichts in meiner Hand verloren,
+			wenn ich mit einem Menschen spreche.
+			Das ist in h&ouml;chstem Ma&szlig;e respektlos!
+			Ebenso hat das Handy m&ouml;glichst lautlos zu sein.
+			Sollte ich aus einem triftigen Grund erreichbar sein m&uuml;ssen
+			- es gibt ja auch Notf&auml;lle
+			-, k&uuml;ndige ich das dennoch vorher an,
+			und bitte um Verst&auml;ndnis.
+			Das gilt nat&uuml;rlich nicht in der Arbeitswelt,
+			wenn ich bspw. in einem B&uuml;ro sitze,
+			und dort aus gesch&auml;ftlichen Gr&uuml;nden erreichbar sein muss.
+		</li>
+		<li>
+			Ich bin freundlich und h&ouml;flich zum Personal eines Ladens.
+			Ich sage &quot;Bitte&quot;,
+			&quot;Danke&quot; und &quot;Entschuldigung&quot;
+			(bzw. &quot;Verzeihung&quot;).
+		</li>
+		<li>
+			Ich erscheine niemals unangek&uuml;ndigt oder uneingeladen!
+			Ebenso bringe ich niemals unangek&uuml;ndigten Besuch mit!
+			Ich bitte in beiden F&auml;llen vorher immer um Erlaubnis.
+			Selbst wenn bspw. mir eine Veranstaltung noch so klein oder unwichtig erscheint!
+		</li>
+		<li>
+			Ich habe zwar das Recht auf Meinungsfreiheit
+			- das hei&szlig;t aber nicht,
+			dass ich zu allem,
+			was ein anderer denkt,
+			entscheidet,
+			sagt,
+			schreibt,
+			tut,
+			usw.
+			ungefragt meinen &quot;Senf&quot; hinzugeben muss!
+			Besonders,
+			wenn diese <i>(sogenannte)</i> Meinung auch noch negativ behaftet ist,
+			und ich eigentlich nur mein Gegen&uuml;ber kritisieren will.
+			Wenn jemand meine Meinung wissen will,
+			wird er
+			(oder sie)
+			mich schon danach fragen,
+			oder ich frage im Zweifel,
+			ob ich sie &auml;u&szlig;ern darf.
+		</li>
+		<li>
+			Ich halte meinem N&auml;chsten die T&uuml;re auf.
+			Das kann man f&uuml;r gesunde Menschen machen,
+			doch besonders wichtig ist es bspw. f&uuml;r alte,
+			behinderte oder gebrechliche Menschen.
+		</li>
+		<li>
+			Ich halte zu einem Menschen gen&uuml;gend Abstand,
+			so dass er
+			(oder sie)
+			sich nicht bedr&auml;ngt f&uuml;hlt.
+			Das gilt auch in einer Warteschlange.
+		</li>
+		<li>
+			Ich lasse mein Gegen&uuml;ber aussprechen.
+			Ich selbst m&ouml;chte schlie&szlig;lich auch gerne ausreden.
+			Au&szlig;erdem h&ouml;re ich aktiv zu,
+			und zeige durch Wiederholung des Gesagten,
+			dass ich es verstanden habe.
+			Ich kann auch durch Umformulieren des Gesagten,
+			oder durch Anwenden auf ein Beispiel,
+			nachfragen,
+			ob ich es richtig verstanden habe.
+			Und im Zweifel kann ich direkt fragen,
+			was ich nicht verstanden habe,
+			und wie etwas gemeint war.
+		</li>
+		<li>
+			In der &Ouml;ffentlichkeit,
+			besonders in &ouml;ffentlichen <i>(Innen-)</i>R&auml;umen,
+			verhalte ich mich
+			- auch in Bezug auf Lautst&auml;rke
+			- angemessen.
+			Auch verwende ich technische Ger&auml;te m&ouml;glichst lautlos!
+			Beispiele:
+			<ul>
+				<li>
+					Ich telefoniere nicht &uuml;ber Lautsprecher.
+					Das,
+					was mir jemand am Telefon zu sagen hat,
+					geht niemanden etwas an,
+					au&szlig;er uns beiden.
+				</li>
+				<li>
+					In einer Bibliothek gilt:
+					Wenn &uuml;berhaupt,
+					dann spreche ich nur leise
+					- nach M&ouml;glichkeit fl&uuml;sternd
+					- und nur das n&ouml;tigste.
+				</li>
+				<li>
+					Gespr&auml;che in der &Ouml;ffentlichkeit halte ich in angemesser Lautst&auml;rke,
+					so dass eben nicht die gesamte Nachbarschaft &uuml;ber alles bescheid wei&szlig;.
+				</li>
+				<li>
+					Ich h&ouml;re Musik nur mit Kopfh&ouml;rer,
+					so dass andere m&ouml;glichst nichts davon mitbekommen.
+				</li>
+			</ul>
+		</li>
+		<li>
+			Jeder Mensch hat das Recht auf Privatsph&auml;re.
+			Das hei&szlig;t bspw. folgendes:
+			<ul>
+				<li>
+					Bevor ich einen Raum betrete,
+					klopfe ich an,
+					und warte darauf,
+					dass man mich hereinbittet
+					<i>(siehe oben)</i>.
+				</li>
+				<li>
+					Ich mische mich nicht in die Angelegenheiten anderer ein.
+				</li>
+				<li>
+					Wenn mir jemand sein Handy gibt,
+					um mir etwas zu zeigen,
+					ber&uuml;hre oder dr&uuml;cke ich nichts,
+					ohne explizite Erlaubnis.
+					Im Zweifel frage ich vorher!
+					Wenn mir jemand bspw. ein Bild zeigt,
+					dann scrolle ich nicht einfach zum n&auml;chsten Bild weiter!
+				</li>					
+			</ul>
+		</li>
+		<li>
+			Ich bilde meine Mitmenschen nicht ungefragt ab.
+			Das heißt u.a. dass ich sie nicht einfach fotografiere oder filme.
+			Das nennt sich Privatsphäre und Recht am eigenen <i>(Ab-)</i>Bild.
+		</li>
+		<li>
+			&quot;Nein.&quot;
+			ist im Deutschen ein vollst&auml;ndiger Satz.
+			Er bedarf keinerlei Begr&uuml;ndung oder gar Rechtfertigung!
+			Das heißt:
+			Ich achte und respektiere die Grenzen meiner Mitmenschen.
+			Und diese brauche ich auch nicht zu hinterfragen,
+			denn das geht mich nichts an!
+		</li>
+		<li>
+			&Uuml;berall,
+			wo Leute aus- und eingehen k&ouml;nnen
+			- Aufz&uuml;ge,
+			Bahnen,
+			Busse,
+			R&auml;ume,
+			usw.
+			-, lasse ich zuerst alle hinaus,
+			bevor ich selbst eintrete.
+		</li>
+		<li>
+			Wenn ich einen Termin,
+			eine Verabredung,
+			oder sonst etwas nicht einhalten kann,
+			und sei es einfach nur,
+			weil ich mich versp&auml;te,
+			dann gebe ich Bescheid.
+			Und je nachdem,
+			was es ist,
+			verschiebe ich es,
+			und biete schnellstm&ouml;glich einen konkreten Ersatztermin an,
+			oder ich teile rechtzeitig mit,
+			wann ich erscheine.
+		</li>
+		<li>
+			Wenn ich etwas besch&auml;dige oder verschmutze,
+			dann &uuml;bernehme ich daf&uuml;r die Verantwortung,
+			indem ich den Besitzer
+			(oder Eigent&uuml;mer)
+			ausfindig mache, den Schaden
+			(bzw. die Verschmutzung) melde und auch daf&uuml;r aufkomme,
+			also bei Verschmutzung entweder selbst reinige,
+			oder die Reinigungskosten &uuml;bernehme.
+		</li>
+		<li>
+			Wenn ich husten oder niesen muss,
+			dann niemals in Richtung eines Menschen!
+			Ich drehe mich nach M&ouml;glichkeit immer weg!
+			Am besten noch,
+			ich halte mir etwas vor den Mund oder vor die Nase!
+			Das kann die Armbeuge sein,
+			die Hand,
+			oder am besten ein Taschentuch.
+			Wenn ich in die Hand oder in ein Taschentuch gehustet oder geniest habe,
+			wasche ich mir so bald wie m&ouml;glich hinterher die H&auml;nde.
+			Ich sollte es vermeiden,
+			unmittelbar danach etwas oder jemanden zu ber&uuml;hren,
+			das hei&szlig;t auch jemandem die Hand zu geben.
+		</li>
+		<li>
+			Weitere Tischregeln (zur Vervollst&auml;ndigung):
+			<ul>
+				<li>
+					Die Ellenbogen haben nichts am Tisch verloren!
+				</li>
+				<li>
+					Ich halte meine Hand,
+					nicht mal einen Finger,
+					auf oder &uuml;ber das Essen eines anderen.
+				</li>
+				<li>
+					Ich warte nach M&ouml;glichkeit mit meinem Essen,
+					bis alle am Tisch ihr Essen haben.
+				</li>
+				<li>
+					Husten und Niesen am Esstisch sind tabu!
+				</li>
+				<li>
+					Ich nehme kleine Bissen in den Mund,
+					kaue leise und mit geschlossenem Mund.
+				</li>
+				<li>
+					Ich spreche nicht mit vollem Mund!
+					Der Bissen im Mund wird zuerst geschluckt.
+				</li>
+			</ul>
+		</li>
+	</ol>
+</p>
 
 # N&auml;chstenliebe
 <p style="text-align:justify">
@@ -452,4 +760,66 @@ tags:
 			- und ich darf mir auch helfen lassen.
 		</li>
 	</ol>
+</p>
+
+# Was mich an unserer heutigen Gesellschaft nervt bzw. st&ouml;rt ...
+<p style="text-align:justify">
+	Es gibt vieles,
+	was mich an der heutigen Gesellschaft nervt.
+	Und ich nehme <b>mich</b> da <u><b>ganz selbstkritisch</b></u> mit hinein.
+	Ich bin <b>keinen Deut</b> besser!
+	Wir leben zum Beispiel in einer Jammergesellschaft.
+	Dabei sollten wir alle viel dankbarer sein!
+	Egal wie gut es uns geht,
+	wir haben irgendwie immer irgendwas auszusetzen.
+	Ich habe den Eindruck,
+	dass alles,
+	was man denken oder sagen k&ouml;nnte,
+	ist heutzutage nur noch problematisch ist.
+	Jeder soll immer auf die Gef&uuml;hle des anderen R&uuml;cksicht nehmen.
+	Das ist echter Kindergarten!
+	Warum fangen wir alle nicht an,
+	vor unserer eigenen T&uuml;re zu kehren?!
+	Die anderen k&ouml;nnen nichts daf&uuml;r,
+	wenn man mit seinen eigenen Gef&uuml;hlen nicht klarkommt.
+	Das hei&szlig;t <b>nicht</b>,
+	dass man respektlos und unfreundlich sein soll!
+	Aber es ist praktisch unm&ouml;glich,
+	sich bei jedem Wort st&auml;ndig zu &uuml;berlegen,
+	ob man jemandes Gef&uuml;hle verletzen k&ouml;nnte.
+	Dann kommen beispielsweise so Aussagen wie
+	<i>&quot;Der hat in dem Film dieses und jenes gegen Frauen gesagt.&quot;</i>
+	Das mag zwar an sich nicht sch&ouml;n sein,
+	aber anstatt uns mit Lapalien abzulenken
+	- und ein Film ist eine Lapalie,
+	weil ein Film erst einmal nur Unterhaltung ist
+	-, sollten wir uns mit den wirklichen Problemen der Welt besch&auml;ftigen:
+	Hungersn&ouml;te,
+	Klima,
+	Kriege,
+	Naturkatastrophen
+	und ganz allgemein die Umwelt.
+	Bei den gro&szlig;en Weltproblemen,
+	ist es doch im Grunde erst einmal egal,
+	ob irgendein Hinz zu irgendeinem Kunz irgendwann einmal
+	<i>&quot;Du A***och!&quot;</i>
+	gesagt hat.
+	Ich sage auch nicht,
+	wir sollen uns im Kleinen gegenseitig hassen,
+	solange wir uns im Großen lieben.
+	Nein!
+	Es geht darum,
+	dass ich bei so etwas den Eindruck habe,
+	dass gewisse,
+	sogenannte &quot;Probleme&quot;
+	<i>(oder meinetwegen &quot;problemetische Aussagen&quot;)</i>
+	nur daf&uuml;r gemacht sind,
+	um von den eigentlichen Problemen abzulenken.
+	Gem&auml;&szlig; dem Motto &quot;Verschw&ouml;rungstheorie&quot;:
+	Alle Verschw&ouml;rungstheorien existieren nur,
+	um von der eigentlichen Verschw&ouml;rung abzulenken.
+	<br>
+	So!
+	Jetzt habe ich auch gejammert
+	- aber das musste jetzt auch &apos;mal sein!
 </p>
