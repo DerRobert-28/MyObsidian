@@ -19,18 +19,18 @@ tags:
 - witzig
 ---
 <b>
-<big>
-<ol>
-<li>Alle</li>
-<li>anfallenden</li>
-<li>Arbeiten</li>
-<li>auf</li>
-<li>andere</li>
-<li>abw&auml;lzen.</li>
-<li>Anschlie&szlig;end</li>
-<li>anschnauzen,</li>
-<li>aber</li>
-<li>anst&auml;ndig!</li>
-</ol>
-</big>
+	<big>
+		<ol>
+			<li>Alle</li>
+			<li>anfallenden</li>
+			<li>Arbeiten</li>
+			<li>auf</li>
+			<li>andere</li>
+			<li>abw&auml;lzen.</li>
+			<li>Anschlie&szlig;end</li>
+			<li>anschnauzen,</li>
+			<li>aber</li>
+			<li>anst&auml;ndig!</li>
+		</ol>
+	</big>
 </b>

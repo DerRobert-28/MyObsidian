@@ -369,18 +369,21 @@ tags:
 	Ich will nur <b>GOTT</b>,
 	den <b>HERRN</b>,
 	anbeten und <b>IHM</b> die Ehre erweisen!
-	Denn nur <b>ER</b> ist der einzige Gott, <b>ER</b> allein ist heilig,
+	Denn nur <b>ER</b> ist der einzige Gott,
+	<b>ER</b> allein ist heilig,
 	<b>ER</b> ist der <b>HIMMLISCHE VATER</b>,
 	der Schöpfer von Himmel und Erde,
 	der <b>SOHN YESHUA</b>,
 	der <b>MESSIAS</b>,
 	genannt <b>JESUS CHRISTUS</b>,
 	<i>
-		der gekreuzigt wurde für unsere Sünden,
+		der gekreuzigt wurde für unsere S&uuml;nden,
 		und am dritten Tage wieder auferstand,
 	</i>
 	und der <b>HEILIGE GEIST</b>,
-	der uns allen, die wir an <b>IHN</b> glauben, innewohnt.
+	der uns allen,
+	die wir an <b>IHN</b> glauben,
+	innewohnt.
 	Siehe weiter oben bei
 	<b>&quot;Be honourable!&quot;</b>
 </p>
@@ -491,6 +494,31 @@ tags:
 			Selbst wenn bspw. mir eine Veranstaltung noch so klein oder unwichtig erscheint!
 		</li>
 		<li>
+			Ich erz&auml;hle nicht irgendwelche Geschichten weiter
+			<i>(also kein Klatschen/Tratschen)</i>,
+			oder gebe Details bzw. Daten &uuml;ber andere preis.
+			Das kann alles m&ouml;gliche sein,
+			wie bspw. eine Anschrift,
+			ein Geburtsdatum,
+			ein Sterbedatum,
+			eine Telefonnummer,
+			aber auch ein konkreter Gesundheitszustand.
+			Ich darf gerade noch sowas sagen wie
+			&quot;Es geht ihm gut.&quot;
+			oder
+			&quot;Es geht ihr nicht so gut.&quot;
+			Das ist noch vage.
+			Aber,
+			was die Person konkret hat,
+			und sei es auch &quot;nur&quot; eine kleine Erk&auml;ltung,
+			geht andere nichts an,
+			es sei denn,
+			die Person erz&auml;hlt es von sich aus
+			- oder sie sagt mir explizit,
+			ich solle es weitergeben.
+			Das nennt sich auch Privatsph&auml;re und Recht auf informationelle Selbstbestimmung.
+		</li>
+		<li>
 			Ich habe zwar das Recht auf Meinungsfreiheit
 			- das hei&szlig;t aber nicht,
 			dass ich zu allem,
@@ -572,34 +600,15 @@ tags:
 			</ul>
 		</li>
 		<li>
-			Jeder Mensch hat das Recht auf Privatsph&auml;re.
-			Das hei&szlig;t bspw. folgendes:
-			<ul>
-				<li>
-					Bevor ich einen Raum betrete,
-					klopfe ich an,
-					und warte darauf,
-					dass man mich hereinbittet
-					<i>(siehe oben)</i>.
-				</li>
-				<li>
-					Ich mische mich nicht in die Angelegenheiten anderer ein.
-				</li>
-				<li>
-					Wenn mir jemand sein Handy gibt,
-					um mir etwas zu zeigen,
-					ber&uuml;hre oder dr&uuml;cke ich nichts,
-					ohne explizite Erlaubnis.
-					Im Zweifel frage ich vorher!
-					Wenn mir jemand bspw. ein Bild zeigt,
-					dann scrolle ich nicht einfach zum n&auml;chsten Bild weiter!
-				</li>					
-			</ul>
+			Ich bilde meine Mitmenschen nicht ungefragt ab.
+			Das hei&szlig;t u.a. dass ich sie nicht einfach photographiere oder filme.
+			Das nennt sich Privatsph&auml;re und Recht am eigenen <i>(Ab-)</i>Bild.
 		</li>
 		<li>
-			Ich bilde meine Mitmenschen nicht ungefragt ab.
-			Das heißt u.a. dass ich sie nicht einfach fotografiere oder filme.
-			Das nennt sich Privatsphäre und Recht am eigenen <i>(Ab-)</i>Bild.
+			Ich respektiere und tolleriere die Feiertage und Rituale anderer Kulturen,
+			Religionen
+			und generell meiner Mitmenschen,
+			auch wenn ich sie selbst nicht feiere oder <i>(ein)</i>halte.
 		</li>
 		<li>
 			&quot;Nein.&quot;
@@ -661,32 +670,14 @@ tags:
 			das hei&szlig;t auch jemandem die Hand zu geben.
 		</li>
 		<li>
-			Weitere Tischregeln (zur Vervollst&auml;ndigung):
-			<ul>
-				<li>
-					Die Ellenbogen haben nichts am Tisch verloren!
-				</li>
-				<li>
-					Ich halte meine Hand,
-					nicht mal einen Finger,
-					auf oder &uuml;ber das Essen eines anderen.
-				</li>
-				<li>
-					Ich warte nach M&ouml;glichkeit mit meinem Essen,
-					bis alle am Tisch ihr Essen haben.
-				</li>
-				<li>
-					Husten und Niesen am Esstisch sind tabu!
-				</li>
-				<li>
-					Ich nehme kleine Bissen in den Mund,
-					kaue leise und mit geschlossenem Mund.
-				</li>
-				<li>
-					Ich spreche nicht mit vollem Mund!
-					Der Bissen im Mund wird zuerst geschluckt.
-				</li>
-			</ul>
+			Wenn mir jemand ein technisches Ger&auml;t gibt,
+			z.B. um mir etwas zu zeigen,
+			ber&uuml;hre oder dr&uuml;cke ich nichts,
+			ohne explizite Erlaubnis.
+			Im Zweifel frage ich vorher!
+			Bspw. wenn mir jemand auf seinem Handy ein Bild zeigt,
+			dann scrolle ich nicht einfach zum n&auml;chsten Bild weiter!
+			Das nennt man auch Privatsph&auml;re und Recht auf Besitz bzw. Eigentum.
 		</li>
 	</ol>
 </p>
@@ -732,6 +723,62 @@ tags:
 	oder
 	&quot;weil ich es kann&quot;.
 </p>
+
+# Tischregeln ...
+<p style="text-align:justify">
+ 	... als Vervollständigung  zum Alltagsknigge.
+	Sie sind ebenso	in der <b>ICH</b>-Form ausformuliert,
+	gelten aber f&uuml;r eigentlich auch f&uuml;r alle Menschen!
+	<ol>
+		<li>
+			Die Ellenbogen haben nichts am Tisch verloren!
+		</li>
+		<li>
+			Ich halte meine Hand,
+			nicht mal einen Finger,
+			auf oder &uuml;ber das Essen eines anderen.
+		</li>
+		<li>
+			Ich,
+			Robert Lang-Kirchh&ouml;fer,
+			will durch ein kurzes,
+			und ehrliches Tischgebet,
+			<b>GOTT</b>,
+			dem <b>HERRN</b>,
+			für Speis' und Trank meinen Dank aussprechen.
+		</li>
+		<li>
+			Ich warte nach M&ouml;glichkeit mit meinem Essen,
+			bis alle am Tisch ihr Essen haben.
+		</li>
+		<li>
+			Husten und Niesen am Esstisch sind tabu!
+		</li>
+		<li>
+			Ich nehme kleine Bissen in den Mund,
+			kaue leise und mit geschlossenem Mund.
+		</li>
+		<li>
+			Ich spreche nicht mit vollem Mund!
+			Der Bissen im Mund wird zuerst heruntergeschluckt.
+		</li>
+		<li>
+			Vulg&auml;re Sprache,
+			also Vokabeln unterhalb der G&uuml;rtellinie,
+			haben zu Tisch nichts verloren!
+			Ebenso eklige oder
+			(allgemein)
+			unangenehme Themen mit Details,
+			wo man sich leicht etwas bildlich vorstellen kann,
+			also &uuml;ber Geschlechtlichkeit,
+			Krankheiten,
+			Verdauung,
+			Verletzungen
+			oder sonstiges,
+			sind zu Tisch ebenso tabu!
+		</li>
+	</ol>
+ </p>
 
 # Was darf ich?
 <p style="text-align:justify">
@@ -819,7 +866,7 @@ tags:
 	Alle Verschw&ouml;rungstheorien existieren nur,
 	um von der eigentlichen Verschw&ouml;rung abzulenken.
 	<br>
-	So!
+	&nbsp; &rarr; &nbsp; So!
 	Jetzt habe ich auch gejammert
-	- aber das musste jetzt auch &apos;mal sein!
+	- aber das musste &apos;mal sein!
 </p>

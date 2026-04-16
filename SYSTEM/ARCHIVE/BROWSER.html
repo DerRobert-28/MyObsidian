@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<script type="text/javascript">
+			const BLANK = "about:blank";
+			var frame, selection, url;
+			function main() {
+				frame = document.getElementById("frame");
+				selection = document.getElementById("selection");
+				url = document.getElementById("url");
+				frame.src = url.value = BLANK
+			}
+			function goto(){
+				frame.src = `${selection.value}${url.value}`;
+				alert(frame.src);
+			}
+		</script>
+		<title>OBSIDIAN BROWSER</title>
+	</head>
+	<body onload="main()">
+		<hr>
+		<select id="selection">
+			<option value="file:///">FILE</option>
+			<option value="ftp:///">FTP</option>
+			<option value="http://">HTTP</option>
+			<option selected value="https://">HTTPS</option>
+		</select>
+		<input id="url" type="text">
+		<button onclick="goto()">
+			&rarr; Go!
+		</button>
+		<hr>
+		<iframe
+			allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+			allowfullscreen
+			height="900"
+			id="frame"
+			width="1600"
+			title="OBSIDIAN BROWSER">
+		</iframe>
+	</body>
+</html>
