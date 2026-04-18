@@ -62,7 +62,7 @@ tags:
 	es wird nie perfekt,
 	also vollkommen sein.
 	Und es kann durchaus auch vorkommen,
-	dass bestimmte Prinzipien vorübergehend an ihre Grenzen stoßen,
+	dass bestimmte Prinzipien vor&uuml;bergehend an ihre Grenzen sto&szlig;en,
 	oder auch mit anderen Prinzipien kollidieren.
 	Darauf will ich achten,
 	und dann die entsprechenden Prinzipien &uuml;berarbeiten,
@@ -75,17 +75,7 @@ tags:
 	und auch nur <b>dann</b> dem aktuellen Zeitgeist angepasst werden,
 	wenn sie <b>GOTTES</b> Willen nicht widersprechen,
 	und sie mich auch nicht von <b>IHM</b> entfernen!
-	Schon im R&ouml;merbrief der <b>BIBEL</b>,
-	dem Wort <b>GOTTES</b>,
-	in Kapitel 12,
-	Vers 2 steht:
-	&quot;Deshalb orientiert euch nicht am Verhalten und an den Gewohnheiten dieser Welt,
-	sondern lasst euch von <b>GOTT</b> durch die Ver&auml;nderung eurer Denkweise in neue Menschen verwandeln.
-	Dann werdet ihr wissen,
-	was <b>GOTT</b> von euch will:
-	Es ist das,
-	was gut ist und <b>IHN</b> freut und <b>SEINEM</b> Willen vollkommen entspricht.&quot;
-	Dennoch bem&uuml;he ich mich,
+	Grunds&auml;tzlich bem&uuml;he ich mich,
 	nach bestem Wissen und Gewissen,
 	und nach bester M&ouml;glichkeit im Sinne von <b>GOTT</b>,
 	dem <b>HERRN</b>,
@@ -246,7 +236,7 @@ tags:
 	wenn es st&auml;ndig ist
 	- ist eine ganze Kategorie von Arten und Weisen zu reden.
 	<br>
-	Konkret damit gemeint ist ...
+	Konkret damit gemeint ist &hellip;
 	<ul>
 		<li><i>(ab)</i>l&auml;stern.</li>
 		<li>fluchen <i>(nicht immer)</i>.</li>
@@ -724,9 +714,9 @@ tags:
 	&quot;weil ich es kann&quot;.
 </p>
 
-# Tischregeln ...
+# Tischregeln &hellip;
 <p style="text-align:justify">
- 	... als Vervollständigung  zum Alltagsknigge.
+ 	&hellip; als Vervollständigung  zum Alltagsknigge.
 	Sie sind ebenso	in der <b>ICH</b>-Form ausformuliert,
 	gelten aber f&uuml;r eigentlich auch f&uuml;r alle Menschen!
 	<ol>
@@ -809,7 +799,7 @@ tags:
 	</ol>
 </p>
 
-# Was mich an unserer heutigen Gesellschaft nervt bzw. st&ouml;rt ...
+# Was mich an unserer heutigen Gesellschaft nervt bzw. st&ouml;rt &hellip;
 <p style="text-align:justify">
 	Es gibt vieles,
 	was mich an der heutigen Gesellschaft nervt.
@@ -869,4 +859,57 @@ tags:
 	&nbsp; &rarr; &nbsp; So!
 	Jetzt habe ich auch gejammert
 	- aber das musste &apos;mal sein!
+</p>
+
+# Zum Thema &quot;Zeitgeist&quot; &hellip;
+<p style="text-align:justify">
+	Wie in der Einleitung schon erw&auml;hnt,
+	will ich mich nicht einfach dem Zeitgeist unterwerfen,
+	oder mich ihm anpassen,
+	es sei denn,
+	ich diene oder ehre damit <b>GOTT</b>,
+	dem <b>HERRN</b>.
+	Schon im R&ouml;merbrief der <b>BIBEL</b>,
+	dem Wort <b>GOTTES</b>,
+	in Kapitel 12,
+	Vers 2 steht:
+	&quot;Deshalb orientiert euch nicht am Verhalten und an den Gewohnheiten dieser Welt,
+	sondern lasst euch von <b>GOTT</b> durch die Ver&auml;nderung eurer Denkweise in neue Menschen verwandeln.
+	Dann werdet ihr wissen,
+	was <b>GOTT</b> von euch will:
+	Es ist das,
+	was gut ist und <b>IHN</b> freut und <b>SEINEM</b> Willen vollkommen entspricht.&quot;
+	Ich habe mir
+	<i>(leider)</i>
+	irgendwann den Spruch angew&ouml;hnt:
+	&quot;Wer nicht <i>mit der Zeit</i> geht,
+	der <i>geht</i> mit der Zeit.&quot;
+	Am Donnerstag,
+	den 16. April 2026,
+	habe ich dar&uuml;ber nachgedacht,
+	ob man mit der Zeit gehen
+	&quot;muss&quot;.
+	Und ich bin zu dem Schluss gekommen,
+	dass das nicht der Fall ist,
+	sondern dass es darauf ankommt.
+	Angenommen,
+	mir w&uuml;rde die Musik aus den 1950er Jahren gut gefallen,
+	und w&uuml;rde den Rest für Schrott halten,
+	dann gibt es keinen Grund,
+	mit der Zeit zu gehen.
+	Denn ich kann die Musik h&ouml;ren,
+	die mir gef&auml;llt.
+	Wenn ich mich jedoch f&uuml;r einen technischen Beruf bewerbe,
+	bspw. in der IT,
+	dann ist es schon wichtig mit der Zeit zugehen.
+	Das hei&szlig;t konkret,
+	immer wieder zu schauen,
+	welche Entwicklungsumgebungen,
+	Frameworks,
+	Programmiersprachen und sonstige Technologien gerade aktuell sind.
+	Und dann ist es auch wichtig,
+	sich weiterzubilden.
+	Aber man
+	&quot;muss&quot;
+	nicht automatisch bei allem mit der Zeit gehen!
 </p>
