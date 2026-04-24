@@ -484,6 +484,8 @@ tags:
 - [Thuum.org](https://www.thuum.org/)
 - [Tiddlyhost](https://tiddlyhost.com/sites)
 - [TikTok](https://www.tiktok.com/de-DE)
+	> [Nogostay / Norman Ted](https://www.tiktok.com/@norman_ted)
+	> [Rahman (Alc)](https://www.tiktok.com/@rahman.alc)
 - [tredition (eBooks)](https://my.tredition.com/)
 - [Tutorials Point](https://www.tutorialspoint.com/tutorialslibrary.htm)
 - [Twitch](https://www.twitch.tv/derrobertlive)

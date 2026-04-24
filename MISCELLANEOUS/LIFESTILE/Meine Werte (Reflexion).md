@@ -250,9 +250,9 @@ tags:
 		<li>schimpfen <i>(nicht gemeint ist beleidigen)</i>.</li>
 	</ul>
 	Es ist durchaus in Ordnung,
-	wenn es jemandem einmal wirklich schlecht geht,
+	wenn es <u>jemandem selbst</u> einmal wirklich schlecht geht,
 	sei es emotional,
-	körperlich oder seelisch,
+	k&ouml;rperlich oder seelisch,
 	dass man demjenigen dann auch ein offenes Ohr schenkt,
 	damit er
 	<i>(oder sie)</i>
@@ -263,7 +263,18 @@ tags:
 	und macht auf lange Frist gesehen krank.
 	Wenn man nichts Positives,
 	oder wenigstens etwas Neutrales zu sagen hat,
-	dann sollte man lieber gar ncihts sagen!
+	dann sollte man lieber gar nichts sagen!
+	Auch &uuml;ber Dritte reden,
+	besonders eben negative Dinge und sehr private Angelegenheiten,
+	das ist absolut tabu!
+	Das ist auch nicht
+	<i>&quot;normal&quot;</i>
+	- allerh&ouml;chstens
+	<i>&quot;normalisiert&quot;</i>,
+	das hei&szlig;t:
+	<i>&quot;jeder&quot;</i>
+	tut es.
+	Deswegen ist es aber noch lange nicht gut!
 	<br>
 	Als Maßstab,
 	ob eine
