@@ -68,8 +68,10 @@ tags:
                         Und die letzte Regel ist:
                         Halte Dich an Dein Wort!
                         Was Du sagst,
-                        wird auch genau so gemacht.
-                        Jeden <b>einzelnen</b> Tag!
+                        wird auch genau so gemacht!
+                        Jeden.
+                        Einzelnen.
+                        Tag.
                 </li>
         </ol>
 </p>
