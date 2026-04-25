@@ -30,19 +30,21 @@ tags:
 		<li>
 			Du kannst alles erreichen,
 			was Du willst.
-			Vergiss den Schwachsinn vom <i>sogenannten</i> &quot;Amerikanischen Traum&quot;!
+			Vergiss den Schwachsinn vom
+			<i>sogenannten</i>
+			&quot;Amerikanischen Traum&quot;!
 			Du kannst nur alles erreichen,
 			wenn Du ein gutes Team hast:
 			Menschen mit Herz und Seele.
 		</li>
 		<li>
 			Wenn Du stark sein willst,
-			musst Du &uuml;ber Deine Fehler und Schw&auml;chen lachen k&ouml;nnen.
+			musst Du &uuml;ber Schw&auml;chen lachen k&ouml;nnen.
 		</li>
 		<li>
 			Erweise stets Ehre und Respekt.
 			Wenn Du nur dem Geld hinterherrennst,
-			bist Du kaum besser als eine Prostituierte,
+			bist Du nur eine Prostituierte,
 			sonst nichts!
 		</li>
 		<li>
@@ -53,8 +55,8 @@ tags:
 		<li>
 			Wenn Du wirklich wissen willst,
 			worum es im Leben geht,
-			musst Du Dich mit Menschen befassen,
-			die im Sterben liegen.
+			musst Du Menschen sehen,
+			die bereits sterben.
 		</li>
 		<li>
 			Halte Deine Augen stets offen f&uuml;r das,
@@ -63,25 +65,36 @@ tags:
 		<li>
 			Wenn Du nicht an D&auml;monen glaubst,
 			solltest Du wohl besser anfangen,
-			an sie zu glauben.
+			an sie zu glauben!
 			Du musst ihnen begegnen,
-			bevor sie Dir begegnen!
+			bevor sie Dir begegnen.
 		</li>
 		<li>
 			Wenn Du nicht wei&szlig;t,
 			was Du tun sollst,
 			schweige einen Moment und lausche der Stille!
-			Dann bekommst du von <b>GOTT</b> den besten Rat.
+			Darin findest du den besten Rat.
 		</li>
 		<li>
 			Und ganz besonders:
-			Vertraue niemals blind dem Staat,
-			vertraue niemals blind der Polizei!
+			Vertraue niemals dem Staat,
+			vertraue niemals der Polizei,
+			<i>&Scy;&ucy;&kcy;&icy;</i>!
 			Vertraue nur Dir selbst,
-			und insbesondere <b>GOTT</b>, dem <b>HERRN</b>!
+			&hellip;
+			und nat&uuml;rlich <b>GOTT</b>!
 		</li>
 	</ol>
 </p>
 <hr>
-<iframe width="1600" height="900" src="https://www.youtube.com/embed/Td9tYfG8cpQ" title="9 Rules for Life by Russian Mafia Boss" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe
+	allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+	allowfullscreen
+	frameborder="0"
+	height="900"
+	referrerpolicy="strict-origin-when-cross-origin"
+	src="https://www.youtube.com/embed/Td9tYfG8cpQ"
+	title="9 Rules for Life by Russian Mafia Boss"
+	width="1600">
+</iframe>
 <hr>

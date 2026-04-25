@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "MISCELLANEOUS/LIFESTILE/Meine Werte (Reflexion).md",
+                "file": "MISCELLANEOUS/YOUTUBE/THE GRIM/VIDEOS/IKuopdptVuY.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Meine Werte (Reflexion)"
+              "title": "IKuopdptVuY"
             }
           }
         ]
@@ -63,7 +63,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "werte",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -75,7 +75,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -184,8 +184,13 @@
       "bases:Create new base": false
     }
   },
-  "active": "e49c824252875704",
+  "active": "128eff3298f4165b",
   "lastOpenFiles": [
+    "MISCELLANEOUS/YOUTUBE/THE GRIM/VIDEOS/Td9tYfG8cpQ.md",
+    "MISCELLANEOUS/YOUTUBE/THE GRIM/VIDEOS/qKXAzllD4ds.md",
+    "MISCELLANEOUS/YOUTUBE/THE GRIM/VIDEOS/IKuopdptVuY.md",
+    "MISCELLANEOUS/LIFESTILE/Meine Werte (Reflexion).md",
+    "MISCELLANEOUS/YOUTUBE/THE GRIM/VIDEOS/qKXAzllD4ds copy.md",
     "SYSTEM/INBOX/Browser-Bookmarks.md",
     "SYSTEM/INBOX/Bewerbungsvorlage.md",
     "MISCELLANEOUS/SPRACHEN/Aktiver Wortschatz.md",
@@ -194,7 +199,6 @@
     "MISCELLANEOUS/LIFESTILE/BÜCHER/Der Freie Christ/FreeChristian.jpeg",
     "MISCELLANEOUS/LIFESTILE/BÜCHER/Der Freie Christ/Der Freie Christ.md",
     "MISCELLANEOUS/LIFESTILE/Meine Werte (Reflexion).pdf",
-    "MISCELLANEOUS/LIFESTILE/Meine Werte (Reflexion).md",
     "SYSTEM/INBOX/irgendwelche unbekannten Zugangsdaten.md",
     "www.leseklecks.de/klklecks/buero.htm.md",
     "SYSTEM/INBOX/Gut leben.md",
@@ -212,11 +216,7 @@
     "SYSTEM/INBOX/Personalausweis-Kopie.md",
     "SYSTEM/INBOX/Radikale Akzeptanz #1.md",
     "SYSTEM/INBOX/www.youtube.com.md",
-    "SYSTEM/INBOX/Achtsames Essen copy.md",
-    "SYSTEM/INBOX/Journal.md",
-    "SYSTEM/INBOX/Bewusst sprechen #2.md",
     "SYSTEM/INBOX/BROWSER.html",
-    "SYSTEM/ARCHIVE/BROWSER.md",
     "SYSTEM/ARCHIVE/BROWSER.html",
     "SYSTEM/ARCHIVE/bookmarks_4_3_26.html",
     "SYSTEM/INBOX/bookmarks_4_3_26.html",

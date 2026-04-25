@@ -39,7 +39,7 @@ tags:
                 <li>
                         Vergiss niemals:
                         Ich bin in Ordnung,
-                        Du bist in Ordnung!
+                        du bist in Ordnung!
                 </li>
                 <li>
                         <b>DO IT!</b>
@@ -49,30 +49,39 @@ tags:
                 <li>
                         Hab ein gutes Team!
                         Keine respektlosen Menschen,
-                        sondern Menschen mit Herz und Seele!
+			sondern Menschen mit Herz und Seele!
                 </li>
                 <li>
                         Arbeite t&auml;glich hart!
-                        Und an einem Tag in der Woche nimmst Du Dir komplett frei.
+                        Und an einem Tag in der Woche nimmst du dir komplett frei.
                 </li>
                 <li>
                         Mach immer nur eine Sache zur selben Zeit!
-                        Konzentriere Dich!
+                        Konzentriere dich!
                 </li>
                 <li>
                         Denke nicht in erster Linie ans Geld!
-                        Denn dann bist Du nicht erfolgreich,
-                        sondern kaum besser als eine Prostituierte!
+                        Dann bist du nicht erfolgreich,
+                        sondern nur eine Prostituierte!
                 </li>
                 <li>
-                        Und die letzte ist:
+                        Und die letzte Regel ist:
                         Halte Dich an Dein Wort!
                         Was Du sagst,
-                        wird auch genau so gemacht,
-                        jeden einzelnen Tag!
+                        wird auch genau so gemacht.
+                        Jeden <b>einzelnen</b> Tag!
                 </li>
         </ol>
 </p>
 <hr>
-<iframe width="1600" height="900" src="https://www.youtube.com/embed/qKXAzllD4ds" title="Life Advice from a Russian Mafia Boss" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe
+	allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+	allowfullscreen
+	frameborder="0"
+	height="900"
+	referrerpolicy="strict-origin-when-cross-origin"
+	src="https://www.youtube.com/embed/qKXAzllD4ds"
+	title="Life Advice from a Russian Mafia Boss"
+	width="1600">
+</iframe>
 <hr>
