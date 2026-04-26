@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "MISCELLANEOUS/YOUTUBE/THE GRIM/VIDEOS/X6ddB1z1SuA.md",
+                "file": "SYSTEM/INBOX/Browser-Bookmarks.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "X6ddB1z1SuA"
+              "title": "Browser-Bookmarks"
             }
           }
         ]
@@ -63,7 +63,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "spark",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -75,7 +75,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "horizontal",
@@ -186,8 +186,8 @@
   },
   "active": "b006465e1f151a67",
   "lastOpenFiles": [
-    "MISCELLANEOUS/YOUTUBE/THE GRIM/VIDEOS/52zJ8I-7L8w.md",
     "MISCELLANEOUS/YOUTUBE/THE GRIM/VIDEOS/X6ddB1z1SuA.md",
+    "MISCELLANEOUS/YOUTUBE/THE GRIM/VIDEOS/52zJ8I-7L8w.md",
     "SYSTEM/INBOX/Kalender.md",
     "MISCELLANEOUS/YOUTUBE/THE GRIM/VIDEOS/52zJ8I-7L8w copy.md",
     "SYSTEM/INBOX/Feiertage.md",

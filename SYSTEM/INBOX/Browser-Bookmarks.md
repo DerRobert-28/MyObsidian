@@ -82,6 +82,7 @@ tags:
 - [Bloxd.io](https://bloxd.io/)
 - [Bob Ross Quotes](https://www.huffpost.com/entry/bob-ross-quotes_n_563138b3e4b00aa54a4c9271)
 - [BoostBoxx](https://www.boostboxx.com/)
+	> [Mein Account](https://www.boostboxx.com/customer/account)
 - [Bright Side](https://brightside.me/)
 - [Bundesgesetzblatt Teil II - Gesetz zu den Änderungen vom 1. Juni 2024 der Internationalen Gesundheitsvorschriften (2005) (IGV) vom 23. Mai 2005 - Bundesgesetzblatt](https://www.recht.bund.de/bgbl/2/2026/19/VO.html)
 - [BuzzFeed](https://www.buzzfeed.de/)
@@ -252,6 +253,7 @@ tags:
 ## K
 - [Keyboard Checker](https://keyboardchecker.com/)
 - [kinox.to](https://www21.kinox.to/)
+- [Klarna](https://app.klarna.com/manage-payments)
 - [Kling AI](https://app.klingai.com/global/omni/new?model=video)
 - [KLING AI](https://klingai.com/)
 - [Komoot](https://www.komoot.de/discover)
