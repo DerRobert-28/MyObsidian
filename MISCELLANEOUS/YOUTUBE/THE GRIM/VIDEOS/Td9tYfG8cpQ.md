@@ -21,8 +21,7 @@ tags:
 - Russian-mafia-boss
 - Life-advice
 ---
-<hr>
-<h1>9 Rules for Life by Russian Mafia Boss</h1>
+<h1>Neun Lebensregeln von einem russichen Mafia-Boss</h1>
 <p>
 	Du fr&auml;gst mich nach ein paar Regeln?
 	Hier sind ein paar Regeln:
@@ -86,7 +85,7 @@ tags:
 		</li>
 	</ol>
 </p>
-<hr>
+<br>
 <iframe
 	allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
 	allowfullscreen
@@ -97,4 +96,3 @@ tags:
 	title="9 Rules for Life by Russian Mafia Boss"
 	width="1600">
 </iframe>
-<hr>

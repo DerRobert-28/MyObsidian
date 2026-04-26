@@ -11,8 +11,7 @@ tags:
 - nomad-capitalist
 - the-school-of-life
 ---
-<hr>
-<h1>What the TOP 1% Do DIFFERENT Today</h1>
+<h1>Was die obersten 1% heutzutage anders machen</h1>
 <p>
 	Wenn du reich werden willst,
 	oder wenn du frei werden willst,
@@ -75,7 +74,7 @@ tags:
 	Sei niemals ein Konsument!
 	Sei ehrenhaft!
 </p>
-<hr>
+<br>
 <iframe
 	allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
 	allowfullscreen
@@ -86,4 +85,3 @@ tags:
 	title="What the TOP 1% Do DIFFERENT Today"
 	width="1600">
 </iframe>
-<hr>
