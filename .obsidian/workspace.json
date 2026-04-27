@@ -63,7 +63,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "spark",
+                "query": "pöhm",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -184,7 +184,7 @@
       "bases:Create new base": false
     }
   },
-  "active": "b006465e1f151a67",
+  "active": "380cdf8161982f1e",
   "lastOpenFiles": [
     "MISCELLANEOUS/YOUTUBE/THE GRIM/VIDEOS/X6ddB1z1SuA.md",
     "MISCELLANEOUS/YOUTUBE/THE GRIM/VIDEOS/52zJ8I-7L8w.md",
