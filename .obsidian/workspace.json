@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "SYSTEM/INBOX/Browser-Bookmarks.md",
+                "file": "MISCELLANEOUS/KOMMUNIKATION/Schlagfertigkeit.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Browser-Bookmarks"
+              "title": "Schlagfertigkeit"
             }
           }
         ]
@@ -63,7 +63,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "pöhm",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -75,7 +75,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -184,8 +184,15 @@
       "bases:Create new base": false
     }
   },
-  "active": "380cdf8161982f1e",
+  "active": "b006465e1f151a67",
   "lastOpenFiles": [
+    "SYSTEM/WORKSPACE/Woran ich an mir als CHRIST noch arbeiten will ....md",
+    "MISCELLANEOUS/KOMMUNIKATION/Schlagfertigkeit.md",
+    "MISCELLANEOUS/KOMMUNIKATION/Kommunikation und Respekt - Copy.md",
+    "MISCELLANEOUS/KOMMUNIKATION/Kommunikation und Respekt.md",
+    "MISCELLANEOUS/KOMMUNIKATION/Aktiver Wortschatz.md",
+    "MISCELLANEOUS/KOMMUNIKATION",
+    "SYSTEM/INBOX/Browser-Bookmarks.md",
     "MISCELLANEOUS/YOUTUBE/THE GRIM/VIDEOS/X6ddB1z1SuA.md",
     "MISCELLANEOUS/YOUTUBE/THE GRIM/VIDEOS/52zJ8I-7L8w.md",
     "SYSTEM/INBOX/Kalender.md",
@@ -206,7 +213,6 @@
     "MISCELLANEOUS/YOUTUBE/THE GRIM/VIDEOS/qKXAzllD4ds.md",
     "MISCELLANEOUS/YOUTUBE/THE GRIM/VIDEOS/IKuopdptVuY copy.md",
     "MISCELLANEOUS/YOUTUBE/THE GRIM/VIDEOS/Td9tYfG8cpQ.md",
-    "SYSTEM/INBOX/Browser-Bookmarks.md",
     "MISCELLANEOUS/LIFESTILE/Meine Werte (Reflexion).md",
     "MISCELLANEOUS/YOUTUBE/THE GRIM/VIDEOS/qKXAzllD4ds copy.md",
     "SYSTEM/INBOX/Bewerbungsvorlage.md",
@@ -217,16 +223,10 @@
     "MISCELLANEOUS/LIFESTILE/BÜCHER/Der Freie Christ/Der Freie Christ.md",
     "MISCELLANEOUS/LIFESTILE/Meine Werte (Reflexion).pdf",
     "SYSTEM/INBOX/irgendwelche unbekannten Zugangsdaten.md",
-    "www.leseklecks.de/klklecks/buero.htm.md",
-    "SYSTEM/INBOX/Gut leben.md",
-    "SYSTEM/INBOX/Achtsames Essen.md",
-    "SYSTEM/INBOX/Die 10 A's der Leiter zum Erfolg.md",
-    "SYSTEM/INBOX/Grundrechte.md",
     "SYSTEM/INBOX/BROWSER.html",
     "SYSTEM/ARCHIVE/BROWSER.html",
     "SYSTEM/ARCHIVE/bookmarks_4_3_26.html",
     "SYSTEM/INBOX/bookmarks_4_3_26.html",
-    "SYSTEM/INBOX/THE BROWSER.html",
     "SYSTEM/INBOX/First-Canvas.canvas",
     "MISCELLANEOUS/LIFESTILE/BÜCHER/Die Lügen dieser Welt/75204d01-caa8-4875-b936-639990d79bf0.png",
     "MISCELLANEOUS/LIFESTILE/BÜCHER/Der Freie Christ/Archive/FreeChristian.jpeg",
