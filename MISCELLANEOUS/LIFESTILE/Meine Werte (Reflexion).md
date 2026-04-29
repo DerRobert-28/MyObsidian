@@ -706,6 +706,161 @@ tags:
 	- du bist in Ordnung!
 </p>
 
+# Positive Affirmationen &amp; Weisheiten _(f&uuml;r Gebet, Meditation, schlechte Zeiten, usw. &hellip;)_
+<p style="text-align:justify">
+	<ol>
+		<li>
+			allgemein bzw. f&uuml;r meine Mitmenschen:
+			<ul>
+				<li>Alles im Leben ist ein Geschenk oder eine Lektion.</li>
+				<li>Alles ist in Ordnung.</li>
+				<li>Es geht mir gut.</li>
+				<li>
+					Ich brauche niemanden,
+					der mich nicht braucht.
+				</li>
+				<li>Ich vergebe meinen Mitmenschen immer.</li>
+				<li>
+					Man ist
+					<i>(immer)</i>
+					der Durschnitt der f&uuml;nf Menschen,
+					mit denen man am
+					<u>meisten</u>
+					Zeit verbringt.
+				</li>
+				<li>Jammern ist schlecht.</li>
+			</ul>
+		</li>
+		<li>f&uuml;r meinen Glauben:
+			<ul>
+				<li>
+					<b>GOTT</b>
+					<i>(allein)</i>
+					ist gut.
+				</li>
+				<li>
+					<b>GOTT</b>
+					<i>(allein)</i>
+					ist heilig.
+				</li>
+				<li>
+					<b>GOTT</b>
+					gibt mir alles,
+					was ich brauche.
+				</li>
+				<li>
+					<b>GOTT</b>
+					k&uuml;mmert sich um mich.
+				</li>
+				<li>
+					<b>GOTT</b>
+					liebt mich.
+				</li>
+				<li>
+					<b>GOTT</b>
+					m&ouml;chte nicht,
+					dass ich s&uuml;ndige.
+				</li>
+				<li>
+					<b>GOTT</b>
+					versorgt mich.
+				</li>
+				<li>
+					<b>GOTT</b>
+					wird traurig,
+					wenn ich s&uuml;ndige.
+				</li>
+				<li>
+					<b>GOTT</b>
+					wird verletzt,
+					wenn ich s&uuml;ndige.
+				</li>
+				<li>
+					<b>GOTT</b> wird zornig,
+					wenn ich s&uuml;ndige.
+				</li>
+				<li>
+					Ich liebe
+					<b>GOTT</b>.
+				</li>
+				<li>
+					Ich vergebe die S&uuml;nden meiner Mitmenschen
+					<i>(gegen mich)</i>.
+					<br>
+					<i>
+						Denn ich w&uuml;nsche mir auch Vergebung meiner S&uuml;nden von
+						<b>GOTT</b>.
+						<br>
+						Und ich w&uuml;nsche mir Vergebung meiner S&uuml;nden von meinen Mitmenschen.
+					</i>
+				</li>
+				<li>
+					Was ich meinen Mitmenschen antue,
+					tue ich auch
+					<b>GOTT</b>
+					an.
+				</li>
+				<li>
+					Was ich mir
+					<i>(selbst)</i>
+					antue,
+					tue ich auch
+					<b>GOTT</b>
+					an.
+				</li>
+			</ul>
+		</li>
+		<li>
+			f&uuml;r mich selbst
+			<i>(ich-Affimationen)</i>:
+			<ul>
+				<li>Ich bin bewusst.</li>
+				<li>Ich bin erfolgreich.</li>
+				<li>Ich bin gesund.</li>
+				<li>Ich bin gl&uuml;cklich.</li>
+				<li>Ich bin in Ordnung.</li>
+				<li>Ich bin liebenswert.</li>
+				<li>Ich bin selbstbewusst.</li>
+				<li>Ich bin selbstsicher.</li>
+				<li>Ich bin verantwortungsvoll.</li>
+				<li>Ich bin wertvoll.</li>
+				<li>Ich bin wohlhabend.</li>
+				<li>
+					Ich darf Fehler machen
+					<i>(, um daraus zu lernen)</i>.
+				</li>
+				<li>Ich darf Hilfe annehmen.</li>
+				<li>Ich darf um Hilfe bitten.</li>
+				<li>
+					Ich entwickle mich
+					<i>(weiter)</i>.
+				</li>
+				<li>Ich erreiche meine Ziele.</li>
+				<li>
+					Ich habe alles
+					<i>(, was ich brauche)</i>.
+				</li>
+				<li>Ich habe ein Dach &uuml;ber dem Kopf.</li>
+				<li>
+					Ich habe eine tolle
+					<i>(Ehe-)</i>Frau.
+				</li>
+				<li>Ich habe eine tolle Arbeit<i>(sstelle)</i>.</li>
+				<li>Ich habe einen Platz zum Schlafen.</li>
+				<li>Ich liebe mich.</li>
+				<li>Ich mag mich.</li>
+				<li>Ich reflektiere mein Verhalten.</li>
+				<li>Ich respektiere mich selbst.</li>
+				<li>Ich &uuml;bernehme Verantwortung.</li>
+				<li>
+					Ich wachse
+					<i>(innerlich)</i>.
+				</li>
+			</ul>
+		</li>
+	</ol>
+</p>
+
 # Rechenschaft
 <p style="text-align:justify">
 	Ich bin <b>niemandem</b> Rechenschaft schuldig,
