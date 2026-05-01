@@ -69,8 +69,7 @@ tags:
 	Sie sind die niedrigste Lebensform,
 	besonders die unbewussten!
 	Letztere sind diejenigen,
-	die dem verdorbenen System Macht geben,
-	die <i>&Scy;&ucy;&kcy;&icy;</i>.
+	die dem verdorbenen <i>&Scy;&ucy;&kcy;&icy;</i>-System Macht geben,
 	Sei niemals ein Konsument!
 	Sei ehrenhaft!
 </p>

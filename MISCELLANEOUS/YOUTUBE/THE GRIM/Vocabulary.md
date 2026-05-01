@@ -159,7 +159,7 @@ tags:
 		<i>(das)</i>
 		Buch der Toten
 		/
-		Death Note
+		<i>&quot;Death Note&quot;</i>
 	</li>
 	<li>
 		&Zcy;&lcy;&ycy;&#769;&iecy; &Gcy;&lcy;&acy;&zcy;&acy;&#769;
@@ -383,6 +383,48 @@ tags:
 		Na sowas!
 	</li>
 	<li>
+		&khcy;&ucy;&jcy;
+		&nbsp; = &nbsp;
+		Penis
+		/
+		<span style="filter:blur(3px)" title="Schwanz">Schwanz</span>
+	</li>
+	<li>
+		&KHcy;&ucy;&jcy;!
+		&nbsp; = &nbsp;
+		<span style="filter:blur(3px)" title="Schei&szlig;e">Schei&szlig;e</span>!
+	</li>
+	<li>
+		&KHcy;&ucy;&jcy; &scy; &ncy;&iecy;&jcy;!
+		&nbsp;
+		<i>(sg.)</i>
+		&nbsp; = &nbsp;
+		<span style="filter:blur(3px)" title="Schei&szlig;">Schei&szlig;</span>
+		auf sie!
+	</li>
+	<li>
+		&KHcy;&ucy;&jcy; &scy; &ncy;&icy;&mcy;!
+		&nbsp;
+		<i>(sg.)</i>
+		&nbsp; = &nbsp;
+		<span style="filter:blur(3px)" title="Schei&szlig;">Schei&szlig;</span>
+		auf ihn!
+	</li>
+	<li>
+		&KHcy;&ucy;&jcy; &scy; &ncy;&icy;&mcy;&icy;!
+		&nbsp;
+		<i>(pl.)</i>
+		&nbsp; = &nbsp;
+		<span style="filter:blur(3px)" title="Schei&szlig;">Schei&szlig;</span>
+		auf sie!
+	</li>
+	<li>
+		&KHcy;&ucy;&jcy; &scy; &tcy;&ocy;&bcy;&ocy;&#769;&jcy;!
+		&nbsp; = &nbsp;
+		<span style="filter:blur(3px)" title="Schei&szlig;">Schei&szlig;</span>
+		auf dich!
+	</li>
+	<li>
 		&CHcy;&iocy;&rcy;&tcy;!
 		&nbsp; = &nbsp;
 		Verdammt!
@@ -538,11 +580,6 @@ tags:
 		<th><center>DEUTSCH</center></th>
 	</tr>
 	<tr><td>&cy;</td><td></td></tr>
-	<tr><td>&KHcy;&ucy;&jcy; &scy; &ncy;&icy;&mcy;! &nbsp; <i>(sg.)</i></td><td><span style="filter:blur(3px)" title="Schei&szlig;">Schei&szlig;</span> auf ihn!</td></tr>
-	<tr><td>&KHcy;&ucy;&jcy; &scy; &ncy;&icy;&mcy;&icy;! &nbsp; <i>(pl.)</i></td><td><span style="filter:blur(3px)" title="Schei&szlig;">Schei&szlig;</span> auf sie!</td></tr>
-	<tr><td>&KHcy;&ucy;&jcy; &scy; &ncy;&iecy;&jcy;! &nbsp; <i>(sg.)</i></td><td><span style="filter:blur(3px)" title="Schei&szlig;">Schei&szlig;</span> auf sie!</td></tr>
-	<tr><td>&KHcy;&ucy;&jcy;!</td><td><span style="filter:blur(3px)" title="Schei&szlig;e">Schei&szlig;e</span>!</td></tr>
-	<tr><td>&khcy;&ucy;&jcy;</td><td>Penis / <span style="filter:blur(3px)" title="Schwanz">Schwanz</span></td></tr>
 	<tr><td>&lcy;&acy;&dcy;&ncy;&ocy; &nbsp; <i>(adv.)</i></td><td>gut / in Ordnung</td></tr>
 	<tr><td>&Lcy;&acy;&dcy;&ncy;&ocy;!</td><td>Einverstanden! / Gut!</td></tr>
 	<tr><td>&Mcy;&acy;&tcy;&softcy; &tcy;&vcy;&ocy;&yucy; &iecy;&bcy;&acy;&lcy;!</td><td>Ich habe deine Mutter <span style="filter:blur(3px)" title="gefickt">gefickt</span>!</td></tr>
