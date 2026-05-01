@@ -28,38 +28,129 @@ tags:
 - zugriff
 ---
 # BOOKMARKS
-
-## HTML
 - [Exported from OperaGX](./bookmarks_4_3_26.html)
 
-## 0-9
-- [(124) AllSpuffyScenes 6x08 Scoobies - The Identities - YouTube](https://www.youtube.com/watch?v=1PHdzz4HLyI)
-- [1. Mose 1 - Lutherbibel 2017 (LU17) - die-bibel.de](https://www.die-bibel.de/bibeln/online-bibeln/lesen/LU17/GEN.1/1.-Mose-1)
-- [10 goldene B&uuml;roregeln](http://www.leseklecks.de/klklecks/buero.htm)
-- [123apps](https://123apps.com/de/)
-- [4chan](https://www.4chan.org)
-- [90489 - Jobsuche der BA](https://www.arbeitsagentur.de/jobsuche/suche?angebotsart=1&wo=90489&umkreis=25&arbeitsort=N%C3%BCrnberg,%20Mittelfranken&arbeitszeit=vz;tz)
+# Kategorisch (A-Z)
 
-## A
-- [Aberwitzig](https://www.aberwitzig.com/neue-witze.php)
-- [Achtsamkeitsakademie](https://app.achtsamkeitsakademie.de/app)
-- [Adobe Stock](https://stock.adobe.com/de/)
+## Artificial Intelligence
 - [AgentGPT](https://agentgpt.reworkd.ai/de)
-- [Ägyptische Hieroglyphen – Wikipedia](https://de.wikipedia.org/wiki/Ägyptische_Hieroglyphen)
 - [AHA Music (Recognition)](https://www.aha-music.com/identify-songs-music-recognition-online/upload/b1285e9d65c564998cdd9843e8521bc1#upload-div)
 - [AI Kitchen](https://labs.google/fx)
 - [AI Vocal Remover](https://remusic.ai/ai-vocal-remover)
-- [Alpha Coders](https://alphacoders.com/)
-- [Amazon](https://www.amazon.de/)
-- [Andy Weir](http://www.galactanet.com/writing.html)
-- [Animexx](https://www.animexx.de/datenbank-zuviel.phtml)
-- [Antik Wein](https://www.antikwein.de)
-- [Antonis.de](http://www.antonis.de/)
-- [Antonis](http://www.antonis.de/index.htm)
+- [ChatGPT](https://chatgpt.com/)
+- [Grok](https://grok.com/imagine/post/240a8bed-bc2b-4876-b935-94b36167199b)
+- [Vocal Remover](https://vocalremover.org/de/)
+- [Watermark Remover](https://www.watermarkremover.io/)
+
+## Christlich / Spirituell
+- [1. Mose 1 - Lutherbibel 2017 (LU17) - die-bibel.de](https://www.die-bibel.de/bibeln/online-bibeln/lesen/LU17/GEN.1/1.-Mose-1)
+- [Achtsamkeitsakademie](https://app.achtsamkeitsakademie.de/app)
+- [Bibel TV](https://www.bibeltv.de/home/)
+- [Bibelserver (Neues Leben Bibel)](https://www.bibleserver.com/NLB/R%C3%B6mer10)
+- [Deutsche Bibelgesellschaft](https://www.die-bibel.de/)
+
+## Downloads
+- [X2Download](https://x2download.com/de28)
+- [Y2DOWN.cc](https://y2down.cc/de/)
+- [YT1s.com](https://yt1s.com/en138)
+
+## Development / Programming
+- [Cucumber](https://cucumber.io/)
+- [Functional Programming 1](https://mostly-adequate.gitbook.io/mostly-adequate-guide/)
+- [Functional Programming 2](https://drboolean.gitbooks.io/mostly-adequate-guide-old/content/)
+- QB64
+	> [QB64 Project (Forum)](https://www.tapatalk.com/groups/qbasic/qb64-project-f585676/)
+	> [QB64 Releases](https://github.com/QB64Team/qb64/releases)
+	> [QB64 Wiki (Dijkens)](https://qb64.dijkens.com/wiki/Main_Page.html)
+	> [QB64 Wiki (GitHub)](https://github.com/QB64Official/qb64/wiki)
+	> [QB64 Wiki (New)](https://qb64phoenix.com/wiki/www.qb64.org/wiki/Main_Page.html)
+	> [QB64 Wiki (Old)](https://wiki.qb64.org/wiki/Main_Page)
+- QB64 (Phoenix Edition)
+	> [QB64 Phoenix Edition (Forum)](https://qb64phoenix.com/forum/index.php)
+	> [QB64 Phoenix Edition (Repository)](https://github.com/QB64-Phoenix-Edition/QB64pe)
+	> [QB64 Phoenix Edition (Wiki)](https://qb64phoenix.com/qb64wiki/index.php/Main_Page)
+- QuickBasic (sonstige)
+	> [QB64.com](https://qb64.com/)
+	> [QB64.js](https://qbjs.org/)
+	> [QBasic &quot;OSSES&quot;](http://www.antonis.de/osses.htm)
+	> [QBasic-Kochbuch](http://www.antonis.de/qbkochbu/#progs)
+- [XProfan](http://xprofan.de/start.htm)
+
+## Essen / Trinken
+- [Asiahappy](https://asiahappy.de/de/)
+
+## Finanzen
+- [Sparkasse Nürnberg](https://www.sparkasse-nuernberg.de/de/home.html?n=true&stref=logo)
+
+## Games
+- [IGG Games](https://igg-games.com)
+- [World of Elder Scrolls](https://www.worldofelderscrolls.de/?go=5drachen)
+- [Yandex Games](https://yandex.com/games/?utm_medium=search&utm_source=google&utm_campaign=en-tier0_games_brand_all_google_search%7C18159028787&utm_content=k50id%7Ckwd-928932490765%7Ccid%7C18159028787%7Caid%7C618388209490%7Cgid%7C137819667782%7Cpos%7C%7Csrc%7Cg_%7Cdvc%7Cc%7Creg%7C9060719%7Crin%7C%7C&k50id=137819667782%7Ckwd-928932490765&utm_term=yandex%20games&gclid=Cj0KCQjwlPWgBhDHARIsAH2xdNd3XixLZKmery_XnQDjiaOwzxCqb4noIuXpMzDSe1kf5oe43IshqUkaAuJ0EALw_wcB)
+- Yu-Gi-Oh!
+	> [Yu-Gi-Oh! Card Maker](https://www.cardmaker.net/yugioh/)
+	> [Yu-Gi-Oh! KartenDB](https://www.db.yugioh-card.com/yugiohdb/)
+	> [Yu-Gi-Oh!-KartenDB](https://www.db.yugioh-card.com/yugiohdb/card_search.action?wname=CardSearch)
+	> [Yu-Gi-Oh! Wiki](https://yugioh.fandom.com/de/wiki/Yu-Gi-Oh!)
+
+## Jobbörsen
+- [90489 - Jobsuche der BA](https://www.arbeitsagentur.de/jobsuche/suche?angebotsart=1&wo=90489&umkreis=25&arbeitsort=N%C3%BCrnberg,%20Mittelfranken&arbeitszeit=vz;tz)
 - [Arbeitsagentur](https://web.arbeitsagentur.de/profil/profil-ui/pd/?state=c73e019ac08647de91db0652e0da2fc2&session_state=749e3046-b3e7-4ed9-84fd-b39bd70359e7&iss=https%3A%2F%2Fsso.arbeitsagentur.de%2Fauth%2Frealms%2FOCP&code=0fbe36eb-7ad5-0155-9b94-2984d8f625f0.749e3046-b3e7-4ed9-84fd-b39bd70359e7.profil-online)
 - [Arbeitsamt](https://web.arbeitsagentur.de/profil/profil-ui/pd/)
+
+## Mobilität
+- [VAG Nürnberg](https://www.vag.de/)
+- [VGN Onlineshop](https://meinabo.vag.de/Login.aspx)
+
+## Multimeida / Social Media
+- [TikTok](https://www.tiktok.com/de-DE)
+	> [Ichbinyounes ](https://www.tiktok.com/@ichbinyounes)
+	> [Issam (Zenn)](https://www.tiktok.com/@issam.zenn)
+	> [Jake Lurks](https://www.tiktok.com/@derlurks)
+	> [Joe Di Nardo](https://www.tiktok.com/@joedinardo.offiziell)
+	> [Kanzlei Dr. Dannhorn](https://www.tiktok.com/@kanzlei.dr..dannh)
+	> [Khaby Lame](https://www.tiktok.com/@khaby.lame)
+	> [Monika kocht](https://www.tiktok.com/@mnika1987)
+	> [Nogostay / Norman Ted](https://www.tiktok.com/@norman_ted)
+	> [Oemer_y61](https://www.tiktok.com/@oemer_y61)
+	> [Rahman (Alc)](https://www.tiktok.com/@rahman.alc)
+	> [Rami_redet](https://www.tiktok.com/@rami_redet)
+	> [Spread the gospel](https://www.tiktok.com/@spread.the.gospel854)
+	> [Ulrike kocht auch](https://www.tiktok.com/@ulrike.kocht.auch)
+	> [Vincent](https://www.tiktok.com/@vinqcent)
+- [Vimeo](https://vimeo.com/)
+- [YouTube](https://www.youtube.com/)
+	> [Best of Gronkh 2016](https://www.youtube.com/watch?t=269&v=ypV0SGU3CXI&feature=youtu.be)
+	> [YouTube Music](https://music.youtube.com/)
+	> [YouTube Studio](https://studio.youtube.com/channel/UCjpS5bIpu003lLgnlW8TlLA)
+	> [YouTube Transcript Generator](https://www.youtube-transcript.io/)
+
+## Online Shopping
+- [Amazon](https://www.amazon.de/)
+- [BoostBoxx](https://www.boostboxx.com/)
+	> [Mein Account](https://www.boostboxx.com/customer/account)
+- [OTTO](https://www.otto.de/)
+- Wein-Shops
+	> [Antik Wein](https://www.antikwein.de)
+	> [Vicampo](https://www.vicampo.de)
+	> [Weinfreunde](https://www.weinfreunde.de)
+---
+
+## 0-9
+- [(124) AllSpuffyScenes 6x08 Scoobies - The Identities - YouTube](https://www.youtube.com/watch?v=1PHdzz4HLyI)
+- [10 goldene B&uuml;roregeln](http://www.leseklecks.de/klklecks/buero.htm)
+- [123apps](https://123apps.com/de/)
+- [4chan](https://www.4chan.org)
+
+## A
+- [Aberwitzig](https://www.aberwitzig.com/neue-witze.php)
+- [Adobe Stock](https://stock.adobe.com/de/)
+- [Ägyptische Hieroglyphen – Wikipedia](https://de.wikipedia.org/wiki/Ägyptische_Hieroglyphen)
+- [Alpha Coders](https://alphacoders.com/)
+- [Andy Weir](http://www.galactanet.com/writing.html)
+- [Animexx](https://www.animexx.de/datenbank-zuviel.phtml)
+- [Antonis.de](http://www.antonis.de/)
+- [Antonis](http://www.antonis.de/index.htm)
 - [Art Class](https://artclass.site/)
-- [Asiahappy](https://asiahappy.de/de/)
 - [ASL Tiddly](file:///H:/Documents/--%20SPRACHEN%20--/SigningTiddly.html)
 - [ASLU](https://lifeprint.com/)
 - [Aternos Minecraft](https://aternos.org/servers/)
@@ -71,19 +162,14 @@ tags:
 - [Barmer.de](https://www.barmer.de/formClient/barmer-de/1003206/famifragebogen,step=step-11-zusammenfassung.html)
 - [BayernAtlas](https://geoportal.bayern.de/bayernatlas/?topic=ba&lang=de&catalogNodes=11&bgLayer=atkis)
 - [Beat Sage](https://beatsage.com/)
-- [Best of Gronkh 2016](https://www.youtube.com/watch?t=269&v=ypV0SGU3CXI&feature=youtu.be)
 - [BestOldGames.net](https://www.bestoldgames.net/de)
 - [Betacraft Login](https://login.live.com/oauth20_remoteconnect.srf)
 - [BGB](https://www.gesetze-im-internet.de/bgb/inhalts_bersicht.html)
-- [Bibel TV](https://www.bibeltv.de/home/)
-- [Bibelserver (Neues Leben Bibel)](https://www.bibleserver.com/NLB/R%C3%B6mer10)
 - [Bier brauen](https://schaedelmaedel.de/bierbrauen-anleitung/)
 - [Bitmoji](https://www.bitmoji.com/home/)
 - [BlowTabs.com](https://blowtabs.com/)
 - [Bloxd.io](https://bloxd.io/)
 - [Bob Ross Quotes](https://www.huffpost.com/entry/bob-ross-quotes_n_563138b3e4b00aa54a4c9271)
-- [BoostBoxx](https://www.boostboxx.com/)
-	> [Mein Account](https://www.boostboxx.com/customer/account)
 - [Bright Side](https://brightside.me/)
 - [Bundesgesetzblatt Teil II - Gesetz zu den Änderungen vom 1. Juni 2024 der Internationalen Gesundheitsvorschriften (2005) (IGV) vom 23. Mai 2005 - Bundesgesetzblatt](https://www.recht.bund.de/bgbl/2/2026/19/VO.html)
 - [BuzzFeed](https://www.buzzfeed.de/)
@@ -92,7 +178,6 @@ tags:
 - [Cards Against Humanity (Azala)](https://picturecards.online/static/index.html)
 - [Cat Facts](https://catfact.ninja/fact)
 - [CB-Funk (Wikipedia)](https://de.wikipedia.org/wiki/CB-Funk#Der_CB-Funk_in_Deutschland)
-- [ChatGPT](https://chatgpt.com/)
 - [Chefkoch (Rezepte)](https://www.chefkoch.de/rezepte/)
 - [Chefkoch](https://www.chefkoch.de/)
 - [Chris Beams](https://cbea.ms/git-commit/)
@@ -107,7 +192,6 @@ tags:
 - [Core Web Portal](https://www.coregames.com/settings/connections)
 - [Craiyon](https://www.craiyon.com/)
 - [Crunchyroll](https://www.crunchyroll.com/de)
-- [Cucumber](https://cucumber.io/)
 
 ## D
 - [DALL·E](https://labs.openai.com/)
@@ -120,7 +204,6 @@ tags:
 - [DeepSeek](https://chat.deepseek.com/)
 - [DeepSite](https://deepsite.hf.co/projects/new)
 - [DeepSite](https://huggingface.co/spaces/enzostvs/deepsite)
-- [Deutsche Bibelgesellschaft](https://www.die-bibel.de/)
 - [DeviantArt](https://www.deviantart.com/derrobert28)
 - [dict.cc](https://www.dict.cc/)
 - [Die Bibel (Shop)](https://shop.die-bibel.de/)
@@ -177,8 +260,6 @@ tags:
 - [Fränkisches Wirtshäusla](https://www.fraenkisches-wirtshaeusla.de/)
 - [FreeCommander Hilfe](https://freecommander.com/fchelpxe/de/FreeCommander.html)
 - [Freie Christengemeinde Nürnberg](https://www.fcgn.de/)
-- [Functional Programming 1](https://mostly-adequate.gitbook.io/mostly-adequate-guide/)
-- [Functional Programming 2](https://drboolean.gitbooks.io/mostly-adequate-guide-old/content/)
 
 ## G
 - [Gardiner-Liste – Wikipedia](https://de.wikipedia.org/wiki/Gardiner-Liste)
@@ -206,7 +287,6 @@ tags:
 - [Gotschy.com](https://www.gotschy.com/en/homepage/)
 - [Graph Plotter](https://www.transum.org/Maths/Activity/Graph/Desmos.asp)
 - [Gravatar](https://gravatar.com/derrobert28)
-- [Grok](https://grok.com/imagine/post/240a8bed-bc2b-4876-b935-94b36167199b)
 - [Gronda (Olli Riek)](https://gronda.com/profile/oliver-riek)
 - [Grundgesetz](https://www.gesetze-im-internet.de/gg/eingangsformel.html)
 - [GUID Generator](https://www.guidgenerator.com/online-guid-generator.aspx)
@@ -354,7 +434,6 @@ tags:
 - [Opinion Stage](https://www.opinionstage.com/dashboard/polls/1083615/edit)
 - [OptiFine Downloads](https://optifine.net/downloads)
 - [Ore – Minecraft Wiki](https://minecraft.wiki/w/Ore)
-- [OTTO](https://www.otto.de/)
 - [Overview - 21/90-Tages-Regel](https://www.overview-mag.com/meinung/21-90-tages-regel-der-selbsttest/)
 
 ## P
@@ -390,19 +469,6 @@ tags:
 - [Purely Human](https://purelyhuman.xyz/artists/DerRobert28)
 
 ## Q
-- [QB64 Phoenix Edition (Forum)](https://qb64phoenix.com/forum/index.php)
-- [QB64 Phoenix Edition (Repository)](https://github.com/QB64-Phoenix-Edition/QB64pe)
-- [QB64 Phoenix Edition (Wiki)](https://qb64phoenix.com/qb64wiki/index.php/Main_Page)
-- [QB64 Project (Forum)](https://www.tapatalk.com/groups/qbasic/qb64-project-f585676/)
-- [QB64 Releases](https://github.com/QB64Team/qb64/releases)
-- [QB64 Wiki (Dijkens)](https://qb64.dijkens.com/wiki/Main_Page.html)
-- [QB64 Wiki (GitHub)](https://github.com/QB64Official/qb64/wiki)
-- [QB64 Wiki (New)](https://qb64phoenix.com/wiki/www.qb64.org/wiki/Main_Page.html)
-- [QB64 Wiki (Old)](https://wiki.qb64.org/wiki/Main_Page)
-- [QB64.com](https://qb64.com/)
-- [QB64.js](https://qbjs.org/)
-- [QBasic &quot;OSSES&quot;](http://www.antonis.de/osses.htm)
-- [QBasic-Kochbuch](http://www.antonis.de/qbkochbu/#progs)
 - [Qwerty Steno](http://qwertysteno.com/Home/)
 
 ## R
@@ -449,7 +515,6 @@ tags:
 - [Soundcloud](https://soundcloud.com/28robert)
 - [Sounddraw](https://soundraw.io/)
 - [Spacebar Clicker](https://gx.games/games/moxgu0/spacebar-clicker/)
-- [Sparkasse Nürnberg](https://www.sparkasse-nuernberg.de/de/home.html?n=true&stref=logo)
 - [Spielaffe](https://www.spielaffe.de/)
 - [Sprache der Drachen](https://www.elderscrollsportal.de/almanach/Sprache_der_Drachen)
 - [SQLite Functions](https://www.sqlite.org/c3ref/funclist.html)
@@ -489,16 +554,6 @@ tags:
 - [Thomann (Musikhaus)](https://www.thomann.de/de/mythomann.html)
 - [Thuum.org](https://www.thuum.org/)
 - [Tiddlyhost](https://tiddlyhost.com/sites)
-- [TikTok](https://www.tiktok.com/de-DE)
-	> [Issam (Zenn)](https://www.tiktok.com/@issam.zenn)
-	> [Jake Lurks](https://www.tiktok.com/@derlurks)
-	> [Joe Di Nardo](https://www.tiktok.com/@joedinardo.offiziell)
-	> [Khaby Lame](https://www.tiktok.com/@khaby.lame)
-	> [Monika kocht](https://www.tiktok.com/@mnika1987)
-	> [Nogostay / Norman Ted](https://www.tiktok.com/@norman_ted)
-	> [Rahman (Alc)](https://www.tiktok.com/@rahman.alc)
-	> [Ulrike kocht auch](https://www.tiktok.com/@ulrike.kocht.auch)
-	> [Vincent](https://www.tiktok.com/@vinqcent)
 - [tredition (eBooks)](https://my.tredition.com/)
 - [Tutorials Point](https://www.tutorialspoint.com/tutorialslibrary.htm)
 - [Twitch](https://www.twitch.tv/derrobertlive)
@@ -516,25 +571,18 @@ tags:
 - [Useless Web](https://theuselessweb.com/)
 
 ## V
-- [VAG Nürnberg](https://www.vag.de/)
-- [VGN Onlineshop](https://meinabo.vag.de/Login.aspx)
-- [Vicampo](https://www.vicampo.de)
 - [Video Online Schneiden](https://online-video-cutter.com/de/)
 - [Videobolt](https://videobolt.net/templates/intro)
-- [Vimeo](https://vimeo.com/)
 - [VirusTotal](https://www.virustotal.com/gui/home/upload)
-- [Vocal Remover](https://vocalremover.org/de/)
 - [vTuner Internet Radio](https://vtuner.com/setupapp/guide/asp/BrowseStations/startpage.asp)
 
 ## W
 - [Wacom Account](https://www.wacom.com/en-us)
 - [Wallpaper Abyss](https://wall.alphacoders.com/)
 - [Warenkorb](https://www.schwertschmiedeviktor.de/de/shop_cart.php)
-- [Watermark Remover](https://www.watermarkremover.io/)
 - [Web XNB Converter](https://lybell-art.github.io/xnb-js/)
 - [Websim.ai](https://websim.ai/)
 - [Website.org](https://website.org/dashboard)
-- [Weinfreunde](https://www.weinfreunde.de)
 - [Wetter.com](https://www.wetter.com/deutschland/nuernberg/rennweg/DE0007131134.html)
 - [whatsapp folder - Google Suche](https://www.google.com/search?client=opera-gx&q=wehatsapp+folder&sourceid=opera&ie=UTF-8&oe=UTF-8)
 - [Wie ist meine IP-Adresse?](https://www.wieistmeineip.de/)
@@ -545,27 +593,13 @@ tags:
 - [Wikipedia](https://de.wikipedia.org/wiki/Wikipedia:Hauptseite)
 - [Wiktionary](https://de.wiktionary.org/wiki/Wiktionary:Hauptseite)
 - [Witz des Tages](https://www.witz-des-tages.de/)
-- [World of Elder Scrolls](https://www.worldofelderscrolls.de/?go=5drachen)
 
 ## X
 - [X-Minus Pro](https://x-minus.pro/ai)
-- [X2Download](https://x2download.com/de28)
 - [Xinh Sushi](https://xinhsushi.de/bestellen/)
-- [XProfan](http://xprofan.de/start.htm)
 
 ## Y
-- [Y2DOWN.cc](https://y2down.cc/de/)
-- [Yandex Games](https://yandex.com/games/?utm_medium=search&utm_source=google&utm_campaign=en-tier0_games_brand_all_google_search%7C18159028787&utm_content=k50id%7Ckwd-928932490765%7Ccid%7C18159028787%7Caid%7C618388209490%7Cgid%7C137819667782%7Cpos%7C%7Csrc%7Cg_%7Cdvc%7Cc%7Creg%7C9060719%7Crin%7C%7C&k50id=137819667782%7Ckwd-928932490765&utm_term=yandex%20games&gclid=Cj0KCQjwlPWgBhDHARIsAH2xdNd3XixLZKmery_XnQDjiaOwzxCqb4noIuXpMzDSe1kf5oe43IshqUkaAuJ0EALw_wcB)
 - [You.com](https://you.com/)
-- [YouTube Music](https://music.youtube.com/)
-- [YouTube Studio](https://studio.youtube.com/channel/UCjpS5bIpu003lLgnlW8TlLA)
-- [YouTube Transcript Generator](https://www.youtube-transcript.io/)
-- [YouTube](https://www.youtube.com/)
-- [YT1s.com](https://yt1s.com/en138)
-- [Yu-Gi-Oh! Card Maker](https://www.cardmaker.net/yugioh/)
-- [Yu-Gi-Oh! KartenDB](https://www.db.yugioh-card.com/yugiohdb/)
-- [Yu-Gi-Oh! Wiki](https://yugioh.fandom.com/de/wiki/Yu-Gi-Oh!)
-- [Yu-Gi-Oh!-KartenDB](https://www.db.yugioh-card.com/yugiohdb/card_search.action?wname=CardSearch)
 
 ## Z
 - [Z-Library (2)](https://singlelogin.re/)
