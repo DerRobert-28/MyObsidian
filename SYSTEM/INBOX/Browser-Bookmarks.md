@@ -103,6 +103,7 @@ tags:
 
 ## Multimeida / Social Media
 - [TikTok](https://www.tiktok.com/de-DE)
+	> [Emanuel](https://www.tiktok.com/@emanuelchrist)
 	> [Ichbinyounes ](https://www.tiktok.com/@ichbinyounes)
 	> [Issam (Zenn)](https://www.tiktok.com/@issam.zenn)
 	> [Jake Lurks](https://www.tiktok.com/@derlurks)
@@ -114,7 +115,10 @@ tags:
 	> [Oemer_y61](https://www.tiktok.com/@oemer_y61)
 	> [Rahman (Alc)](https://www.tiktok.com/@rahman.alc)
 	> [Rami_redet](https://www.tiktok.com/@rami_redet)
+	> [Royale.Discipline](https://www.tiktok.com/@royale.discipline)
+	> [Samvrns](https://www.tiktok.com/@samvrns)
 	> [Spread the gospel](https://www.tiktok.com/@spread.the.gospel854)
+	> [The GRIM](https://www.tiktok.com/@thegrim.network)
 	> [Ulrike kocht auch](https://www.tiktok.com/@ulrike.kocht.auch)
 	> [Vincent](https://www.tiktok.com/@vinqcent)
 - [Vimeo](https://vimeo.com/)
