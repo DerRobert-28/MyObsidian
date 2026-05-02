@@ -99,6 +99,13 @@ tags:
 		Guten Tag!
 	</li>
 	<li>
+		&Lcy;&acy;&#769;&dcy;&ncy;&ocy;!
+		&nbsp; = &nbsp;
+		Einverstanden!
+		/
+		Gut!
+	</li>
+	<li>
 		&KHcy;&ocy;&rcy;&ocy;&shcy;&ocy;&#769; &pcy;&ocy;&rcy;&acy;&bcy;&ocy;&#769;&tcy;&acy;&tcy;&softcy;!
 		&nbsp; = &nbsp;
 		Frohes Schaffen!
@@ -119,6 +126,11 @@ tags:
 		Eierkuchen
 		/
 		Pfannkuchen
+	</li>
+	<li>
+		&vcy;&ocy;&dcy;&acy;&#769;
+		&nbsp; = &nbsp;
+		Wasser
 	</li>
 	<li>
 		&vcy;&ocy;&#769;&dcy;&kcy;&acy;
@@ -233,6 +245,18 @@ tags:
 		Freund
 		/
 		Kumpel
+	</li>
+	<li>
+		&pcy;&ocy;&dcy;&rcy;&ucy;&#769;&gcy;&acy;
+		&nbsp; = &nbsp;
+		Freundin
+		/
+		Kumpelin
+	</li>
+	<li>
+		&scy;&ycy;&ncy;
+		&nbsp; = &nbsp;
+		Sohn
 	</li>
 </ul>
 
@@ -383,6 +407,33 @@ tags:
 		Na sowas!
 	</li>
 	<li>
+		&Scy;&ucy;&#769;&kcy;&acy;! &nbsp; <i>(sg.)</i>
+		&nbsp; = &nbsp;
+		<span style="filter:blur(3px)" title="Schlampe">Schlampe</span>
+	</li>
+	<li>
+		&Scy;&ucy;&#769;&kcy;&icy;! &nbsp; <i>(pl.)</i>
+		&nbsp; = &nbsp;
+		<span style="filter:blur(3px)" title="Schlampen">Schlampen</span>
+	</li>
+	<li>
+		&Scy;&ucy;&#769;&kcy;&acy; &bcy;&lcy;&yacy;&tcy;&softcy;!
+		&nbsp; = &nbsp;
+		Verdammte
+		<span style="filter:blur(3px)" title="Schlampe">Schlampe</span>!
+	</li>
+	<li>
+		&Scy;&ucy;&#769;&kcy;&acy; &tcy;&ucy;&pcy;&acy;&#769;&yacy;!
+		&nbsp; = &nbsp;
+		Dumme
+		<span style="filter:blur(3px)" title="Schlampe">Schlampe</span>!
+	</li>
+	<li>
+		&Scy;&ycy;&ncy; &tcy;&ucy;&pcy;&ocy;&rcy;&ycy;&#769;&lcy;&ocy;&jcy;!
+		&nbsp; = &nbsp;
+		Sohn eines Dummkopfs!
+	</li>
+	<li>
 		&khcy;&ucy;&jcy;
 		&nbsp; = &nbsp;
 		Penis
@@ -438,9 +489,17 @@ tags:
 <h1>sonstiges &hellip;</h1>
 <ul>
 	<li>
-		&vcy;&ocy;&dcy;&acy;&#769;
+		&Acy;&jcy;!
+		/
+		&Ocy;&gcy;&ocy;&#769;!
 		&nbsp; = &nbsp;
-		Wasser
+		Ach!
+		/
+		Au<i>(a)</i>!
+		/
+		Autsch!
+		/
+		Oh weh!
 	</li>
 	<li>
 		&dcy;&ocy;&#769;&bcy;&rcy;&ycy;&jcy;
@@ -527,6 +586,27 @@ tags:
 		Kreuz&hellip;
 	</li>
 	<li>
+		&ncy;&ucy;
+		&nbsp; = &nbsp;
+		ach
+		/
+		jetzt
+		/
+		na
+		/
+		nun
+	</li>
+	<li>
+		&scy;&ucy;&#769;&kcy;&acy; &nbsp; <i>(sg.)</i>
+		&nbsp; = &nbsp;
+		H&uuml;ndin &nbsp; <i>(weibl. Hund)</i>
+	</li>
+	<li>
+		&scy;&ucy;&#769;&kcy;&icy; &nbsp; <i>(pl.)</i>
+		&nbsp; = &nbsp;
+		H&uuml;ndinnen &nbsp; <i>(weibl. Hund)</i>
+	</li>
+	<li>
 		&tcy;&ucy;&pcy;&ocy;&rcy;&ycy;&#769;&lcy;&ycy;&jcy;
 		&nbsp; = &nbsp;
 		begriffsstutzig
@@ -581,7 +661,6 @@ tags:
 	</tr>
 	<tr><td>&cy;</td><td></td></tr>
 	<tr><td>&lcy;&acy;&dcy;&ncy;&ocy; &nbsp; <i>(adv.)</i></td><td>gut / in Ordnung</td></tr>
-	<tr><td>&Lcy;&acy;&dcy;&ncy;&ocy;!</td><td>Einverstanden! / Gut!</td></tr>
 	<tr><td>&Mcy;&acy;&tcy;&softcy; &tcy;&vcy;&ocy;&yucy; &iecy;&bcy;&acy;&lcy;!</td><td>Ich habe deine Mutter <span style="filter:blur(3px)" title="gefickt">gefickt</span>!</td></tr>
 	<tr><td>&Mcy;&icy;&lcy;&ocy;&scy;&tcy;&icy; &pcy;&rcy;&ocy;&scy;&icy;&mcy;!</td><td>Sei willkommen! / Seien Sie willkommen!</td></tr>
 	<tr><td>&mcy;&iocy;&rcy;&tcy;&vcy;&acy;&yacy; &vcy;&ocy;&dcy;&acy;</td><td>Leichenwasser / totes Wasser</td></tr>
@@ -600,7 +679,6 @@ tags:
 	<tr><td>&Pcy;&icy;&dcy;&acy;&rcy;&acy;&scy; &iecy;&bcy;&ucy;&chcy;&icy;&jcy;!</td><td><span style="filter:blur(3px)" title="Schei&szlig;">Schei&szlig;</span>/Verdammte(r/s)/<span style="filter:blur(3px)" title="Verfickte(r/s)">Verfickte(r/s)</span> <span style="filter:blur(3px)" title="Arsch(loch)">Arsch<i>(loch)</i></span>/<span style="filter:blur(3px)" title="Schwuchtel">Schwuchtel</span>!</td></tr>
 	<tr><td>&pcy;&icy;&dcy;&acy;&rcy;&acy;&scy;</td><td><span style="filter:blur(3px)" title="Arsch(loch)">Arsch<i>(loch)</i></span> / <span style="filter:blur(3px)" title="Schwuchtel">Schwuchtel</span></td></tr>
 	<tr><td>&pcy;&icy;&zcy;&dcy;&acy;</td><td><span style="filter:blur(3px)" title="Fotze">Fotze</span> / Muschi / <span style="filter:blur(3px)" title="Votze">Votze</span></td></tr>
-	<tr><td>&pcy;&ocy;&dcy;&rcy;&ucy;&gcy;&acy;</td><td>Freundin / Kumpelin</td></tr>
 	<tr><td>&Pcy;&ocy;&zhcy;&acy;&lcy;&ucy;&jcy;&scy;&tcy;&acy;!</td><td>Bitte!</td></tr>
 	<tr><td>&Pcy;&rcy;&icy;&vcy;&iecy;&tcy;!</td><td>Hallo!</td></tr>
 	<tr><td>&Scy; &Bcy;&ocy;&gcy;&ocy;&mcy;!</td><td>Geh mit <b>GOTT</b>! / <b>GOTT</b> beh&uuml;te dich! / <b>GOTT</b> segne dich!</td></tr>
@@ -613,10 +691,4 @@ tags:
 	<tr><td>&Scy;&pcy;&ocy;&kcy;&ocy;&jcy;&ncy;&ocy;&jcy; &ncy;&ocy;&chcy;&icy;!</td><td>Gute Nacht!</td></tr>
 	<tr><td>&scy;&pcy;&ocy;&kcy;&ocy;&jcy;&ncy;&ycy;&jcy;</td><td>gelassen / gleichm&uuml;tig / gut / ruhig / still / ungest&ouml;rt</td></tr>
 	<tr><td>&Scy;&tcy;&ocy;&jcy;!</td><td>Halt! / Hiergeblieben! / Stop!</td></tr>
-	<tr><td>&Scy;&ucy;&kcy;&acy; &bcy;&lcy;&yacy;&tcy;&softcy;!</td><td>Verdammte <span style="filter:blur(3px)" title="Schlampe">Schlampe</span>!</td></tr>
-	<tr><td>&scy;&ucy;&kcy;&acy; &nbsp; <i>(sg.)</i></td><td>H&uuml;ndin &nbsp; <i>(weibl. Hund)</i> / <span style="filter:blur(3px)" title="Schlampe">Schlampe</span></td></tr>
-	<tr><td>&Scy;&ucy;&kcy;&acy; &tcy;&ucy;&pcy;&acy;&yacy;!</td><td>Dumme <span style="filter:blur(3px)" title="Schlampe">Schlampe</span>!</td></tr>
-	<tr><td>&scy;&ucy;&kcy;&icy; &nbsp; <i>(pl.)</td><td>H&uuml;ndinnen &nbsp; <i>(weibl. Hunde)</i> / <span style="filter:blur(3px)" title="Schlampen">Schlampen</span></td></tr>
-	<tr><td>&Scy;&ycy;&ncy; &tcy;&ucy;&pcy;&ocy;&rcy;&ycy;&lcy;&ocy;&jcy;!</td><td>Sohn eines Dummkopfs!</td></tr>
-	<tr><td>&scy;&ycy;&ncy;</td><td>Sohn</td></tr>
 </table>
