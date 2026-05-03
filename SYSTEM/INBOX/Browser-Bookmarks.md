@@ -104,6 +104,7 @@ tags:
 ## Multimeida / Social Media
 - [TikTok](https://www.tiktok.com/de-DE)
 	> [Emanuel](https://www.tiktok.com/@emanuelchrist)
+	> [Grigoryan](https://www.tiktok.com/@gregor.ean)
 	> [Ichbinyounes ](https://www.tiktok.com/@ichbinyounes)
 	> [Issam (Zenn)](https://www.tiktok.com/@issam.zenn)
 	> [Jake Lurks](https://www.tiktok.com/@derlurks)
