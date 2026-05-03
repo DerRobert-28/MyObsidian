@@ -683,6 +683,31 @@ tags:
 	</ol>
 </p>
 
+# &quot;Ich kann nicht &hellip;&quot; gibt es nicht!
+<p style="text-align:justify">
+	Egal, 
+	ob man sowas wie
+	&quot;Talent&quot;
+	f&uuml;r irgendetwas hat,
+	oder nicht:
+	Alles,
+	was man 
+	<i>(erreichen/lernen)</i>
+	will,
+	kann man auch auch ereichen!
+	Man ben&ouml;tigt nur gen&uuml;gend
+	Dizsiplin,
+	Flei&szlig;,
+	Hingabe,
+	Leidenschaft,
+	Motivation
+	und
+	&Uuml;bung.
+	Alles andere sind nur Ausreden,
+	limitierende Glaubenss&auml;tze
+	- und man macht sich selbst zum Opfer.
+</p>
+
 # N&auml;chstenliebe
 <p style="text-align:justify">
 	Ich will t&auml;glich daran arbeiten,
@@ -715,6 +740,11 @@ tags:
 				<li>Alles im Leben ist ein Geschenk oder eine Lektion.</li>
 				<li>Alles ist in Ordnung.</li>
 				<li>Es geht mir gut.</li>
+				<li>Ich bin begegne anderen mit Demut.</li>
+				<li>Ich bin begegne anderen mit Mitgef&uuml;hl.</li>
+				<li>Ich bin h&ouml;re aufmerksam zu.</li>
+				<li>Ich bin offen f&uuml;r andere Sichtweisen.</li>
+				<li>Ich bin wertsch&auml;tzend.</li>
 				<li>
 					Ich brauche niemanden,
 					der mich nicht braucht.
@@ -814,12 +844,19 @@ tags:
 			f&uuml;r mich selbst
 			<i>(ich-Affimationen)</i>:
 			<ul>
+				<li>Ich bin bescheiden.</li>
 				<li>Ich bin bewusst.</li>
 				<li>Ich bin erfolgreich.</li>
+				<li>Ich bin gelassen.</li>
 				<li>Ich bin gesund.</li>
 				<li>Ich bin gl&uuml;cklich.</li>
+				<li>Ich bin handle im Einklang mit meinem Gewissen.</li>
+				<li>Ich bin handle im Einklang mit meinen Werten.</li>
 				<li>Ich bin in Ordnung.</li>
+				<li>Ich bin lerne gern dazu.</li>
 				<li>Ich bin liebenswert.</li>
+				<li>Ich bin offen.</li>
+				<li>Ich bin respektvoll.</li>
 				<li>Ich bin selbstbewusst.</li>
 				<li>Ich bin selbstsicher.</li>
 				<li>Ich bin verantwortungsvoll.</li>
@@ -831,10 +868,17 @@ tags:
 				</li>
 				<li>Ich darf Hilfe annehmen.</li>
 				<li>Ich darf um Hilfe bitten.</li>
+				<li>Ich entwickle Bescheidenheit.</li>
 				<li>
 					Ich entwickle mich
 					<i>(weiter)</i>.
 				</li>
+				<li>
+					Ich entwickle mich
+					<i>(t&auml;glich)</i>.
+					weiter.
+				</li>
+				<li>Ich entwickle Offenheit.</li>
 				<li>Ich erreiche meine Ziele.</li>
 				<li>
 					Ich habe alles
@@ -847,15 +891,21 @@ tags:
 				</li>
 				<li>Ich habe eine tolle Arbeit<i>(sstelle)</i>.</li>
 				<li>Ich habe einen Platz zum Schlafen.</li>
+				<li>Ich handle bewusst.</li>
+				<li>Ich handle integer.</li>
+				<li>Ich handle verantwortungsvoll.</li>
 				<li>Ich liebe mich.</li>
 				<li>Ich mag mich.</li>
 				<li>Ich reflektiere mein Verhalten.</li>
 				<li>Ich respektiere mich selbst.</li>
+				<li>Ich strahle Respekt aus.</li>
+				<li>Ich strahle Ruhe aus.</li>
 				<li>Ich &uuml;bernehme Verantwortung.</li>
 				<li>
 					Ich wachse
 					<i>(innerlich)</i>.
 				</li>
+				<li>Ich werde immer gelassener.</li>
 			</ul>
 		</li>
 	</ol>
