@@ -103,6 +103,7 @@ tags:
 
 ## Multimeida / Social Media
 - [TikTok](https://www.tiktok.com/de-DE)
+	> [Bludixlive](https://www.tiktok.com/@oemer_y61)
 	> [Emanuel](https://www.tiktok.com/@emanuelchrist)
 	> [Grigoryan](https://www.tiktok.com/@gregor.ean)
 	> [Ichbinyounes ](https://www.tiktok.com/@ichbinyounes)
@@ -114,7 +115,7 @@ tags:
 	> [Lumorgi](https://www.tiktok.com/@projektlumorgi)
 	> [Monika kocht](https://www.tiktok.com/@mnika1987)
 	> [Nogostay / Norman Ted](https://www.tiktok.com/@norman_ted)
-	> [Oemer_y61](https://www.tiktok.com/@oemer_y61)
+	> [Oemer_y61](https://www.tiktok.com/@bludixlive)
 	> [Rahman (Alc)](https://www.tiktok.com/@rahman.alc)
 	> [Rami_redet](https://www.tiktok.com/@rami_redet)
 	> [Royale.Discipline](https://www.tiktok.com/@royale.discipline)
