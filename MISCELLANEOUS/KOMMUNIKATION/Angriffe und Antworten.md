@@ -69,11 +69,11 @@ tags:
 					<i>(Alternativ: Beleidigung ohne &quot;du&quot; davor)</i>
 				</li>
 				<li>
-					&quot;Du <span style="filter:blur(4px)" title="Arschloch">Arschloch</span>!&quot;
+					&quot;Du <span style="filter:blur(3px)" title="Arschloch">Arschloch</span>!&quot;
 					/
-					&quot;Du <span style="filter:blur(4px)" title="Schlampe">Schlampe</span>!&quot;
+					&quot;Du <span style="filter:blur(3px)" title="Schlampe">Schlampe</span>!&quot;
 					/
-					&quot;Du <span style="filter:blur(4px)" title="Wichser">Wichser</span>!&quot;
+					&quot;Du <span style="filter:blur(3px)" title="Wichser">Wichser</span>!&quot;
 					<i>(intime/sexuelle Beleidigungen)</i>
 				<li>
 					&quot;Du bist fett!&quot;
@@ -677,15 +677,45 @@ tags:
 			</ul>
 		</li>
 		<li>
-			&quot;Ich entschuldige mich.&quot;
+			&quot;Du hast mich erschreckt.&quot;
+			/
+			&quot;Du hast mich erschrocken.&quot;
+			<i>(wenn man das nicht aktiv/vors&auml;tzlich herbeigef&uuml;hrt hat)</i>
 			<ul>
 				<li>
-					&quot;Man kann sich nicht selbst &raquo;entschuldigen&laquo;,
-					man kann nur um Verzeihung bitten.&quot;
+					Du meinst (wohl):
+					&quot;Ich bin erschrocken.&quot;
+				</li>
+				<li>
+					Nein,
+					du
+					<b>bist erschrocken</b>.
+				</li>
+				<li>
+					Nein,
+					<b>du</b>
+					hast dich erschreckt/erschrocken.
 				</li>
 			</ul>
 		</li>
 		<li>
+			&quot;Ich entschuldige mich.&quot;
+			<ul>
+				<li>
+					&quot;Man kann &raquo;sich&laquo; nicht (selbst) entschuldigen,
+					man kann nur um Verzeihung bitten.&quot;
+				</li>
+				<li>
+					&quot;Man kann &raquo;sich&laquo; nicht (selbst) entschuldigen,
+					man kann nur darum bitten.&quot;
+					(Wei&szlig;t du das nicht?)
+				</li>
+			</ul>
+		</li>
+		<li>
+			&quot;Dein ernst?!&quot;
+			<i>[Jugendsprache]</i>
+			/
 			&quot;Ist das
 			<i>(etwa)</i>
 			dein ernst?!&quot;
@@ -699,7 +729,15 @@ tags:
 					ich habe nur einen Spa&szlig; gemacht!
 					Eigentlich ist alles,
 					was ich sage,
-					v&ouml;llig irrelevant.&quot;
+					(v&ouml;llig) irrelevant.&quot;
+					<i>(ironisch)</i>
+				</li>
+				<li>
+					&quot;Nein,
+					das sage ich nur so!
+					Eigentlich ist alles,
+					was ich sage,
+					(v&ouml;llig) belanglos.&quot;
 					<i>(ironisch)</i>
 				</li>
 			</ul>
@@ -726,7 +764,7 @@ tags:
 				<li>
 					&quot;Das war ganz nett.
 					Und nett ist die kleine Schwester von
-					<span style="filter:blur(4px)" title="schei&szlig;e">schei&szlig;e</span>.&quot;
+					<span style="filter:blur(3px)" title="schei&szlig;e">schei&szlig;e</span>.&quot;
 				</li>
 				<li>&quot;Das war super &hellip; super-schlecht!&quot;</li>
 				<li>&quot;Dein(e) &hellip; erinnert mich ein bisschen an eine volle Windel.&quot;</li>
