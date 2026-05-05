@@ -1,3 +1,4 @@
 {
-	"workbench.colorTheme": "Office Black Theme (Word)"
+	"workbench.colorTheme": "Office Black Theme (Word)",
+	"editor.insertSpaces": false
 }

@@ -168,10 +168,10 @@ tags:
 		</li>
 		<li>
 			Und zuletzt:
-			Hab keine Angst vor der K&auml;lte!
+			Hab keine Angst vor K&auml;lte!
 			Hab keine Angst vor Schmerz!
 			Hab keine Angst vor dem Tod!
-			Je tiefer dein Vertrauen in <b>GOTT</b> ist,
+			Je gr&ouml;&szlig;er dein Vertrauen in <b>GOTT</b> ist,
 			desto weniger werden dich diese Kr&auml;fte brechen,
 			sondern dich reinigen.
 			Ehre wird dir zuteil.

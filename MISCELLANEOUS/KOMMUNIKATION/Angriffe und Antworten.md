@@ -35,7 +35,7 @@ tags:
 		Fragen,
 		Hinweise und
 		<i>(allgemeine oder schlagfertige)</i>
-		Antworten
+		Antworten:
 	</h1>
 	Anmerkung:
 	<ul>
@@ -53,12 +53,76 @@ tags:
 		<li>Nicht jede Antwort passt bei jedem Gespr&auml;chspartner und in jeder Situation.</li>
 	</ul>
 </div>
-
+<br>
+<div style="break-inside:avoid">
+	<h2>
+		<i>(allgemeine)</i>
+		Antworten auf alle m&ouml;glichen Floskeln und Formulierungen,
+		die nur formell,
+		halbherzig oder inflation&auml;r genutzt werden:
+	</h2>
+	<ul>
+		<li>
+			&quot;Aha.&quot;
+			&nbsp;
+			<i>(mit leicht desinteressiertem Ton)</i>
+		</li>
+		<li>&quot;Das habe ich schon oft geh&ouml;rt.&quot;</li>
+		<li>
+			&quot;Das ist eine L&uuml;ge!&quot;
+			&nbsp;
+			<i>
+				(Mit sehr großer Vorsicht zu genie&szlig;en,
+				da dies eine heftige Unterstellung ist!)
+			</i>
+		</li>
+		<li>
+			&quot;Das ist
+			(nur) eine Ausrede.&quot;
+			&nbsp;
+			<i>
+				(Nur bei Aussagen,
+				die bspw. Richtung limitierende Glaubenss&auml;tze gehen!)
+			</i>
+		</li>
+		<li>&quot;Das sagen sie alle!&quot;</li>
+		<li>
+			&quot;Das sagst du
+			(aber)
+			sehr routiniert.&quot;
+		</li>
+		<li>
+			&quot;Die Standardfloskel hast du
+			(ja)
+			perfektioniert.&quot;
+		</li>
+		<li>&quot;Ich nehme es zur Kenntnis.&quot;</li>
+		<li>
+			&quot;Ich suche noch den Teil,
+			der ernst gemeint ist.&quot;
+		</li>
+		<li>
+			&quot;Ist das eine Frage?&quot;
+			&nbsp;
+			<i>(wenn eine Aussage mit einem fragenden,
+			unsicheren ton get&auml;tigt wird)</i>
+		</li>
+		<li>
+			&quot;Und was machst du morgen
+			(auf der Arbeit/in der Schule)?&quot;
+		</li>
+		<li>
+			&quot;Wie oft m&ouml;chtest du das noch sagen,
+			bis sich etwas &auml;ndert?&quot;
+		</li>
+	</ul>
+</div>
+<br>
 <div style="break-inside:avoid">
 	<h2>
 		Antworten auf
 		<i>(typische)</i>
-		Beleidigungen
+		Beleidigungen:
 	</h2>
 	<ol>
 		<li>
@@ -66,6 +130,7 @@ tags:
 			<ul>
 				<li>
 					&quot;Du &hellip; !&quot;
+					&nbsp;
 					<i>(Alternativ: Beleidigung ohne &quot;du&quot; davor)</i>
 				</li>
 				<li>
@@ -74,11 +139,13 @@ tags:
 					&quot;Du <span style="filter:blur(3px)" title="Schlampe">Schlampe</span>!&quot;
 					/
 					&quot;Du <span style="filter:blur(3px)" title="Wichser">Wichser</span>!&quot;
+					&nbsp;
 					<i>(intime/sexuelle Beleidigungen)</i>
 				<li>
 					&quot;Du bist fett!&quot;
 					/
 					&quot;Du Fettsack!&quot;
+					&nbsp;
 					<i>(Beleidigungen gegen &Uuml;bergewichtigkeit)</i>
 				</li>
 			</ul>
@@ -97,13 +164,15 @@ tags:
 				<li>&quot;Dann falle ich ja in deiner Umgebung gar nicht weiter auf.&quot;</li>
 				<li>
 					&quot;Du kennst dich aber gut aus!&quot;
+					&nbsp;
 					<i>(besonders bei intimen/sexuellen Beleidigungen)</i>
 				</li>
 				<li>
 					&quot;Erstens duzen wir uns nicht.
 					Und zweitens freut es mich Sie kennenzulernen.
 					Ich heisse
-					<i>(&uuml;brigens)</i> &hellip;&quot;
+					(&uuml;brigens)
+					&hellip;&quot;
 				</li>
 				<li>
 					&quot;Hinter dir,
@@ -112,6 +181,7 @@ tags:
 				<li>
 					&quot;Ja super,
 					du kannst ja sprechen!&quot;
+					&nbsp;
 					<i>(beschwichtigend)</i>
 				</li>
 				<li>
@@ -123,6 +193,7 @@ tags:
 				<li>
 					&quot;Pass auf,
 					sonst komm&apos; ich und &uuml;berroll&apos; dich!&quot;
+					&nbsp;
 					<i>(bei Beleidigungen gegen &Uuml;bergewichtigkeit)</i>
 				</li>
 				<li>
@@ -148,12 +219,12 @@ tags:
 		</li>
 	</ol>
 </div>
-
+<br>
 <div style="break-inside:avoid">
 	<h2>
 		Bei Einmischungen in fremde Angelegenheiten,
 		respektlose/ungefragte Meinungs&auml;u&szlig;erung oder generell,
-		wenn jemand zu allem seinen &quot;Senf&quot; dazugeben muss &hellip;
+		wenn jemand zu allem seinen &quot;Senf&quot; dazugeben muss:
 	</h2>
 	<ol>
 		<li>
@@ -161,7 +232,7 @@ tags:
 			<ul>
 				<li>
 					&quot;Du sollst/solltest
-					<i>(einmal/wirklich)</i>
+					(einmal/wirklich)
 					&hellip;&quot;
 				</li>
 				<li>
@@ -204,6 +275,7 @@ tags:
 					&quot;Und
 					<b>du</b>
 					sollst nicht t&ouml;ten!&quot;
+					&nbsp;
 					<i>(Zitat des Gebots als witzige Antwort)</i>
 				</li>
 				<li>&quot;Wann habe ich [dich] nach/um deine(r) Ansicht/Meinung gebeten/gefragt?!&quot;</li>
@@ -211,12 +283,12 @@ tags:
 		</li>
 	</ol>
 </div>
-
+<br>
 <div style="break-inside:avoid">
 	<h2>
 		Bei versuchtem Kennenlernen/Kontaktaufbau,
 		man hat aber eigentlich keine Lust;
-		auch beim Flirten &hellip;
+		auch beim Flirten:
 	</h2>
 	<ol>
 		<li>
@@ -252,9 +324,74 @@ tags:
 		</li>
 	</ol>
 </div>
-
+<br>
 <div style="break-inside:avoid">
-	<h2>Preisverhandlungen &hellip;</h2>
+	<h2>
+		Formelle,
+		halbherzige und inflation&auml;re Entschuldigungen:
+	</h2>
+	<ol>
+		<li>
+			m&ouml;gliche/potenzielle Formulierungen:
+			<ul>
+				<li>&quot;Entschuldigung!&quot;</li>
+				<li>&quot;Es tut mir leid.&quot;</li>
+				<li>&quot;Ich entschuldige mich.&quot;</li>
+				<li>&quot;Sorry!&quot;</li>
+				<li>&quot;Verzeihung!&quot;</li>
+			</ul>
+		</li>
+		<li>
+			m&ouml;gliche Antworten:
+			<ul>
+				<li>
+					&quot;Das klingt wie eine Gewohnheit,
+					nicht wie eine Einsicht.&quot;
+				</li>
+				<li>
+					&quot;Das ist ein Reflex,
+					und keine Entschuldigung.&quot;
+				</li>
+				<li>
+					&quot;Ich w&uuml;nschte,
+					das w&uuml;rde es!&quot;
+				</li>
+				<li>
+					Inspiration:
+					<a href="https://www.youtube.com/watch?v=aAuiz08iZFk">
+						Lieber p&uuml;nktlich kommen
+						[&hellip;]
+					</a>
+				</li>
+				<li>&quot;Ist das ein Befehl?&quot;</li>
+				<li>
+					&quot;Man kann &raquo;sich&laquo; nicht
+					(selbst)
+					entschuldigen,
+					man kann nur darum bitten.
+					(Wei&szlig;t du das nicht?)&quot;
+				</li>
+				<li>
+					&quot;Man kann &raquo;sich&laquo; nicht
+					(selbst)
+					entschuldigen,
+					man kann nur um Verzeihung bitten.&quot;
+				</li>
+				<li>
+					&quot;Nein,
+					tut es nicht!&quot;
+				</li>
+				<li>
+					&quot;(Und)
+					was machst du diesmal anders?&quot;
+				</li>
+			</ul>
+		</li>
+	</ol>
+</div>
+<br>
+<div style="break-inside:avoid">
+	<h2>Preisverhandlungen:</h2>
 	<ol>
 		<li>
 			m&ouml;gliche/potenzielle Aussagen/Fragen:
@@ -263,7 +400,7 @@ tags:
 				<li>&quot;Das kann ich mir nicht leisten.&quot;</li>
 				<li>
 					&quot;K&ouml;nnen wir am Preis
-					<i>(noch)</i>
+					(noch)
 					etwas machen?&quot;
 				</li>
 			</ul>
@@ -277,7 +414,7 @@ tags:
 				</li>
 				<li>
 					&quot;Das verstehe ich
-					<i>(total)</i>
+					(total)
 					&dash; gute Qualit&auml;t ist selten die billigste Entscheidung.&quot;
 				</li>
 				<li>
@@ -289,7 +426,7 @@ tags:
 				<li>
 					&quot;Gerne.
 					Auf welche Leistung(en) m&ouml;chtest du
-					<i>(dann/denn)</i>
+					(dann/denn)
 					verzichten?&quot;
 				</li>
 				<li>
@@ -304,14 +441,14 @@ tags:
 				</li>
 				<li>
 					&quot;Was m&uuml;sste sich am Preis
-					<i>(und an der Leistung)</i>
+					(und an der Leistung)
 					&auml;ndern,
 					damit du sagst,
 					dass du es dir leisten kannst?&quot;
 				</li>
 				<li>
 					&quot;Was m&uuml;sste sich am Preis
-					<i>(und an der Leistung)</i>
+					(und an der Leistung)
 					&auml;ndern,
 					damit du sagst,
 					dass es f&uuml;r dich passt?&quot;
@@ -320,12 +457,12 @@ tags:
 		</li>
 	</ol>
 </div>
-
+<br>
 <div style="break-inside:avoid">
 	<h2>
 		Wenn etwas
 		<i>(angeblich)</i>
-		nur ein Spa&szlig; oder ein Witz war &hellip;
+		nur ein Spa&szlig; oder ein Witz war:
 	</h2>
 	<ol>
 		<li>
@@ -337,7 +474,7 @@ tags:
 				<li>&quot;Hast du keinen Humor?!&quot;</li>
 				<li>
 					&quot;Versteh doch &apos;mal
-					<i>(ein bisschen)</i>
+					(ein bisschen)
 					Spa&szlig;!&quot;
 				</li>
 				<li>&quot;Verstehst du denn keinen Spa&szlig;?!&quot;</li>
@@ -382,11 +519,11 @@ tags:
 		</li>
 	</ol>
 </div>
-
+<br>
 <div style="break-inside:avoid">
 	<h2>
 		Wenn jemand eine typische Verhaltensweise zeigt,
-		aber diese vorher schon leugnet &hellip;
+		aber diese vorher schon leugnet:
 	</h2>
 	<ol>
 		<li>
@@ -429,7 +566,7 @@ tags:
 				<li>&quot;Dann tu es auch nicht!&quot;</li>
 				<li>
 					&quot;Das ist eine
-					<i>(sehr)</i>
+					(sehr)
 					typische Formulierung f&uuml;r solche Aussagen.&quot;
 				</li>
 				<li>
@@ -445,13 +582,14 @@ tags:
 				<li>
 					&quot;Nein,
 					darf man nicht.&quot;
+					&nbsp;
 					<i>(ggf. mit Begr&uuml;ndung)</i>
 				</li>
 				<li>&quot;Warum sagst du den Satz nicht ohne den Anfang?&quot;</li>
 				<li>
 					&quot;Warum musst du betonen,
 					dass du kein(e)/niemanden/nicht(s) &hellip;
-					<i>(bist/hast/willst)</i>?&quot;
+					(bist/hast/willst)?&quot;
 				</li>
 				<li>&quot;Warum tust du es dann?&quot;</li>
 				<li>&quot;Was meinst du dann konkret?&quot;</li>
@@ -463,12 +601,12 @@ tags:
 		</li>
 	</ol>
 </div>
-
+<br>
 <div style="break-inside:avoid">
 	<h2>
 		Wenn man mit einem bestimmen Film
 		&dash; oder einer bestimmten Art von Film
-		&dash; blo&szlig;gestellt werden soll &hellip;
+		&dash; blo&szlig;gestellt werden soll:
 	</h2>
 	<ol>
 		<li>
@@ -476,12 +614,12 @@ tags:
 			<ul>
 				<li>
 					&quot;Hast du
-					<i>(etwa)</i>
+					(etwa)
 					[&hellip;/Pornos] angeschaut?!&quot;
 				</li>
 				<li>
 					&quot;Schaust du
-					<i>(etwa)</i>
+					(etwa)
 					[&hellip;/Pornos]?&quot;
 				</li>
 			</ul>
@@ -492,7 +630,7 @@ tags:
 				<li>
 					&quot;Aber nicht,
 					wenn Menschen
-					<i>(Frauen/M&auml;nner)</i>
+					(/Frauen/M&auml;nner)
 					deines Aussehens darin vorkommen.&quot;
 				</li>
 				<li>&quot;Aber nur gute.&quot;</li>
@@ -528,6 +666,7 @@ tags:
 				<li>
 					&quot;Nein,
 					ich produziere &hellip;&quot;
+					&nbsp;
 					<i>
 						(Alternativ:
 						&quot;Schauen?
@@ -537,6 +676,7 @@ tags:
 				<li>
 					&quot;Nein,
 					ich habe &hellip; produziert.&quot;
+					&nbsp;
 					<i>
 						(Alternativ:
 						&quot;Schauen?
@@ -549,9 +689,9 @@ tags:
 		</li>
 	</ol>
 </div>
-
+<br>
 <div style="break-inside:avoid">
-	<h2>Wenn man zu einer Begr&uuml;ndung/Erkl&auml;rung/Rechtfertigung gen&ouml;tigt wird &hellip;</h2>
+	<h2>Wenn man zu einer Begr&uuml;ndung/Erkl&auml;rung/Rechtfertigung gen&ouml;tigt wird:</h2>
 	<ol>
 		<li>
 			m&ouml;gliche/potenzielle Angriffe/Fragen:
@@ -561,20 +701,23 @@ tags:
 				</li>
 				<li>
 					&quot;Warum hast du &hellip;
-					<i>(gemacht/getan)</i>?&quot;
+					(gemacht/getan)?&quot;
 				</li>
 				<li>
 					&quot;Warum
-					<i>(nicht)</i>?&quot;
+					(nicht)?&quot;
+					&nbsp;
 					<i>(als Frage auf ein &quot;Nein!&quot;)</i>
 				</li>
 				<li>
 					&quot;Warum soll ich &hellip;
-					<i>(machen/tun)</i>?!&quot;
+					(machen/tun)?!&quot;
+					&nbsp;
 					<i>(wenn die Authorit&auml;t in Frage gestellt wird)</i>
 				</li>
 				<li>
 					&quot;Warum sollte ich das machen/tun?!&quot;
+					&nbsp;
 					<i>(wenn die Authorit&auml;t in Frage gestellt wird)</i>
 				</li>
 			</ul>
@@ -584,15 +727,17 @@ tags:
 			<ul>
 				<li>
 					&quot;Es passt f&uuml;r mich
-					<i>(einfach)</i>
+					(einfach)
 					nicht.&quot;
 				</li>
 				<li>
 					&quot;Ich bin dir keine Begr&uuml;ndung/Erkl&auml;rung/Rechenschaft schuldig.&quot;
+					&nbsp;
 					<i>(Nur im Notfall und mit gro&szlig;er Vorsicht!)</i>
 				</li>
 				<li>
 					&quot;Ich bleibe bei meiner Entscheidung.&quot;
+					&nbsp;
 					<i>(wenn man &uuml;berredet wird)</i>
 				</li>
 				<li>&quot;Ich m&ouml;chte/will das so!&quot;</li>
@@ -600,7 +745,7 @@ tags:
 				<li>
 					&quot;Leidest du an Intelligenzallergie?!
 					Oder was hast du an
-					<i>(meinem)</i>
+					(meinem)
 					&raquo;Nein!&laquo; nicht verstanden?&quot;
 				</li>
 				<li>
@@ -609,15 +754,17 @@ tags:
 				</li>
 				<li>
 					&quot;Warum denn nicht?!&quot;
+					&nbsp;
 					<i>(eher weich)</i>
 				</li>
 				<li>
 					&quot;Warum sollte ich?!&quot;
+					&nbsp;
 					<i>(eher weich)</i>
 				</li>
 				<li>
 					&quot;Was hast du an
-					<i>(meinem)</i>
+					(meinem)
 					&raquo;Nein!&laquo; nicht verstanden?&quot;
 				</li>
 				<li>
@@ -627,6 +774,7 @@ tags:
 					&quot;Weil
 					<b>ich</b>
 					es dir gesagt habe!&quot;
+					&nbsp;
 					<i>
 						(Dient dazu,
 						die Authorit&auml;t zu kl&auml;ren.)
@@ -636,7 +784,7 @@ tags:
 				<li>&quot;Weil ich&apos;s kann.&quot;</li>
 				<li>
 					&quot;Weil es mir [so]
-					<i>(nicht)</i>
+					(nicht)
 					gef&auml;llt.&quot;
 				</li>
 				<li>
@@ -647,11 +795,11 @@ tags:
 		</li>
 	</ol>
 </div>
-
+<br>
 <div style="break-inside:avoid">
 	<h2>
 		Sonstige Angriffe,
-		Aussagen und Vorw&uuml;rfe &hellip;
+		Aussagen und Vorw&uuml;rfe:
 	</h2>
 	<ol>
 		<li>
@@ -680,10 +828,12 @@ tags:
 			&quot;Du hast mich erschreckt.&quot;
 			/
 			&quot;Du hast mich erschrocken.&quot;
+			&nbsp;
 			<i>(wenn man das nicht aktiv/vors&auml;tzlich herbeigef&uuml;hrt hat)</i>
 			<ul>
 				<li>
-					Du meinst (wohl):
+					Du meinst
+					(wohl):
 					&quot;Ich bin erschrocken.&quot;
 				</li>
 				<li>
@@ -699,38 +849,23 @@ tags:
 			</ul>
 		</li>
 		<li>
-			&quot;Ich entschuldige mich.&quot;
-			<ul>
-				<li>
-					&quot;Man kann &raquo;sich&laquo; nicht (selbst) entschuldigen,
-					man kann nur um Verzeihung bitten.&quot;
-				</li>
-				<li>
-					&quot;Man kann &raquo;sich&laquo; nicht (selbst) entschuldigen,
-					man kann nur darum bitten.&quot;
-					(Wei&szlig;t du das nicht?)
-				</li>
-			</ul>
-		</li>
-		<li>
 			&quot;Dein ernst?!&quot;
 			<i>[Jugendsprache]</i>
 			/
 			&quot;Ist das
-			<i>(etwa)</i>
+			(etwa/gerade)
 			dein ernst?!&quot;
 			/
 			&quot;Meinst du das
-			<i>(etwa)</i>
+			(etwa/gerade)
 			ernst?!&quot;
 			<ul>
 				<li>
-					&quot;Nein,
-					ich habe nur einen Spa&szlig; gemacht!
-					Eigentlich ist alles,
-					was ich sage,
-					(v&ouml;llig) irrelevant.&quot;
-					<i>(ironisch)</i>
+					Inspiration:
+					<a href="https://www.youtube.com/watch?v=aAuiz08iZFk">
+						Lieber p&uuml;nktlich kommen
+						[&hellip;]
+					</a>
 				</li>
 				<li>
 					&quot;Nein,
@@ -738,7 +873,17 @@ tags:
 					Eigentlich ist alles,
 					was ich sage,
 					(v&ouml;llig) belanglos.&quot;
-					<i>(ironisch)</i>
+					&nbsp;
+					<i>(ironisch/sarkastisch)</i>
+				</li>
+				<li>
+					&quot;Nein,
+					ich habe nur einen Spa&szlig; gemacht!
+					Eigentlich ist alles,
+					was ich sage,
+					(v&ouml;llig) irrelevant.&quot;
+					&nbsp;
+					<i>(ironisch/sarkastisch)</i>
 				</li>
 			</ul>
 		</li>
@@ -748,9 +893,9 @@ tags:
 				<li>
 					&quot;Also ich hab ja in meinem Kopf immer so ne Skala:
 					1 ist mega-gut und 10 ist mega-schlecht
-					<i>(schei&szlig;e/&hellip;)</i>
+					(/-<span style="filter:blur(3px)" title="schei&szlig;e">schei&szlig;e</span>/-&hellip;)
 					&dash; und du bist [eine] 20
-					<i>(100/7895/&hellip;)</i>&quot;
+					(/100/7895/&hellip;)&quot;
 				</li>
 				<li>
 					&quot;Also schlecht war&apos;s nicht.
@@ -767,11 +912,13 @@ tags:
 					<span style="filter:blur(3px)" title="schei&szlig;e">schei&szlig;e</span>.&quot;
 				</li>
 				<li>&quot;Das war super &hellip; super-schlecht!&quot;</li>
-				<li>&quot;Dein(e) &hellip; erinnert mich ein bisschen an eine volle Windel.&quot;</li>
+				<li>
+					&quot;Dein(e)
+					&hellip;
+					erinnert mich ein bisschen an eine volle Windel.&quot;</li>
 				<li>
 					&quot;Deine Leidenschaft ist &apos;ne Leidenschaft,
-					die Leiden schafft.
-					&quot;
+					die Leiden schafft.&quot;
 				</li>
 				<li>
 					&quot;Den ganzen Tag hatte ich das Gef&uuml;hl,
@@ -779,19 +926,23 @@ tags:
 					Mit dir sind wir einen Schritt weiter.&quot;
 				</li>
 				<li>
-					&quot;Dir stehen alle T&uuml;ren [daf&uuml;r] offen,
+					&quot;Dir stehen alle T&uuml;ren
+					(daf&uuml;r)
+					offen,
 					und zwar die,
 					auf denen &raquo;Ausgang&laquo; steht.&quot;
 				</li>
 				<li>
 					&quot;Du hast
-					<i>(einfach)</i>
+					(einfach)
 					nichts drauf,
 					au&szlig;er vielleicht Zahnbelag.&quot;
 				</li>
 				<li>
 					&quot;Eher wachsen aus nem Purzelbaum Fr&uuml;chte,
-					als dass [man] aus dir &hellip; macht/wird&quot;
+					als dass
+					(man)
+					aus dir &hellip; macht/wird&quot;
 				</li>
 				<li>
 					&quot;Heute werden wirklich Tr&auml;ume wahr.
@@ -815,6 +966,10 @@ tags:
 					Und der Gurkensalat konnte/k&ouml;ntte besser &hellip; als du.&quot;
 				</li>
 				<li>
+					&quot;Leidenschaft hei&szlig;t &raquo;Leidenschaft&laquo;,
+					weil sie Leiden schafft.&quot;
+				</li>
+				<li>
 					&quot;Total gute(r/s)/schone(r/s) &hellip;,
 					aber nicht wenn du es
 					(machst/tust/&hellip;)&quot;
@@ -826,19 +981,23 @@ tags:
 					&raquo;Alle&laquo; hei&szlig;en die!&quot;
 				</li>
 				<li>
-					&quot;Wenn du [&hellip;/das] auf deinen Computer &uuml;bertr&auml;gst,
+					&quot;Wenn du
+					(das/&hellip;)
+					auf deinen Computer &uuml;bertr&auml;gst,
 					geht die Antiviren-Software an.&quot;
 				</li>
 				<li>
 					&quot;Wenn du nicht m&ouml;chtest/willst,
 					dass ich in eine Kreiss&auml;ge laufe,
-					dann h&ouml;r [bitte] auf zu &hellip;&quot;
+					dann h&ouml;r
+					(bitte)
+					auf zu &hellip;&quot;
 				</li>
 			</ul>
 		</li>
 		<li>
 			&quot;Warum bist du
-			<i>(jetzt)</i>
+			(jetzt)
 			so komisch?&quot;
 			<ul>
 				<li>&quot;Ich habe einen Clown gefr&uuml;hst&uuml;ckt.&quot;</li>
@@ -849,7 +1008,7 @@ tags:
 			<ul>
 				<li>
 					&quot;Das gab es
-					<i>(gerade)</i>
+					(gerade/k&uuml;rzlich)
 					im Sonderangebot.&quot;
 				</li>
 				<li>
@@ -878,13 +1037,24 @@ tags:
 			</ul>
 		</li>
 		<li>
-			Wenn jemand auff&auml;llig viele W&ouml;rter einer Fremdsprache verwendet,
-			bspw. viele Anglizismen:
+			Wenn jemand auff&auml;llig viele W&ouml;rter einer Fremdsprache verwendet;
+			hier am Beispiel von Anglizismen
+			<i>(also englische W&ouml;rter)</i>:
 			<ul>
+				<li>
+					&quot;Hast du heute
+					(morgen)
+					ein Englisch-W&ouml;rterbuch gefr&uuml;hst&uuml;ckt?&quot;
+				</li>
 				<li>
 					&quot;Wow,
 					du kannst aber gut Englisch!&quot;
-					<i>(oder beliebige andere Sprache)</i>
+				</li>
+				<li>
+					&quot;Wurdest du von eimem Englisch-W&ouml;rterbuch
+					<span style="filter:blur(3px)" title="gefickt">gefickt</span>?!&quot;
+					&nbsp;
+					<i>(sehr vulg&auml;r!)</i>
 				</li>
 			</ul>
 		</li>
@@ -892,7 +1062,7 @@ tags:
 </div>
 <hr>
 <div style="break-inside:avoid">
-	<h2>Inspirationsvideos von Matthias P&ouml;hm</h2>
+	<h2>Inspirationsvideos von Matthias P&ouml;hm:</h2>
 	<ol>
 		<li>
 			<iframe
