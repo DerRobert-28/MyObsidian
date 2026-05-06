@@ -502,6 +502,14 @@ tags:
 		Oh weh!
 	</li>
 	<li>
+		&Dcy;&acy;&vcy;&acy;&#769;&jcy;
+		(&hellip; !)
+		&nbsp; = &nbsp;
+		Lass uns ... !
+		/
+		Los, ... !
+	</li>
+	<li>
 		&dcy;&ocy;&#769;&bcy;&rcy;&ycy;&jcy;
 		&nbsp; = &nbsp;
 		angenehm
