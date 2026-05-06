@@ -60,7 +60,7 @@ tags:
 <h1>
 	Basics
 	/
-	Begr&uuml;&szlig;ungen
+	Gr&uuml;&szlig;e
 	/
 	H&ouml;flichkeit
 </h1>
@@ -78,23 +78,27 @@ tags:
 		Ja!
 	</li>
 	<li>
-		&Dcy;&ocy;&bcy;&rcy;&ocy;&#769; &pcy;&ocy;&zhcy;&acy;&#769;&lcy;&ocy;&vcy;&acy;&tcy;&softcy;!
+		&Dcy;&ocy;&bcy;&rcy;&ocy;&#769;
+		&pcy;&ocy;&zhcy;&acy;&#769;&lcy;&ocy;&vcy;&acy;&tcy;&softcy;!
 		&nbsp; = &nbsp;
 		<i>(Herzlich)</i>
 		willkommen!
 	</li>
 	<li>
-		&Dcy;&ocy;&#769;&bcy;&rcy;&ocy;&iecy; &ucy;&#769;&tcy;&rcy;&ocy;!
+		&Dcy;&ocy;&#769;&bcy;&rcy;&ocy;&iecy;
+		&ucy;&#769;&tcy;&rcy;&ocy;!
 		&nbsp; = &nbsp;
 		Guten Morgen!
 	</li>
 	<li>
-		&Dcy;&ocy;&#769;&bcy;&rcy;&ycy;&jcy; &vcy;&iecy;&#769;&chcy;&iecy;&rcy;!
+		&Dcy;&ocy;&#769;&bcy;&rcy;&ycy;&jcy;
+		&vcy;&iecy;&#769;&chcy;&iecy;&rcy;!
 		&nbsp; = &nbsp;
 		Guten Abend!
 	</li>
 	<li>
-		&Dcy;&ocy;&#769;&bcy;&rcy;&ycy;&jcy; &dcy;&iecy;&ncy;&softcy;!
+		&Dcy;&ocy;&#769;&bcy;&rcy;&ycy;&jcy;
+		&dcy;&iecy;&ncy;&softcy;!
 		&nbsp; = &nbsp;
 		Guten Tag!
 	</li>
@@ -104,6 +108,39 @@ tags:
 		Einverstanden!
 		/
 		Gut!
+	</li>
+	<li>
+		&Mcy;&icy;&#769;&lcy;&ocy;&scy;&tcy;&icy;
+		&pcy;&rcy;&ocy;&#769;&scy;&icy;&mcy;!
+		&nbsp; = &nbsp;
+		Sei willkommen!
+		/
+		Seien Sie willkommen!
+	</li>
+	<li>
+		&Pcy;&rcy;&icy;&vcy;&iecy;&#769;&tcy;!
+		&nbsp; = &nbsp;
+		Hallo!
+	</li>
+	<li>
+		&Scy;&pcy;&ocy;&kcy;&ocy;&#769;&jcy;&ncy;&ocy;&jcy;
+		&ncy;&ocy;&#769;&chcy;&icy;!
+		&nbsp; = &nbsp;
+		Angenehme Nacht<i>(ruhe)</i>!
+		/
+		Gute Nacht!
+	</li>
+	<li>
+		&Scy;&pcy;&acy;&scy;&icy;&#769;&bcy;&ocy;!
+		&nbsp; = &nbsp;
+		Danke!
+	</li>
+	<li>
+		&Scy;&pcy;&acy;&scy;&icy;&#769;&bcy;&ocy; &tcy;&iecy;&bcy;&iecy;&#769;.
+		&nbsp; = &nbsp;
+		Danke dir.
+		/
+		Ich danke dir.
 	</li>
 	<li>
 		&KHcy;&ocy;&rcy;&ocy;&shcy;&ocy;&#769; &pcy;&ocy;&rcy;&acy;&bcy;&ocy;&#769;&tcy;&acy;&tcy;&softcy;!
@@ -254,9 +291,51 @@ tags:
 		Kumpelin
 	</li>
 	<li>
+		&scy;&iecy;&scy;&tcy;&rcy;&acy;&#769;
+		&nbsp; = &nbsp;
+		<i>(verwandte)</i>
+		Schwester
+	</li>
+	<li>
+		&scy;&iecy;&scy;&tcy;&rcy;&ucy;&khcy;&acy;&#769;
+		&nbsp; = &nbsp;
+		Freundin
+		/
+		Schwester
+	</li>
+	<li>
 		&scy;&ycy;&ncy;
 		&nbsp; = &nbsp;
 		Sohn
+	</li>
+</ul>
+
+<h1>
+	Positive Zuspr&uuml;che
+</h1>
+<ul>
+	<li>
+		&Icy;&dcy;&icy;&#769;
+		&scy;&yucy;&dcy;&acy;&#769;!
+		&nbsp; = &nbsp;
+		Komm her
+		<i>(zu mir)</i>!
+	</li>
+	<li>
+		&YAcy;
+		&lcy;&yucy;&bcy;&lcy;&yucy;&#769;
+		&tcy;&iecy;&bcy;&yacy;&#769;.
+		&nbsp; = &nbsp;
+		Ich liebe dich.
+	</li>
+	<li>
+		&YAcy;
+		&scy;
+		&tcy;&ocy;&bcy;&ocy;&#769;&jcy;.
+		&nbsp; = &nbsp;
+		Ich bin bei dir.
+		/
+		Ich bin f&uuml;r dich da.
 	</li>
 </ul>
 
@@ -271,7 +350,7 @@ tags:
 		&nbsp; = &nbsp;
 		Mist!
 		/
-		Verdammt!
+		<span style="filter:blur(3px)" title="Verdammt">Verdammt</span>!
 	</li>
 	<li>
 		&bcy;&lcy;&yacy;&tcy;&softcy;
@@ -280,7 +359,7 @@ tags:
 		&nbsp; = &nbsp;
 		<span style="filter:blur(3px)" title="schei&szlig;&hellip;">schei&szlig;&hellip;</span>
 		/
-		verdammt
+		<span style="filter:blur(3px)" title="verdammt">verdammt</span>
 		<i>(nochmal)</i>
 	</li>
 	<li>
@@ -288,14 +367,14 @@ tags:
 		&nbsp; = &nbsp;
 		<span style="filter:blur(3px)" title="Schei&szlig;e">Schei&szlig;e</span>!
 		/
-		Verdammt
+		<span style="filter:blur(3px)" title="Verdammt">Verdammt</span>
 		<i>(nochmal)</i>!
 	</li>
 	<li>
 		&Bcy;&lcy;&yacy;&tcy;&softcy;
 		&ncy;&acy;&#769;&khcy;&ucy;&jcy;!
 		&nbsp; = &nbsp;
-		Verdammte
+		<span style="filter:blur(3px)" title="Verdammte">Verdammte</span>
 		<span style="filter:blur(3px)" title="Schei&szlig;e">Schei&szlig;e</span>!
 	</li>
 	<li>
@@ -345,16 +424,16 @@ tags:
 		/
 		<span style="filter:blur(3px)" title="ficken">ficken</span>
 		/
-		<span style="filter:blur(3px)" title="poppen">poppen
+		<span style="filter:blur(3px)" title="poppen">poppen</span>
 		/
-		<span style="filter:blur(3px)" title="v&ouml;geln">v&ouml;geln
+		<span style="filter:blur(3px)" title="v&ouml;geln">v&ouml;geln</span>
 	</li>
 	<li>
 		&iecy;&bcy;&ucy;&#769;&chcy;&icy;&jcy;
 		&nbsp; = &nbsp;
 		<span style="filter:blur(3px)" title="schei&szlig;&hellip;">schei&szlig;&hellip;</span>
 		/
-		verdammt
+		<span style="filter:blur(3px)" title="verdammt">verdammt</span>
 		/
 		<span style="filter:blur(3px)" title="verfickt">verfickt</span>
 	</li>
@@ -395,6 +474,19 @@ tags:
 		Verschwinde!
 	</li>
 	<li>
+		&Mcy;&acy;&tcy;&softcy;
+		&tcy;&vcy;&ocy;&yucy;&#769;
+		&iecy;&bcy;&acy;&#769;&lcy;!
+		&nbsp; = &nbsp;
+		<span style="filter:blur(3px)" title="Fick">Fick</span>
+		deine Mutter!
+		&nbsp;
+		<i>(sinngem&auml;&szlig;)</i>
+		/
+		Ich habe deine Mutter
+		<span style="filter:blur(3px)" title="gefickt">gefickt</span>!
+	</li>
+	<li>
 		&Ncy;&ucy; &ncy;&acy;&#769;&khcy;&ucy;&jcy;!
 		&nbsp; = &nbsp;
 		Leck mich
@@ -419,7 +511,7 @@ tags:
 	<li>
 		&Scy;&ucy;&#769;&kcy;&acy; &bcy;&lcy;&yacy;&tcy;&softcy;!
 		&nbsp; = &nbsp;
-		Verdammte
+		<span style="filter:blur(3px)" title="Verdammte">Verdammte</span>
 		<span style="filter:blur(3px)" title="Schlampe">Schlampe</span>!
 	</li>
 	<li>
@@ -478,9 +570,9 @@ tags:
 	<li>
 		&CHcy;&iocy;&rcy;&tcy;!
 		&nbsp; = &nbsp;
-		Verdammt!
+		<span style="filter:blur(3px)" title="Verdammt">Verdammt</span>!
 		/
-		Verflixt!
+		<span style="filter:blur(3px)" title="Verflixt">Verflixt</span>!
 		/
 		Zum <span style="filter:blur(3px)" title="Teufel">Teufel</span>!
 	</li>
@@ -605,6 +697,35 @@ tags:
 		nun
 	</li>
 	<li>
+		&pcy;&rcy;&icy;&vcy;&iecy;&#769;&tcy;
+		&nbsp; = &nbsp;
+		Gru&szlig;
+	</li>
+	<li>
+		&scy;&pcy;&ocy;&kcy;&ocy;&#769;&jcy;&ncy;&ycy;&jcy;
+		&nbsp; = &nbsp;
+		gelassen
+		/
+		gleichm&uuml;tig
+		/
+		gut
+		/
+		ruhig
+		/
+		still
+		/
+		ungest&ouml;rt
+	</li>
+	<li>
+		&Scy;&tcy;&ocy;&jcy;!
+		&nbsp; = &nbsp;
+		Halt!
+		/
+		Hiergeblieben!
+		/
+		Stop!
+	</li>
+	<li>
 		&scy;&ucy;&#769;&kcy;&acy; &nbsp; <i>(sg.)</i>
 		&nbsp; = &nbsp;
 		H&uuml;ndin &nbsp; <i>(weibl. Hund)</i>
@@ -669,8 +790,6 @@ tags:
 	</tr>
 	<tr><td>&cy;</td><td></td></tr>
 	<tr><td>&lcy;&acy;&dcy;&ncy;&ocy; &nbsp; <i>(adv.)</i></td><td>gut / in Ordnung</td></tr>
-	<tr><td>&Mcy;&acy;&tcy;&softcy; &tcy;&vcy;&ocy;&yucy; &iecy;&bcy;&acy;&lcy;!</td><td>Ich habe deine Mutter <span style="filter:blur(3px)" title="gefickt">gefickt</span>!</td></tr>
-	<tr><td>&Mcy;&icy;&lcy;&ocy;&scy;&tcy;&icy; &pcy;&rcy;&ocy;&scy;&icy;&mcy;!</td><td>Sei willkommen! / Seien Sie willkommen!</td></tr>
 	<tr><td>&mcy;&iocy;&rcy;&tcy;&vcy;&acy;&yacy; &vcy;&ocy;&dcy;&acy;</td><td>Leichenwasser / totes Wasser</td></tr>
 	<tr><td>&mcy;&iocy;&rcy;&tcy;&vcy;&acy;&yacy; &zcy;&iecy;&mcy;&lcy;&yacy;</td><td>Graberde / toter Boden / tote Erde / toter Sand</td></tr>
 	<tr><td>&mcy;&iocy;&rcy;&tcy;&vcy;&ycy;&jcy;</td><td>tot</td></tr>
@@ -688,15 +807,8 @@ tags:
 	<tr><td>&pcy;&icy;&dcy;&acy;&rcy;&acy;&scy;</td><td><span style="filter:blur(3px)" title="Arsch(loch)">Arsch<i>(loch)</i></span> / <span style="filter:blur(3px)" title="Schwuchtel">Schwuchtel</span></td></tr>
 	<tr><td>&pcy;&icy;&zcy;&dcy;&acy;</td><td><span style="filter:blur(3px)" title="Fotze">Fotze</span> / Muschi / <span style="filter:blur(3px)" title="Votze">Votze</span></td></tr>
 	<tr><td>&Pcy;&ocy;&zhcy;&acy;&lcy;&ucy;&jcy;&scy;&tcy;&acy;!</td><td>Bitte!</td></tr>
-	<tr><td>&Pcy;&rcy;&icy;&vcy;&iecy;&tcy;!</td><td>Hallo!</td></tr>
 	<tr><td>&Scy; &Bcy;&ocy;&gcy;&ocy;&mcy;!</td><td>Geh mit <b>GOTT</b>! / <b>GOTT</b> beh&uuml;te dich! / <b>GOTT</b> segne dich!</td></tr>
 	<tr><td>&scy; &Bcy;&ocy;&gcy;&ocy;&mcy;</td><td>mit <b>GOTT</b></td></tr>
 	<tr><td>&Scy; &ncy;&ocy;&vcy;&ycy;&mcy; &gcy;&ocy;&dcy;&ocy;&mcy;!</td><td>Frohes neues <i>(Jahr)</i>! / Prosit Neujahr!</td></tr>
-	<tr><td>&scy;&iecy;&scy;&tcy;&rcy;&acy;</td><td><i>(verwandte)</i> Schwester</td></tr>
-	<tr><td>&scy;&iecy;&scy;&tcy;&rcy;&ucy;&khcy;&acy;</td><td>Freundin / Schwester</td></tr>
 	<tr><td>&Scy;&pcy;&acy;&scy;&icy; &icy; &scy;&ocy;&khcy;&rcy;&acy;&ncy;&icy;!</td><td>Rette und bewahre! / <i>(Be-)</i>Sch&uuml;tze und bewahre!</td></tr>
-	<tr><td>&Scy;&pcy;&acy;&scy;&icy;&bcy;&ocy;!</td><td>Danke!</td></tr>
-	<tr><td>&Scy;&pcy;&ocy;&kcy;&ocy;&jcy;&ncy;&ocy;&jcy; &ncy;&ocy;&chcy;&icy;!</td><td>Gute Nacht!</td></tr>
-	<tr><td>&scy;&pcy;&ocy;&kcy;&ocy;&jcy;&ncy;&ycy;&jcy;</td><td>gelassen / gleichm&uuml;tig / gut / ruhig / still / ungest&ouml;rt</td></tr>
-	<tr><td>&Scy;&tcy;&ocy;&jcy;!</td><td>Halt! / Hiergeblieben! / Stop!</td></tr>
 </table>
