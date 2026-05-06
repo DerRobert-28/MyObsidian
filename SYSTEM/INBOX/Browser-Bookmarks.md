@@ -103,6 +103,8 @@ tags:
 
 ## Multimeida / Social Media
 - [TikTok](https://www.tiktok.com/de-DE)
+	> [Abdu](https://www.tiktok.com/@thevoiceeman)
+	> [Abduspeaks](https://www.tiktok.com/@abduspeaks0)
 	> [Bludixlive](https://www.tiktok.com/@oemer_y61)
 	> [Canotalks](https://www.tiktok.com/@canotalks)
 	> [&Dcy;&acy;&ncy;&icy;&icy;&lcy; &SHcy;&iecy;&vcy;&tscy;&ocy;&vcy;](https://www.tiktok.com/@danya_shevtcov)
@@ -117,6 +119,7 @@ tags:
 	> [Kanzlei Dr. Dannhorn](https://www.tiktok.com/@kanzlei.dr..dannh)
 	> [Khaby Lame](https://www.tiktok.com/@khaby.lame)
 	> [Levi Penell](https://www.tiktok.com/@levihallo)
+	> [LostPlacesDiscovery](https://www.tiktok.com/@lostplacesdiscovery)
 	> [Lumorgi](https://www.tiktok.com/@projektlumorgi)
 	> [Marie](https://www.tiktok.com/@marieeejoan)
 	> [Monika kocht](https://www.tiktok.com/@mnika1987)
