@@ -155,6 +155,14 @@ tags:
 		Nein!
 	</li>
 	<li>
+		&Ocy;&tcy;&kcy;&ucy;&#769;&dcy;&acy;
+		&tcy;&ycy;/&Vcy;&ycy;?
+		&nbsp; = &nbsp;
+		Woher kommst du?
+		/
+		Woher kommen Sie?
+	</li>
+	<li>
 		&Pcy;&ocy;&zhcy;&acy;&#769;&lcy;&ucy;&jcy;&scy;&tcy;&acy;!
 		&nbsp; = &nbsp;
 		Bitte!
@@ -222,6 +230,26 @@ tags:
 		&pcy;&ocy;&rcy;&acy;&bcy;&ocy;&#769;&tcy;&acy;&tcy;&softcy;!
 		&nbsp; = &nbsp;
 		Frohes Schaffen!
+	</li>
+	<li>
+		&YAcy;
+		&icy;&zcy;
+		&hellip;
+		&nbsp;
+		<i>(+ gen.)</i>
+		&nbsp; = &nbsp;
+		Ich komme aus
+		&hellip;
+		/
+		Ich komme von
+		&hellip;
+	</li>
+	<li>
+		&YAcy;
+		&icy;&zcy;
+		&Gcy;&iecy;&rcy;&mcy;&acy;&#769;&ncy;&icy;&icy;.
+		&nbsp; = &nbsp;
+		Ich komme aus Deutschland.
 	</li>
 </ul>
 <br>
@@ -938,6 +966,24 @@ tags:
 		wie
 	</li>
 	<li>
+		&kcy;&ocy;&gcy;&dcy;&acy;&#769;
+		&nbsp; = &nbsp;
+		als
+		/
+		wann
+		/
+		wenn
+	</li>
+	<li>
+		&kcy;&ocy;&#769;&ncy;&chcy;&iecy;&ncy;&ycy;&jcy;
+		&nbsp; = &nbsp;
+		abgeschlossen
+		/
+		beendet
+		/
+		erledigt
+	</li>
+	<li>
 		&kcy;&rcy;&iecy;&#769;&scy;&tcy;&ncy;&ycy;&jcy;
 		&nbsp; = &nbsp;
 		kreuz&hellip;
@@ -1003,6 +1049,13 @@ tags:
 		na
 		/
 		nun
+	</li>
+	<li>
+		&ocy;&tcy;&kcy;&ucy;&#769;&dcy;&acy;
+		&nbsp; = &nbsp;
+		woher
+		/
+		woraus
 	</li>
 	<li>
 		&rcy;&ocy;&scy;&scy;&icy;&#769;&jcy;&scy;&kcy;&icy;&jcy;
@@ -1077,8 +1130,9 @@ tags:
 	</li>
 	<li>
 		&khcy;&ocy;&rcy;&ocy;&shcy;&ocy;&#769;
-		&nbsp; = &nbsp;
+		&nbsp;
 		<i>(adv.)</i>
+		&nbsp; = &nbsp;
 		gut
 	</li>
 </ul>
@@ -1168,6 +1222,22 @@ tags:
 		Erde
 		/
 		Sand
+	</li>
+	<li>
+		&kcy;&ocy;&ncy;&iecy;&#769;&tscy;
+		&nbsp; = &nbsp;
+		Ende
+		/
+		<i>(Ab-)</i>Schluss
+	</li>
+	<li>
+		&lcy;&yucy;&#769;&dcy;&icy;
+		&nbsp;
+		<i>(pl.)</i>
+		&nbsp; = &nbsp;
+		Leute
+		/
+		Menschen
 	</li>
 	<li>
 		&mcy;&acy;&shcy;&icy;&#769;&ncy;&acy;
@@ -1297,6 +1367,13 @@ tags:
 		<i>(pl.)</i>
 		&nbsp; = &nbsp;
 		Stunde
+	</li>
+	<li>
+		&chcy;&iecy;&#769;&lcy;&ocy;&vcy;&iecy;&kcy;
+		&nbsp;
+		<i>(pl.)</i>
+		&nbsp; = &nbsp;
+		Mensch
 	</li>
 </ul>
 <br>
@@ -1994,6 +2071,8 @@ tags:
 	</li>
 	<li>
 		&icy;&zcy;
+		&nbsp;
+		<i>(+ gen.)</i>
 		&nbsp; = &nbsp;
 		aus
 		/
