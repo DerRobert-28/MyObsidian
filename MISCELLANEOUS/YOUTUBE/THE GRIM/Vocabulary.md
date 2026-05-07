@@ -118,6 +118,16 @@ tags:
 		Seien Sie willkommen!
 	</li>
 	<li>
+		&Ncy;&iecy;&tcy;!
+		&nbsp; = &nbsp;
+		Nein!
+	</li>
+	<li>
+		&Pcy;&ocy;&zhcy;&acy;&#769;&lcy;&ucy;&jcy;&scy;&tcy;&acy;!
+		&nbsp; = &nbsp;
+		Bitte!
+	</li>
+	<li>
 		&Pcy;&rcy;&icy;&vcy;&iecy;&#769;&tcy;!
 		&nbsp; = &nbsp;
 		Hallo!
@@ -134,6 +144,16 @@ tags:
 		&Scy;&pcy;&acy;&scy;&icy;&#769;&bcy;&ocy;!
 		&nbsp; = &nbsp;
 		Danke!
+	</li>
+	<li>
+		&Scy;&pcy;&acy;&scy;&icy;&#769;&bcy;&ocy;
+		&zcy;&acy;
+		&hellip;
+		&nbsp;
+		<i>(+ akk.)</i>
+		&nbsp; = &nbsp;
+		Danke f&uuml;r
+		&hellip;
 	</li>
 	<li>
 		&Scy;&pcy;&acy;&scy;&icy;&#769;&bcy;&ocy;
@@ -180,6 +200,23 @@ tags:
 		Geben Sie mir ...
 	</li>
 	<li>
+		&Zcy;&acy;
+		&zcy;&dcy;&ocy;&rcy;&ocy;&#769;&vcy;&softcy;&iecy;!
+		&nbsp; = &nbsp;
+		Auf dein Wohl!
+		/
+		Prost!
+	</li>
+	<li>
+		<i>(&Zcy;&acy;)</i>
+		&Vcy;&acy;&#769;&shcy;&iecy;
+		&zcy;&dcy;&ocy;&rcy;&ocy;&#769;&vcy;&softcy;&iecy;!
+		&nbsp; = &nbsp;
+		Auf Ihr Wohl!
+		/
+		Prost!
+	</li>
+	<li>
 		&Icy;&dcy;&icy;&#769;
 		&scy;&yucy;&dcy;&acy;&#769;!
 		&nbsp; = &nbsp;
@@ -196,11 +233,21 @@ tags:
 		Liebst du mich?
 	</li>
 	<li>
-		&YAcy;
+		&Scy;
+		&ncy;&ocy;&#769;&vcy;&ycy;&mcy;
+		&gcy;&ocy;&#769;&dcy;&ocy;&mcy;!
+		&nbsp; = &nbsp;
+		Frohes neues
+		<i>(Jahr)</i>!
+		/
+		Prosit Neujahr!
+	</li>
+	<li>
+		<i>(&YAcy;)</i>
 		&lcy;&yucy;&bcy;&lcy;&yucy;&#769;
 		&tcy;&iecy;&bcy;&yacy;&#769;.
 		/
-		&YAcy;
+		<i>(&YAcy;)</i>
 		&tcy;&iecy;&bcy;&yacy;&#769;
 		&lcy;&yucy;&bcy;&lcy;&yucy;&#769;.
 		&nbsp; = &nbsp;
@@ -262,7 +309,7 @@ tags:
 	</li>
 </ul>
 <br>
-<h1>Glaube / Religion / Spiritualit&auml;t</h1>
+<h1>Feiertage / Glaube / Religion / Spiritualit&auml;t</h1>
 <ul>
 	<li>
 		<b>&Bcy;&Ocy;&Gcy;</b>
@@ -298,6 +345,61 @@ tags:
 		Kreuzgang
 		/
 		Kreuzprozession
+	</li>
+	<li>
+		&mcy;&iocy;&rcy;&tcy;&vcy;&acy;&yacy;
+		&vcy;&ocy;&dcy;&acy;&#769;
+		&nbsp; = &nbsp;
+		Leichenwasser
+		/
+		totes Wasser
+	</li>
+	<li>
+		&mcy;&iocy;&rcy;&tcy;&vcy;&acy;&yacy;
+		&zcy;&iecy;&mcy;&lcy;&yacy;&#769;
+		&nbsp; = &nbsp;
+		Graberde
+		/
+		toter Boden
+		/
+		tote Erde
+		/
+		toter Sand
+	</li>
+	<li>
+		&Ncy;&ocy;&#769;&vcy;&ycy;&jcy;
+		&Gcy;&ocy;&dcy;
+		&nbsp; = &nbsp;
+		Neujahr
+	</li>
+	<li>
+		&scy;
+		&Bcy;&ocy;&#769;&gcy;&ocy;&mcy;
+		&nbsp; = &nbsp;
+		mit
+		<b>GOTT</b>
+	</li>
+	<li>
+		&Scy;
+		&Bcy;&ocy;&#769;&gcy;&ocy;&mcy;!
+		&nbsp; = &nbsp;
+		Geh mit
+		<b>GOTT</b>!
+		/
+		<b>GOTT</b>
+		beh&uuml;te dich!
+		/
+		<b>GOTT</b>
+		segne dich!
+	</li>
+	<li>
+		&Scy;&pcy;&acy;&scy;&icy;&#769;
+		&icy;
+		&scy;&ocy;&khcy;&rcy;&acy;&ncy;&icy;&#769;!
+		&nbsp; = &nbsp;
+		Rette und bewahre!
+		/
+		<i>(Be-)</i>Sch&uuml;tze und bewahre!
 	</li>
 	<li>
 		&CHcy;&iocy;&rcy;&tcy;
@@ -503,10 +605,12 @@ tags:
 		Po
 	</li>
 	<li>
-		&Icy;&dcy;&icy;&#769; &ncy;&acy;
+		&Icy;&dcy;&icy;&#769;
+		&ncy;&acy;
 		&khcy;&ucy;&jcy;!
 		/
-		&Icy;&dcy;&icy;&#769; &ncy;&acy;&#769;&khcy;&ucy;&jcy;!
+		&Icy;&dcy;&icy;&#769;
+		&ncy;&acy;&#769;&khcy;&ucy;&jcy;!
 		&nbsp; = &nbsp;
 		<span style="filter:blur(3px)" title="Fick">Fick</span> dich!
 		/
@@ -535,6 +639,50 @@ tags:
 		<span style="filter:blur(3px)" title="gefickt">gefickt</span>!
 	</li>
 	<li>
+		&ncy;&acy;
+		&khcy;&ucy;&jcy;
+		&nbsp; = &nbsp;
+		am Penis
+		/
+		am
+		<span style="filter:blur(3px)" title="Schwanz">Schwanz</span>
+		/
+		auf den Penis
+		/
+		auf den
+		<span style="filter:blur(3px)" title="Schwanz">Schwanz</span>
+	</li>
+	<li>
+		&Ncy;&acy;&#769;&khcy;&rcy;&iecy;&ncy;!
+		&nbsp; = &nbsp;
+		<span style="filter:blur(3px)" title="Schei&szlig;e">Schei&szlig;e</span>!
+	</li>
+	<li>
+		&Ncy;&acy;&#769;&khcy;&rcy;&iecy;&ncy;
+		&hellip;
+		?!
+		&nbsp; = &nbsp;
+		Warum/Wof&uuml;r
+		<i>
+			(<span style="filter:blur(3px)" title="verdammt">verdammt</span>
+			nochmal
+			/
+			zum
+			<span style="filter:blur(3px)" title="Teufel">Teufel</span>)
+		</i>
+		&hellip;
+		?!
+	</li>
+	<li>
+		&Ncy;&acy;&#769;&khcy;&ucy;&jcy;!
+		&nbsp; = &nbsp;
+		<span style="filter:blur(3px)" title="Verpiss">Verpiss</span>
+		dich!
+		/
+		Zum
+		<span style="filter:blur(3px)" title="Teufel">Teufel</span>!
+	</li>
+	<li>
 		&Ncy;&ucy;
 		&ncy;&acy;&#769;&khcy;&ucy;&jcy;!
 		&nbsp; = &nbsp;
@@ -548,14 +696,40 @@ tags:
 		Na sowas!
 	</li>
 	<li>
-		&Scy;&ucy;&#769;&kcy;&acy;! &nbsp; <i>(sg.)</i>
+		&pcy;&icy;&dcy;&acy;&rcy;&acy;&#769;&scy;
 		&nbsp; = &nbsp;
-		<span style="filter:blur(3px)" title="Schlampe">Schlampe</span>
+		<span style="filter:blur(3px)" title="Arsch(loch)">Arsch<i>(loch)</i></span>
+		/
+		<span style="filter:blur(3px)" title="Schwuchtel">Schwuchtel</span>
 	</li>
 	<li>
-		&Scy;&ucy;&#769;&kcy;&icy;! &nbsp; <i>(pl.)</i>
+		&Pcy;&icy;&dcy;&acy;&rcy;&acy;&#769;&scy;
+		&iecy;&bcy;&ucy;&#769;&chcy;&icy;&jcy;!
 		&nbsp; = &nbsp;
-		<span style="filter:blur(3px)" title="Schlampen">Schlampen</span>
+		<span style="filter:blur(3px)" title="Schei&szlig;/Verdammte(r/s)/Verfickte(r/s) Arsch(loch)/Schwuchtel">
+			Schei&szlig;/Verdammte(r/s)/Verfickte(r/s)
+			Arsch<i>(loch)</i>/Schwuchtel
+		</span>!
+	</li>
+	<li>
+		&pcy;&icy;&zcy;&dcy;&acy;&#769;
+		&nbsp; = &nbsp;
+		<span style="filter:blur(3px)" title="Fotze">Fotze</span>
+		/
+		<span style="filter:blur(3px)" title="Muschi">Muschi</span>
+		/
+		<span style="filter:blur(3px)" title="Votze">Votze</span>
+	</li>
+	<li>
+		&Scy;&ucy;&#769;&kcy;&acy;!
+		&nbsp;
+		<i>(sg.)</i>
+		/
+		&Scy;&ucy;&#769;&kcy;&icy;!
+		&nbsp;
+		<i>(pl.)</i>
+		&nbsp; = &nbsp;
+		<span style="filter:blur(3px)" title="Schlampe">Schlampe</span>
 	</li>
 	<li>
 		&Scy;&ucy;&#769;&kcy;&acy;
@@ -946,6 +1120,15 @@ tags:
 <h1>sonstiges &hellip;</h1>
 <ul>
 	<li>
+		&acy;
+		&nbsp; = &nbsp;
+		aber
+		/
+		sondern
+		/
+		und
+	</li>
+	<li>
 		&Acy;&jcy;!
 		/
 		&Ocy;&gcy;&ocy;&#769;!
@@ -984,32 +1167,11 @@ tags:
 		Sie
 	</li>
 	<li>
-		&Dcy;&acy;&vcy;&acy;&#769;&jcy;
-		(&hellip; !)
-		&nbsp; = &nbsp;
-		Lass uns ... !
-		/
-		Los, ... !
-	</li>
-	<li>
-		&dcy;&ocy;&#769;&bcy;&rcy;&ycy;&jcy;
-		&nbsp; = &nbsp;
-		angenehm
-		/
-		brav
-		/
-		gut
-		/
-		gutherzig
-		/
-		gutm&uuml;tig
-	</li>
-	<li>
 		&gcy;&dcy;&iecy;
 		&nbsp; = &nbsp;
 		wo
 	</li>
-	<li>
+		<li>
 		&gcy;&lcy;&acy;&zcy;
 		/
 		&ocy;&#769;&kcy;&ocy;
@@ -1028,11 +1190,21 @@ tags:
 		Augen
 		/
 		Blick
+		/
+		Schauen
 	</li>
 	<li>
-		&gcy;&rcy;&acy;&mcy;&acy;&#769;&tcy;&kcy;&acy;
+		&gcy;&ocy;&vcy;&ocy;&rcy;&icy;&#769;&tcy;&softcy;:
+		&gcy;&ocy;&vcy;&ocy;&rcy;&yucy;&#769;
+		/
+		&gcy;&ocy;&vcy;&ocy;&rcy;&icy;&#769;&shcy;&softcy;
 		&nbsp; = &nbsp;
-		<i>(Grammatik-)</i>Buch
+		sprechen:
+		<i>(ich)</i>
+		spreche
+		/
+		<i>(du)</i>
+		sprichst
 	</li>
 	<li>
 		&gcy;&ocy;&dcy;
@@ -1040,10 +1212,66 @@ tags:
 		Jahr
 	</li>
 	<li>
+		&gcy;&rcy;&acy;&mcy;&acy;&#769;&tcy;&kcy;&acy;
+		&nbsp; = &nbsp;
+		<i>(Grammatik-)</i>Buch
+	</li>
+	<li>
+		&Dcy;&acy;&vcy;&acy;&#769;&jcy;
+		(&hellip; !)
+		&nbsp; = &nbsp;
+		Lass uns ... !
+		/
+		Los, ... !
+	</li>
+	<li>
+		&dcy;&ocy;
+		&nbsp; = &nbsp;
+		bis
+		<i>(zu)</i>
+		/
+		vor
+	</li>
+	<li>
+		&dcy;&ocy;&#769;&bcy;&rcy;&ycy;&jcy;
+		&nbsp; = &nbsp;
+		angenehm
+		/
+		brav
+		/
+		gut
+		/
+		gutherzig
+		/
+		gutm&uuml;tig
+	</li>
+	<li>
 		&iecy;&scy;&tcy;&softcy;
 		&nbsp; = &nbsp;
 		<i>(es)</i>
 		ist
+	</li>
+	<li>
+		&zcy;&acy;
+		&nbsp;
+		<i>(Anlass/Zweck)</i>
+		&nbsp; = &nbsp;
+		au&szlig;erhalb
+		<i>(von)</i>
+		/
+		<i>(im Austausch)</i>
+		f&uuml;r
+		/
+		gegen
+		/
+		hinter
+		/
+		jenseits
+		<i>(von)</i>
+		/
+		wegen
+		/
+		zugunsten
 	</li>
 	<li>
 		&zcy;&acy;&pcy;&icy;&#769;&scy;&kcy;&acy;
@@ -1091,8 +1319,23 @@ tags:
 		zornig
 	</li>
 	<li>
+		&zcy;&ncy;&acy;&tcy;&softcy;:
+		&zcy;&ncy;&acy;&#769;&yucy;
+		/
+		&zcy;&ncy;&acy;&#769;&iecy;&shcy;&softcy;
+		&nbsp; = &nbsp;
+		wissen:
+		<i>(ich)</i>
+		wei&szlig;
+		/
+		<i>(du)</i>
+		wei&szlig;t
+	</li>
+	<li>
 		&icy;
 		&nbsp; = &nbsp;
+		auch
+		/
 		und
 	</li>
 	<li>
@@ -1103,9 +1346,23 @@ tags:
 		Kreuz&hellip;
 	</li>
 	<li>
+		&lcy;&acy;&#769;&dcy;&ncy;&ocy;
+		&nbsp;
+		<i>(adv.)</i>
+		&nbsp; = &nbsp;
+		gut
+		/
+		in Ordnung
+	</li>
+	<li>
 		&mcy;&iecy;&ncy;&yacy;&#769;
 		&nbsp; = &nbsp;
 		mich
+	</li>
+	<li>
+		&mcy;&iocy;&rcy;&tcy;&vcy;&ycy;&jcy;
+		&nbsp; = &nbsp;
+		tot
 	</li>
 	<li>
 		&mcy;&icy;&ncy;&ucy;&#769;&tcy;&acy;
@@ -1119,9 +1376,104 @@ tags:
 		Minute
 	</li>
 	<li>
+		&mcy;&ncy;&iecy;
+		&nbsp; = &nbsp;
+		mir
+	</li>
+	<li>
+		&mcy;&ncy;&iecy;
+		&mcy;&ocy;&#769;&zhcy;&ncy;&ocy;
+		&nbsp; = &nbsp;
+		ich darf
+		/
+		ich kann
+	</li>
+	<li>
+		&mcy;&ncy;&iecy;
+		&ncy;&ucy;&#769;&zhcy;&ncy;&ocy;
+		&nbsp; = &nbsp;
+		ich muss
+		/
+		ich soll
+	</li>
+	<li>
+		&mcy;&ocy;&#769;&zhcy;&ncy;&ocy;
+		&nbsp;
+		<i>(+ dat.)</i>
+		&nbsp; = &nbsp;
+		<i>(man)</i>
+		darf
+		/
+		<i>(man)</i>
+		kann
+	</li>
+	<li>
+		&mcy;&ocy;&jcy;
+		&nbsp;
+		<i>(m)</i>
+		/
+		&mcy;&ocy;&yacy;&#769;
+		&nbsp;
+		<i>(f)</i>
+		/
+		&mcy;&ocy;&iocy;
+		&nbsp;
+		<i>(n)</i>
+		/
+		&mcy;&ocy;&icy;&#769;
+		&nbsp;
+		<i>(pl.)</i>
+		&nbsp; = &nbsp;
+		mein<i>(e)</i>
+	</li>
+	<li>
 		&mcy;&ycy;
 		&nbsp; = &nbsp;
 		wir
+	</li>
+	<li>
+		&ncy;&acy;
+		&nbsp;
+		<i>(r&auml;umlich)</i>
+		&nbsp; = &nbsp;
+		auf
+		/
+		f&uuml;r
+		/
+		zu
+	</li>
+	<li>
+		&ncy;&acy;
+		&khcy;&rcy;&iecy;&ncy;
+		&nbsp; = &nbsp;
+		am Meerrettich
+		/
+		auf den Meerrettich
+	</li>
+	<li>
+		&ncy;&iecy;
+		&nbsp; = &nbsp;
+		kein(e)
+		/
+		nicht
+	</li>
+	<li>
+		&ncy;&ocy;
+		&nbsp; = &nbsp;
+		aber
+		/
+		sondern
+	</li>
+	<li>
+		&ncy;&ocy;&#769;&vcy;&ycy;&jcy;
+		&nbsp; = &nbsp;
+		neu
+	</li>
+	<li>
+		&ncy;&ocy;&#769;&vcy;&ycy;&jcy;
+		&gcy;&ocy;&dcy;
+		&nbsp; = &nbsp;
+		neues Jahr
 	</li>
 	<li>
 		&ncy;&ucy;
@@ -1133,6 +1485,17 @@ tags:
 		na
 		/
 		nun
+	</li>
+	<li>
+		&ncy;&ucy;&#769;&zhcy;&ncy;&ocy;
+		&nbsp;
+		<i>(+ dat.)</i>
+		&nbsp; = &nbsp;
+		<i>(man)</i>
+		muss
+		/
+		<i>(man)</i>
+		soll
 	</li>
 	<li>
 		&ocy;&ncy;
@@ -1172,6 +1535,24 @@ tags:
 		es
 		&nbsp;
 		<i>(n)</i>
+	</li>
+	<li>
+		&ocy;&tcy;
+		&nbsp; = &nbsp;
+		von
+	</li>
+	<li>
+		&pcy;&ocy;&ncy;&icy;&mcy;&acy;&#769;&tcy;&softcy;:
+		&pcy;&ocy;&ncy;&icy;&mcy;&acy;&#769;&yucy;
+		/
+		&pcy;&ocy;&ncy;&icy;&mcy;&acy;&#769;&iecy;&shcy;&softcy;
+		&nbsp; = &nbsp;
+		verstehen:
+		<i>(ich)</i>
+		verstehe
+		/
+		<i>(du)</i>
+		verstehst
 	</li>
 	<li>
 		&pcy;&rcy;&icy;&vcy;&iecy;&#769;&tcy;
@@ -1230,15 +1611,54 @@ tags:
 	</li>
 	<li>
 		&scy;&ucy;&#769;&kcy;&acy;
-		&nbsp; <i>(sg.)</i>
+		&nbsp;
+		<i>(sg.)</i>
+		/
+		&scy;&ucy;&#769;&kcy;&icy;
+		&nbsp;
+		<i>(pl.)</i>
 		&nbsp; = &nbsp;
 		H&uuml;ndin &nbsp; <i>(weibl. Hund)</i>
 	</li>
 	<li>
-		&scy;&ucy;&#769;&kcy;&icy;
-		&nbsp; <i>(pl.)</i>
+		&tcy;&vcy;&ocy;&jcy;
+		&nbsp;
+		<i>(m)</i>
+		/
+		&tcy;&vcy;&ocy;&yacy;&#769;
+		&nbsp;
+		<i>(f)</i>
+		/
+		&tcy;&vcy;&ocy;&iocy;
+		&nbsp;
+		<i>(n)</i>
+		/
+		&tcy;&vcy;&ocy;&icy;&#769;
+		&nbsp;
+		<i>(pl.)</i>
 		&nbsp; = &nbsp;
-		H&uuml;ndinnen &nbsp; <i>(weibl. Hund)</i>
+		dein<i>(e)</i>
+	</li>
+	<li>
+		&tcy;&iecy;&bcy;&iecy;&#769;
+		&nbsp; = &nbsp;
+		dir
+	</li>
+	<li>
+		&tcy;&iecy;&bcy;&iecy;&#769;
+		&mcy;&ocy;&#769;&zhcy;&ncy;&ocy;
+		&nbsp; = &nbsp;
+		du darfst
+		/
+		du kannst
+	</li>
+	<li>
+		&tcy;&iecy;&bcy;&iecy;&#769;
+		&ncy;&ucy;&#769;&zhcy;&ncy;&ocy;
+		&nbsp; = &nbsp;
+		du musst
+		/
+		du sollst
 	</li>
 	<li>
 		&tcy;&iecy;&bcy;&yacy;&#769;
@@ -1397,33 +1817,3 @@ tags:
 		ich
 	</li>
 </ul>
-
-<table border>
-	<tr>
-		<th><center>RUSSISCH</center></th>
-		<th><center>DEUTSCH</center></th>
-	</tr>
-	<tr><td>&cy;</td><td></td></tr>
-	<tr><td>&lcy;&acy;&dcy;&ncy;&ocy; &nbsp; <i>(adv.)</i></td><td>gut / in Ordnung</td></tr>
-	<tr><td>&mcy;&iocy;&rcy;&tcy;&vcy;&acy;&yacy; &vcy;&ocy;&dcy;&acy;</td><td>Leichenwasser / totes Wasser</td></tr>
-	<tr><td>&mcy;&iocy;&rcy;&tcy;&vcy;&acy;&yacy; &zcy;&iecy;&mcy;&lcy;&yacy;</td><td>Graberde / toter Boden / tote Erde / toter Sand</td></tr>
-	<tr><td>&mcy;&iocy;&rcy;&tcy;&vcy;&ycy;&jcy;</td><td>tot</td></tr>
-	<tr><td>&ncy;&acy; &khcy;&rcy;&iecy;&ncy;</td><td>am Meerrettich / auf den Meerrettich</td></tr>
-	<tr><td>&ncy;&acy; &khcy;&ucy;&jcy;</td><td>am Penis / am <span style="filter:blur(3px)" title="Schwanz">Schwanz</span> / auf den Penis / auf den <span style="filter:blur(3px)" title="Schwanz">Schwanz</span></td></tr>
-	<tr><td>&Ncy;&acy;&khcy;&rcy;&iecy;&ncy; &hellip; ?!</td><td>Warum/Wof&uuml;r <i>(verdammt nochmal  / zum <span style="filter:blur(3px)" title="Teufel">Teufel</span>) &hellip; ?!</td></tr>
-	<tr><td>&Ncy;&acy;&khcy;&rcy;&iecy;&ncy;!</td><td><span style="filter:blur(3px)" title="Schei&szlig;e">Schei&szlig;e</span>!</td></tr>
-	<tr><td>&Ncy;&acy;&khcy;&ucy;&jcy;!</td><td><span style="filter:blur(3px)" title="Verpiss">Verpiss</span> dich! / Zum <span style="filter:blur(3px)" title="Teufel">Teufel</span>!</td></tr>
-	<tr><td>&Ncy;&iecy;&tcy;!</td><td>Nein!</td></tr>
-	<tr><td>&ncy;&iecy;</td><td>kein(e) / nicht</td></tr>
-	<tr><td>&ncy;&ocy;&vcy;&ycy;&jcy; &gcy;&ocy;&dcy;</td><td>neues Jahr</td></tr>
-	<tr><td>&Ncy;&ocy;&vcy;&ycy;&jcy; &gcy;&ocy;&dcy;</td><td>Neujahr</td></tr>
-	<tr><td>&ncy;&ocy;&vcy;&ycy;&jcy;</td><td>neu</td></tr>
-	<tr><td>&Pcy;&icy;&dcy;&acy;&rcy;&acy;&scy; &iecy;&bcy;&ucy;&chcy;&icy;&jcy;!</td><td><span style="filter:blur(3px)" title="Schei&szlig;">Schei&szlig;</span>/Verdammte(r/s)/<span style="filter:blur(3px)" title="Verfickte(r/s)">Verfickte(r/s)</span> <span style="filter:blur(3px)" title="Arsch(loch)">Arsch<i>(loch)</i></span>/<span style="filter:blur(3px)" title="Schwuchtel">Schwuchtel</span>!</td></tr>
-	<tr><td>&pcy;&icy;&dcy;&acy;&rcy;&acy;&scy;</td><td><span style="filter:blur(3px)" title="Arsch(loch)">Arsch<i>(loch)</i></span> / <span style="filter:blur(3px)" title="Schwuchtel">Schwuchtel</span></td></tr>
-	<tr><td>&pcy;&icy;&zcy;&dcy;&acy;</td><td><span style="filter:blur(3px)" title="Fotze">Fotze</span> / Muschi / <span style="filter:blur(3px)" title="Votze">Votze</span></td></tr>
-	<tr><td>&Pcy;&ocy;&zhcy;&acy;&lcy;&ucy;&jcy;&scy;&tcy;&acy;!</td><td>Bitte!</td></tr>
-	<tr><td>&Scy; &Bcy;&ocy;&gcy;&ocy;&mcy;!</td><td>Geh mit <b>GOTT</b>! / <b>GOTT</b> beh&uuml;te dich! / <b>GOTT</b> segne dich!</td></tr>
-	<tr><td>&scy; &Bcy;&ocy;&gcy;&ocy;&mcy;</td><td>mit <b>GOTT</b></td></tr>
-	<tr><td>&Scy; &ncy;&ocy;&vcy;&ycy;&mcy; &gcy;&ocy;&dcy;&ocy;&mcy;!</td><td>Frohes neues <i>(Jahr)</i>! / Prosit Neujahr!</td></tr>
-	<tr><td>&Scy;&pcy;&acy;&scy;&icy; &icy; &scy;&ocy;&khcy;&rcy;&acy;&ncy;&icy;!</td><td>Rette und bewahre! / <i>(Be-)</i>Sch&uuml;tze und bewahre!</td></tr>
-</table>
