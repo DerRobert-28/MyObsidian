@@ -73,6 +73,28 @@ tags:
 		Hallo!
 	</li>
 	<li>
+		&Gcy;&ocy;&vcy;&ocy;&rcy;&icy;&#769;&tcy;&iecy;
+		&pcy;&ocy;-&hellip;
+		?
+		&nbsp; = &nbsp;
+		Sprechen Sie
+		&hellip;
+		?
+		&nbsp;
+		<i>(Sprache)</i>
+	</li>
+	<li>
+		&Gcy;&ocy;&vcy;&ocy;&rcy;&icy;&#769;&shcy;&softcy;
+		&pcy;&ocy;-&hellip;
+		?
+		&nbsp; = &nbsp;
+		Sprichst du
+		&hellip;
+		?
+		&nbsp;
+		<i>(Sprache)</i>
+	</li>
+	<li>
 		&Dcy;&acy;!
 		&nbsp; = &nbsp;
 		Ja!
@@ -103,6 +125,16 @@ tags:
 		Guten Tag!
 	</li>
 	<li>
+		&Kcy;&acy;&kcy;
+		&dcy;&iecy;&lcy;&acy;&#769;?
+		/
+		&Kcy;&acy;&kcy;
+		&tcy;&ycy;?
+		&nbsp; = &nbsp;
+		Wie geht's
+		<i>(dir)</i>?
+	</li>
+	<li>
 		&Lcy;&acy;&#769;&dcy;&ncy;&ocy;!
 		&nbsp; = &nbsp;
 		Einverstanden!
@@ -131,6 +163,28 @@ tags:
 		&Pcy;&rcy;&icy;&vcy;&iecy;&#769;&tcy;!
 		&nbsp; = &nbsp;
 		Hallo!
+	</li>
+	<li>
+		&Scy;&kcy;&acy;&zhcy;&icy;&#769;,
+		&pcy;&ocy;&zhcy;&acy;&#769;&lcy;&ucy;&jcy;&scy;&tcy;&acy;,
+		&hellip;
+		!
+		&nbsp; = &nbsp;
+		Bitte,
+		sag
+		&hellip;
+		!
+	</li>
+	<li>
+		&Scy;&kcy;&acy;&zhcy;&icy;&#769;&tcy;&iecy;,
+		&pcy;&ocy;&zhcy;&acy;&#769;&lcy;&ucy;&jcy;&scy;&tcy;&acy;,
+		&hellip;
+		!
+		&nbsp; = &nbsp;
+		Bitte,
+		sagen Sie,
+		&hellip;
+		!
 	</li>
 	<li>
 		&Scy;&pcy;&ocy;&kcy;&ocy;&#769;&jcy;&ncy;&ocy;&jcy;
@@ -812,6 +866,765 @@ tags:
 		Zum <span style="filter:blur(3px)" title="Teufel">Teufel</span>!
 	</li>
 </ul>
+<hr>
+<h1>
+	Adjektive
+	/
+	Adverben
+</h1>
+<ul>
+	<li>
+		&acy;&ncy;&gcy;&lcy;&icy;&#769;&jcy;&scy;&kcy;&icy;&jcy;
+		&nbsp; = &nbsp;
+		englisch
+	</li>
+	<li>
+		&dcy;&ocy;&#769;&bcy;&rcy;&ycy;&jcy;
+		&nbsp; = &nbsp;
+		angenehm
+		/
+		brav
+		/
+		gut
+		/
+		gutherzig
+		/
+		gutm&uuml;tig
+	</li>
+	<li>
+		&gcy;&dcy;&iecy;
+		&nbsp; = &nbsp;
+		wo
+	</li>
+	<li>
+		&gcy;&iecy;&rcy;&mcy;&acy;&#769;&ncy;&scy;&kcy;&icy;&jcy;
+		&nbsp; = &nbsp;
+		deutsch
+		&nbsp;
+		<i>(Land)</i>
+	</li>
+	<li>
+		&zcy;&lcy;&ocy;&jcy;
+		&nbsp;
+		<i>(m)</i>
+		/
+		&zcy;&lcy;&acy;&#769;&yacy;
+		&nbsp;
+		<i>(f)</i>
+		/
+		&zcy;&lcy;&ocy;&#769;&iecy;
+		&nbsp;
+		<i>(n)</i>
+		/
+		&zcy;&lcy;&ycy;&#769;&iecy;
+		&nbsp;
+		<i>(pl.)</i>
+		&nbsp; = &nbsp;
+		arg
+		/
+		b&ouml;se
+		/
+		<span style="filter:blur(3px)" title="teuflisch">teuflisch</span>
+		/
+		&uuml;bel
+		/
+		zornig
+	</li>
+	<li>
+		&kcy;&acy;&kcy;
+		&nbsp; = &nbsp;
+		als
+		/
+		wie
+	</li>
+	<li>
+		&kcy;&rcy;&iecy;&#769;&scy;&tcy;&ncy;&ycy;&jcy;
+		&nbsp; = &nbsp;
+		kreuz&hellip;
+		/
+		Kreuz&hellip;
+	</li>
+	<li>
+		&kcy;&rcy;&acy;&scy;&icy;&#769;&vcy;&ycy;&jcy;
+		&nbsp; = &nbsp;
+		gutaussehend
+		/
+		h&uuml;bsch
+		/
+		sch&ouml;n
+	</li>
+	<li>
+		&lcy;&acy;&#769;&dcy;&ncy;&ocy;
+		&nbsp;
+		<i>(adv.)</i>
+		&nbsp; = &nbsp;
+		gut
+		/
+		in Ordnung
+	</li>
+	<li>
+		&mcy;&iocy;&rcy;&tcy;&vcy;&ycy;&jcy;
+		&nbsp; = &nbsp;
+		tot
+	</li>
+	<li>
+		&ncy;&iecy;
+		&nbsp; = &nbsp;
+		kein(e)
+		/
+		nicht
+	</li>
+	<li>
+		&ncy;&iecy;&mcy;&iecy;&#769;&tscy;&kcy;&icy;&jcy;
+		&nbsp; = &nbsp;
+		deutsch
+		&nbsp;
+		<i>(Sprache)</i>
+	</li>
+	<li>
+		&ncy;&ocy;
+		&nbsp; = &nbsp;
+		aber
+		/
+		sondern
+	</li>
+	<li>
+		&ncy;&ocy;&#769;&vcy;&ycy;&jcy;
+		&nbsp; = &nbsp;
+		neu
+	</li>
+	<li>
+		&ncy;&ucy;
+		&nbsp; = &nbsp;
+		ach
+		/
+		jetzt
+		/
+		na
+		/
+		nun
+	</li>
+	<li>
+		&rcy;&ocy;&scy;&scy;&icy;&#769;&jcy;&scy;&kcy;&icy;&jcy;
+		&nbsp; = &nbsp;
+		russisch
+		&nbsp;
+		<i>(Land)</i>
+	</li>
+	<li>
+		&rcy;&ucy;&#769;&scy;&scy;&kcy;&icy;&jcy;
+		&nbsp; = &nbsp;
+		russisch
+		&nbsp;
+		<i>(Sprache)</i>
+	</li>
+	<li>
+		&scy;&pcy;&ocy;&kcy;&ocy;&#769;&jcy;&ncy;&ycy;&jcy;
+		&nbsp; = &nbsp;
+		gelassen
+		/
+		gleichm&uuml;tig
+		/
+		gut
+		/
+		ruhig
+		/
+		still
+		/
+		ungest&ouml;rt
+	</li>
+	<li>
+		&tcy;&acy;&kcy;
+		&nbsp; = &nbsp;
+		also
+		/
+		derart
+		/
+		derma&szlig;en
+		/
+		so
+	</li>
+	<li>
+		&tcy;&ucy;&pcy;&ocy;&rcy;&ycy;&#769;&lcy;&ycy;&jcy;
+		&nbsp; = &nbsp;
+		begriffsstutzig
+		/
+		<span style="filter:blur(3px)" title="beknackt">beknackt</span>
+		/
+		bescheuert
+		/
+		beschr&auml;nkt
+		/
+		<i>(geistig)</i>
+		minderbemittelt
+		/
+		grottendoof
+		/
+		strohdoof
+		/
+		strohdumm
+		/
+		strunzdumm
+		/
+		unterbelichtet
+	</li>
+	<li>
+		&khcy;&ocy;&rcy;&ocy;&#769;&shcy;&icy;&jcy;
+		&nbsp;
+		<i>(adj.)</i>
+		&nbsp; = &nbsp;
+		gut
+	</li>
+	<li>
+		&khcy;&ocy;&rcy;&ocy;&shcy;&ocy;&#769;
+		&nbsp; = &nbsp;
+		<i>(adv.)</i>
+		gut
+	</li>
+</ul>
+<br>
+<h1>Eigennamen / Substantive</h1>
+<ul>
+	<li>
+		&acy;&vcy;&tcy;&ocy;&mcy;&ocy;&bcy;&icy;&#769;&lcy;&softcy;
+		&nbsp; = &nbsp;
+		Auto<i>(mobil)</i>
+		/
+		<i>(Kraft-)</i>Fahrzeug
+		/
+		Kraftwagen
+	</li>
+	<li>
+		&Acy;&#769;&ncy;&gcy;&lcy;&icy;&yacy;
+		&nbsp; = &nbsp;
+		England
+	</li>
+	<li>
+		&vcy;&rcy;&iecy;&#769;&mcy;&yacy;
+		&nbsp; = &nbsp;
+		Dauer
+		/
+		Uhrzeit
+		/
+		Weile
+		/
+		Zeit
+	</li>
+	<li>
+		&Gcy;&iecy;&rcy;&mcy;&acy;&#769;&ncy;&icy;&yacy;
+		/
+		&Ncy;&iecy;&mcy;&iecy;&#769;&tcy;&chcy;&icy;&ncy;&acy;
+		/
+		&Ncy;&iecy;&mcy;&iocy;&tcy;&chcy;&icy;&ncy;&acy;
+		&nbsp; = &nbsp;
+		Deutschland
+	</li>
+	<li>
+		&gcy;&lcy;&acy;&zcy;
+		/
+		&ocy;&#769;&kcy;&ocy;
+		&nbsp;
+		<i>(sg.)</i>
+		&nbsp; = &nbsp;
+		Auge
+	</li>
+	<li>
+		&gcy;&lcy;&acy;&zcy;&acy;&#769;
+		/
+		&ocy;&#769;&chcy;&icy;
+		&nbsp;
+		<i>(pl.)</i>
+		&nbsp; = &nbsp;
+		Augen
+		/
+		Blick
+		/
+		Schauen
+	</li>
+	<li>
+		&gcy;&ocy;&dcy;
+		&nbsp; = &nbsp;
+		Jahr
+	</li>
+	<li>
+		&gcy;&rcy;&acy;&mcy;&acy;&#769;&tcy;&kcy;&acy;
+		&nbsp; = &nbsp;
+		<i>(Grammatik-)</i>Buch
+	</li>
+	<li>
+		&zcy;&acy;&pcy;&icy;&#769;&scy;&kcy;&acy;
+		&nbsp; = &nbsp;
+		Hinweis
+		/
+		Notiz
+		/
+		Zettel
+	</li>
+	<li>
+		&zcy;&iecy;&mcy;&lcy;&yacy;&#769;
+		&nbsp; = &nbsp;
+		Boden
+		/
+		Erde
+		/
+		Sand
+	</li>
+	<li>
+		&mcy;&acy;&shcy;&icy;&#769;&ncy;&acy;
+		&nbsp; = &nbsp;
+		Auto<i>(mobil)</i>
+		/
+		Maschine
+	</li>
+	<li>
+		&mcy;&icy;&#769;&lcy;&ocy;&scy;&tcy;&softcy;
+		&nbsp; = &nbsp;
+		Barmherzigkeit
+		/
+		Gnade
+		/
+		Gunst
+	</li>
+	<li>
+		&mcy;&icy;&ncy;&ucy;&#769;&tcy;&acy;
+		&nbsp;
+		<i>(sg.)</i>
+		/
+		&mcy;&icy;&ncy;&ucy;&#769;&tcy;&ycy;
+		&nbsp;
+		<i>(pl.)</i>
+		&nbsp; = &nbsp;
+		Minute
+	</li>
+	<li>
+		&mcy;&icy;&rcy;
+		&nbsp; = &nbsp;
+		Friede<i>(n)</i>
+		/
+		Welt
+	</li>
+	<li>
+		&Mcy;&ocy;&scy;&kcy;&vcy;&acy;&#769;
+		&nbsp; = &nbsp;
+		Moskau
+	</li>
+	<li>
+		&ncy;&iecy;&mcy;&iecy;&#769;&tcy;&chcy;&icy;&ncy;&acy;
+		/
+		&ncy;&iecy;&mcy;&iocy;&tcy;&chcy;&icy;&ncy;&acy;
+		&nbsp; = &nbsp;
+		Deutschland
+		/
+		Deutschtum
+	</li>
+	<li>
+		&Ncy;&ocy;&#769;&vcy;&gcy;&ocy;&rcy;&ocy;&dcy;
+		&nbsp; = &nbsp;
+		Neustadt
+	</li>
+	<li>
+		&pcy;&rcy;&icy;&vcy;&iecy;&#769;&tcy;
+		&nbsp; = &nbsp;
+		Gru&szlig;
+	</li>
+	<li>
+		&rcy;&ocy;&#769;&dcy;&icy;&ncy;&acy;
+		&nbsp; = &nbsp;
+		Geburtsland
+		/
+		Heimat
+		/
+		Mutterland
+		/
+		Ursprungsland
+		/
+		Vaterland
+		/
+		Wurzeln
+	</li>
+	<li>
+		&Rcy;&ocy;&scy;&scy;&icy;&#769;&yacy;
+		&nbsp; = &nbsp;
+		Russland
+	</li>
+	<li>
+		&scy;&vcy;&iecy;&tcy;
+		&nbsp; = &nbsp;
+		Gesellschaft
+		/
+		Licht
+		/
+		Welt
+	</li>
+	<li>
+		&scy;&iecy;&kcy;&ucy;&#769;&ncy;&dcy;&acy;
+		&nbsp;
+		<i>(sg.)</i>
+		/
+		&scy;&iecy;&kcy;&ucy;&#769;&ncy;&dcy;&ycy;
+		&nbsp;
+		<i>(pl.)</i>
+		&nbsp; = &nbsp;
+		Sekunde
+	</li>
+	<li>
+		&scy;&ucy;&#769;&kcy;&acy;
+		&nbsp;
+		<i>(sg.)</i>
+		/
+		&scy;&ucy;&#769;&kcy;&icy;
+		&nbsp;
+		<i>(pl.)</i>
+		&nbsp; = &nbsp;
+		H&uuml;ndin &nbsp; <i>(weibl. Hund)</i>
+	</li>
+	<li>
+		&khcy;&ocy;&dcy;
+		&nbsp; = &nbsp;
+		Gang
+		/
+		Gehen
+		/
+		Lauf<i>(en)</i>
+	</li>
+	<li>
+		&chcy;&acy;&scy;
+		&nbsp;
+		<i>(sg.)</i>
+		/
+		&chcy;&acy;&scy;&ycy;&#769;
+		&nbsp;
+		<i>(pl.)</i>
+		&nbsp; = &nbsp;
+		Stunde
+	</li>
+</ul>
+<br>
+<h1>Pronomen</h1>
+<ul>
+	<li>
+		&vcy;&ycy;
+		&nbsp; = &nbsp;
+		ihr
+		&nbsp;
+		<i>(pl.)</i>
+	</li>
+	<li>
+		&Vcy;&ycy;
+		&nbsp;
+		<i>(Anrede)</i>
+		&nbsp; = &nbsp;
+		Sie
+	</li>
+	<li>
+		&kcy;&tcy;&ocy;
+		&nbsp; = &nbsp;
+		wer
+	</li>
+	<li>
+		&mcy;&iecy;&ncy;&yacy;&#769;
+		&nbsp; = &nbsp;
+		mich
+	</li>
+	<li>
+		&mcy;&ncy;&iecy;
+		&nbsp; = &nbsp;
+		mir
+	</li>
+	<li>
+		&mcy;&ocy;&jcy;
+		&nbsp;
+		<i>(m)</i>
+		/
+		&mcy;&ocy;&yacy;&#769;
+		&nbsp;
+		<i>(f)</i>
+		/
+		&mcy;&ocy;&iocy;
+		&nbsp;
+		<i>(n)</i>
+		/
+		&mcy;&ocy;&icy;&#769;
+		&nbsp;
+		<i>(pl.)</i>
+		&nbsp; = &nbsp;
+		mein<i>(e)</i>
+	</li>
+	<li>
+		&mcy;&ycy;
+		&nbsp; = &nbsp;
+		wir
+	</li>
+	<li>
+		&ocy;&ncy;
+		&nbsp;
+		<i>(sg.)</i>
+		/
+		&ocy;&ncy;&icy;&#769;
+		&nbsp;
+		<i>(pl.)</i>
+		&nbsp; = &nbsp;
+		er
+		&nbsp;
+		<i>(m)</i>
+	</li>
+	<li>
+		&ocy;&ncy;&acy;&#769;
+		&nbsp;
+		<i>(sg.)</i>
+		/
+		&ocy;&ncy;&icy;&#769;
+		&nbsp;
+		<i>(pl.)</i>
+		&nbsp; = &nbsp;
+		sie
+		&nbsp;
+		<i>(f)</i>
+	</li>
+	<li>
+		&ocy;&ncy;&ocy;&#769;
+		&nbsp;
+		<i>(sg.)</i>
+		/
+		&ocy;&ncy;&icy;&#769;
+		&nbsp;
+		<i>(pl.)</i>
+		&nbsp; = &nbsp;
+		es
+		&nbsp;
+		<i>(n)</i>
+	</li>
+	<li>
+		&tcy;&vcy;&ocy;&jcy;
+		&nbsp;
+		<i>(m)</i>
+		/
+		&tcy;&vcy;&ocy;&yacy;&#769;
+		&nbsp;
+		<i>(f)</i>
+		/
+		&tcy;&vcy;&ocy;&iocy;
+		&nbsp;
+		<i>(n)</i>
+		/
+		&tcy;&vcy;&ocy;&icy;&#769;
+		&nbsp;
+		<i>(pl.)</i>
+		&nbsp; = &nbsp;
+		dein<i>(e)</i>
+	</li>
+	<li>
+		&tcy;&iecy;&bcy;&iecy;&#769;
+		&nbsp; = &nbsp;
+		dir
+	</li>
+	<li>
+		&tcy;&iecy;&bcy;&yacy;&#769;
+		&nbsp; = &nbsp;
+		dich
+	</li>
+	<li>
+		&tcy;&ycy;
+		&nbsp; = &nbsp;
+		du
+	</li>
+	<li>
+		&chcy;&tcy;&ocy;
+		&nbsp; = &nbsp;
+		was
+	</li>
+	<li>
+		&ecy;&#769;&tcy;&acy;
+		&nbsp;
+		<i>(sg.)</i>
+		/
+		&ecy;&#769;&tcy;&icy;
+		&nbsp;
+		<i>(pl.)</i>
+		&nbsp; = &nbsp;
+		diese
+		&nbsp;
+		<i>(f)</i>
+	</li>
+	<li>
+		&ecy;&#769;&tcy;&ocy;
+		&nbsp;
+		<i>(sg.)</i>
+		/
+		&ecy;&#769;&tcy;&icy;
+		&nbsp;
+		<i>(pl.)</i>
+		&nbsp; = &nbsp;
+		dies
+		/
+		dieses
+		&nbsp;
+		<i>(n)</i>
+	</li>
+	<li>
+		&ecy;&#769;&tcy;&ocy;&tcy;
+		&nbsp;
+		<i>(sg.)</i>
+		/
+		&ecy;&#769;&tcy;&icy;
+		&nbsp;
+		<i>(pl.)</i>
+		&nbsp; = &nbsp;
+		diese
+		&nbsp;
+		<i>(m)</i>
+	</li>
+	<li>
+		&yacy;
+		&nbsp; = &nbsp;
+		ich
+	</li>
+</ul>
+<br>
+<h1>Verben</h1>
+<ul>
+	<li>
+		&gcy;&ocy;&vcy;&ocy;&rcy;&icy;&#769;&tcy;&softcy;:
+		&gcy;&ocy;&vcy;&ocy;&rcy;&yucy;&#769;
+		/
+		&gcy;&ocy;&vcy;&ocy;&rcy;&icy;&#769;&shcy;&softcy;
+		&nbsp; = &nbsp;
+		sprechen:
+		<i>(ich)</i>
+		spreche
+		/
+		<i>(du)</i>
+		sprichst
+	</li>
+	<li>
+		&Dcy;&acy;&vcy;&acy;&#769;&jcy;!
+		&nbsp; = &nbsp;
+		Lass uns!
+		/
+		Los!
+	</li>
+	<li>
+		&iecy;&scy;&tcy;&softcy;
+		&nbsp; = &nbsp;
+		<i>(es)</i>
+		ist
+	</li>
+	<li>
+		&zcy;&ncy;&acy;&tcy;&softcy;:
+		&zcy;&ncy;&acy;&#769;&yucy;
+		/
+		&zcy;&ncy;&acy;&#769;&iecy;&shcy;&softcy;
+		&nbsp; = &nbsp;
+		wissen:
+		<i>(ich)</i>
+		wei&szlig;
+		/
+		<i>(du)</i>
+		wei&szlig;t
+	</li>
+	<li>
+		&mcy;&ncy;&iecy;
+		&mcy;&ocy;&#769;&zhcy;&ncy;&ocy;
+		&nbsp; = &nbsp;
+		ich darf
+		/
+		ich kann
+	</li>
+	<li>
+		&mcy;&ncy;&iecy;
+		&ncy;&ucy;&#769;&zhcy;&ncy;&ocy;
+		&nbsp; = &nbsp;
+		ich muss
+		/
+		ich soll
+	</li>
+	<li>
+		&mcy;&ocy;&#769;&zhcy;&ncy;&ocy;
+		&nbsp;
+		<i>(+ dat.)</i>
+		&nbsp; = &nbsp;
+		<i>(man)</i>
+		darf
+		/
+		<i>(man)</i>
+		kann
+	</li>
+	<li>
+		&ncy;&ucy;&#769;&zhcy;&ncy;&ocy;
+		&nbsp;
+		<i>(+ dat.)</i>
+		&nbsp; = &nbsp;
+		<i>(man)</i>
+		muss
+		/
+		<i>(man)</i>
+		soll
+	</li>
+	<li>
+		&pcy;&ocy;&ncy;&icy;&mcy;&acy;&#769;&tcy;&softcy;:
+		&pcy;&ocy;&ncy;&icy;&mcy;&acy;&#769;&yucy;
+		/
+		&pcy;&ocy;&ncy;&icy;&mcy;&acy;&#769;&iecy;&shcy;&softcy;
+		&nbsp; = &nbsp;
+		verstehen:
+		<i>(ich)</i>
+		verstehe
+		/
+		<i>(du)</i>
+		verstehst
+	</li>
+	<li>
+		&pcy;&rcy;&ocy;&scy;&icy;&#769;&tcy;&softcy;:
+		&pcy;&rcy;&ocy;&shcy;&ucy;&#769;
+		/
+		&pcy;&rcy;&ocy;&#769;&scy;&icy;&shcy;&softcy;
+		&nbsp; = &nbsp;
+		<i>(er)</i>bitten:
+		<i>(ich)</i>
+		<i>(er)</i>bitte
+		/
+		<i>(du)</i>
+		<i>(er)</i>bittest
+	</li>
+	<li>
+		&scy;&kcy;&acy;&zcy;&acy;&#769;&tcy;&softcy;:
+		&scy;&kcy;&acy;&zhcy;&ucy;&#769;
+		/
+		&scy;&kcy;&acy;&#769;&zhcy;&iecy;&shcy;&softcy;
+		&nbsp; = &nbsp;
+		sagen:
+		<i>(ich)</i>
+		sage
+		/
+		<i>(du)</i>
+		sagst
+	</li>
+	<li>
+		&Scy;&tcy;&ocy;&jcy;!
+		&nbsp; = &nbsp;
+		Halt!
+		/
+		Hiergeblieben!
+		/
+		Stop!
+	</li>
+	<li>
+		&tcy;&iecy;&bcy;&iecy;&#769;
+		&mcy;&ocy;&#769;&zhcy;&ncy;&ocy;
+		&nbsp; = &nbsp;
+		du darfst
+		/
+		du kannst
+	</li>
+	<li>
+		&tcy;&iecy;&bcy;&iecy;&#769;
+		&ncy;&ucy;&#769;&zhcy;&ncy;&ocy;
+		&nbsp; = &nbsp;
+		du musst
+		/
+		du sollst
+	</li>
+</ul>
 <br>
 <h1>Zahlen</h1>
 <ul>
@@ -1117,7 +1930,7 @@ tags:
 		&hellip;
 	</li>
 </ul>
-<br>
+<hr>
 <h1>sonstiges &hellip;</h1>
 <ul>
 	<li>
@@ -1143,114 +1956,12 @@ tags:
 		Oh weh!
 	</li>
 	<li>
-		&vcy;&rcy;&iecy;&#769;&mcy;&yacy;
-		&nbsp; = &nbsp;
-		Dauer
-		/
-		Uhrzeit
-		/
-		Weile
-		/
-		Zeit
-	</li>
-	<li>
-		&vcy;&ycy;
-		&nbsp; = &nbsp;
-		ihr
-		&nbsp;
-		<i>(pl.)</i>
-	</li>
-	<li>
-		&Vcy;&ycy;
-		&nbsp;
-		<i>(Anrede)</i>
-		&nbsp; = &nbsp;
-		Sie
-	</li>
-	<li>
-		&gcy;&dcy;&iecy;
-		&nbsp; = &nbsp;
-		wo
-	</li>
-		<li>
-		&gcy;&lcy;&acy;&zcy;
-		/
-		&ocy;&#769;&kcy;&ocy;
-		&nbsp;
-		<i>(sg.)</i>
-		&nbsp; = &nbsp;
-		Auge
-	</li>
-	<li>
-		&gcy;&lcy;&acy;&zcy;&acy;&#769;
-		/
-		&ocy;&#769;&chcy;&icy;
-		&nbsp;
-		<i>(pl.)</i>
-		&nbsp; = &nbsp;
-		Augen
-		/
-		Blick
-		/
-		Schauen
-	</li>
-	<li>
-		&gcy;&ocy;&vcy;&ocy;&rcy;&icy;&#769;&tcy;&softcy;:
-		&gcy;&ocy;&vcy;&ocy;&rcy;&yucy;&#769;
-		/
-		&gcy;&ocy;&vcy;&ocy;&rcy;&icy;&#769;&shcy;&softcy;
-		&nbsp; = &nbsp;
-		sprechen:
-		<i>(ich)</i>
-		spreche
-		/
-		<i>(du)</i>
-		sprichst
-	</li>
-	<li>
-		&gcy;&ocy;&dcy;
-		&nbsp; = &nbsp;
-		Jahr
-	</li>
-	<li>
-		&gcy;&rcy;&acy;&mcy;&acy;&#769;&tcy;&kcy;&acy;
-		&nbsp; = &nbsp;
-		<i>(Grammatik-)</i>Buch
-	</li>
-	<li>
-		&Dcy;&acy;&vcy;&acy;&#769;&jcy;
-		(&hellip; !)
-		&nbsp; = &nbsp;
-		Lass uns ... !
-		/
-		Los, ... !
-	</li>
-	<li>
 		&dcy;&ocy;
 		&nbsp; = &nbsp;
 		bis
 		<i>(zu)</i>
 		/
 		vor
-	</li>
-	<li>
-		&dcy;&ocy;&#769;&bcy;&rcy;&ycy;&jcy;
-		&nbsp; = &nbsp;
-		angenehm
-		/
-		brav
-		/
-		gut
-		/
-		gutherzig
-		/
-		gutm&uuml;tig
-	</li>
-	<li>
-		&iecy;&scy;&tcy;&softcy;
-		&nbsp; = &nbsp;
-		<i>(es)</i>
-		ist
 	</li>
 	<li>
 		&zcy;&acy;
@@ -1275,64 +1986,6 @@ tags:
 		zugunsten
 	</li>
 	<li>
-		&zcy;&acy;&pcy;&icy;&#769;&scy;&kcy;&acy;
-		&nbsp; = &nbsp;
-		Hinweis
-		/
-		Notiz
-		/
-		Zettel
-	</li>
-	<li>
-		&zcy;&iecy;&mcy;&lcy;&yacy;&#769;
-		&nbsp; = &nbsp;
-		Boden
-		/
-		Erde
-		/
-		Sand
-	</li>
-	<li>
-		&zcy;&lcy;&ocy;&jcy;
-		&nbsp;
-		<i>(m)</i>
-		/
-		&zcy;&lcy;&acy;&#769;&yacy;
-		&nbsp;
-		<i>(f)</i>
-		/
-		&zcy;&lcy;&ocy;&#769;&iecy;
-		&nbsp;
-		<i>(n)</i>
-		/
-		&zcy;&lcy;&ycy;&#769;&iecy;
-		&nbsp;
-		<i>(pl.)</i>
-		&nbsp; = &nbsp;
-		arg
-		/
-		b&ouml;se
-		/
-		<span style="filter:blur(3px)" title="teuflisch">teuflisch</span>
-		/
-		&uuml;bel
-		/
-		zornig
-	</li>
-	<li>
-		&zcy;&ncy;&acy;&tcy;&softcy;:
-		&zcy;&ncy;&acy;&#769;&yucy;
-		/
-		&zcy;&ncy;&acy;&#769;&iecy;&shcy;&softcy;
-		&nbsp; = &nbsp;
-		wissen:
-		<i>(ich)</i>
-		wei&szlig;
-		/
-		<i>(du)</i>
-		wei&szlig;t
-	</li>
-	<li>
 		&icy;
 		&nbsp; = &nbsp;
 		auch
@@ -1340,97 +1993,11 @@ tags:
 		und
 	</li>
 	<li>
-		&kcy;&rcy;&iecy;&#769;&scy;&tcy;&ncy;&ycy;&jcy;
+		&icy;&zcy;
 		&nbsp; = &nbsp;
-		kreuz&hellip;
+		aus
 		/
-		Kreuz&hellip;
-	</li>
-	<li>
-		&lcy;&acy;&#769;&dcy;&ncy;&ocy;
-		&nbsp;
-		<i>(adv.)</i>
-		&nbsp; = &nbsp;
-		gut
-		/
-		in Ordnung
-	</li>
-	<li>
-		&mcy;&iecy;&ncy;&yacy;&#769;
-		&nbsp; = &nbsp;
-		mich
-	</li>
-	<li>
-		&mcy;&iocy;&rcy;&tcy;&vcy;&ycy;&jcy;
-		&nbsp; = &nbsp;
-		tot
-	</li>
-	<li>
-		&mcy;&icy;&ncy;&ucy;&#769;&tcy;&acy;
-		&nbsp;
-		<i>(sg.)</i>
-		/
-		&mcy;&icy;&ncy;&ucy;&#769;&tcy;&ycy;
-		&nbsp;
-		<i>(pl.)</i>
-		&nbsp; = &nbsp;
-		Minute
-	</li>
-	<li>
-		&mcy;&ncy;&iecy;
-		&nbsp; = &nbsp;
-		mir
-	</li>
-	<li>
-		&mcy;&ncy;&iecy;
-		&mcy;&ocy;&#769;&zhcy;&ncy;&ocy;
-		&nbsp; = &nbsp;
-		ich darf
-		/
-		ich kann
-	</li>
-	<li>
-		&mcy;&ncy;&iecy;
-		&ncy;&ucy;&#769;&zhcy;&ncy;&ocy;
-		&nbsp; = &nbsp;
-		ich muss
-		/
-		ich soll
-	</li>
-	<li>
-		&mcy;&ocy;&#769;&zhcy;&ncy;&ocy;
-		&nbsp;
-		<i>(+ dat.)</i>
-		&nbsp; = &nbsp;
-		<i>(man)</i>
-		darf
-		/
-		<i>(man)</i>
-		kann
-	</li>
-	<li>
-		&mcy;&ocy;&jcy;
-		&nbsp;
-		<i>(m)</i>
-		/
-		&mcy;&ocy;&yacy;&#769;
-		&nbsp;
-		<i>(f)</i>
-		/
-		&mcy;&ocy;&iocy;
-		&nbsp;
-		<i>(n)</i>
-		/
-		&mcy;&ocy;&icy;&#769;
-		&nbsp;
-		<i>(pl.)</i>
-		&nbsp; = &nbsp;
-		mein<i>(e)</i>
-	</li>
-	<li>
-		&mcy;&ycy;
-		&nbsp; = &nbsp;
-		wir
+		von
 	</li>
 	<li>
 		&ncy;&acy;
@@ -1452,90 +2019,10 @@ tags:
 		auf den Meerrettich
 	</li>
 	<li>
-		&ncy;&iecy;
-		&nbsp; = &nbsp;
-		kein(e)
-		/
-		nicht
-	</li>
-	<li>
-		&ncy;&ocy;
-		&nbsp; = &nbsp;
-		aber
-		/
-		sondern
-	</li>
-	<li>
-		&ncy;&ocy;&#769;&vcy;&ycy;&jcy;
-		&nbsp; = &nbsp;
-		neu
-	</li>
-	<li>
 		&ncy;&ocy;&#769;&vcy;&ycy;&jcy;
 		&gcy;&ocy;&dcy;
 		&nbsp; = &nbsp;
 		neues Jahr
-	</li>
-	<li>
-		&ncy;&ucy;
-		&nbsp; = &nbsp;
-		ach
-		/
-		jetzt
-		/
-		na
-		/
-		nun
-	</li>
-	<li>
-		&ncy;&ucy;&#769;&zhcy;&ncy;&ocy;
-		&nbsp;
-		<i>(+ dat.)</i>
-		&nbsp; = &nbsp;
-		<i>(man)</i>
-		muss
-		/
-		<i>(man)</i>
-		soll
-	</li>
-	<li>
-		&ocy;&ncy;
-		&nbsp;
-		<i>(sg.)</i>
-		/
-		&ocy;&ncy;&icy;&#769;
-		&nbsp;
-		<i>(pl.)</i>
-		&nbsp; = &nbsp;
-		er
-		&nbsp;
-		<i>(m)</i>
-	</li>
-	<li>
-		&ocy;&ncy;&acy;&#769;
-		&nbsp;
-		<i>(sg.)</i>
-		/
-		&ocy;&ncy;&icy;&#769;
-		&nbsp;
-		<i>(pl.)</i>
-		&nbsp; = &nbsp;
-		sie
-		&nbsp;
-		<i>(f)</i>
-	</li>
-	<li>
-		&ocy;&ncy;&ocy;&#769;
-		&nbsp;
-		<i>(sg.)</i>
-		/
-		&ocy;&ncy;&icy;&#769;
-		&nbsp;
-		<i>(pl.)</i>
-		&nbsp; = &nbsp;
-		es
-		&nbsp;
-		<i>(n)</i>
 	</li>
 	<li>
 		&ocy;&tcy;
@@ -1543,157 +2030,26 @@ tags:
 		von
 	</li>
 	<li>
-		&pcy;&ocy;&ncy;&icy;&mcy;&acy;&#769;&tcy;&softcy;:
-		&pcy;&ocy;&ncy;&icy;&mcy;&acy;&#769;&yucy;
-		/
-		&pcy;&ocy;&ncy;&icy;&mcy;&acy;&#769;&iecy;&shcy;&softcy;
+		&pcy;&ocy;
 		&nbsp; = &nbsp;
-		verstehen:
-		<i>(ich)</i>
-		verstehe
+		bis
 		/
-		<i>(du)</i>
-		verstehst
+		durch
+		/
+		per
+		/
+		&uuml;ber
+		/
+		wegen
+		/
+		zufolge
 	</li>
 	<li>
-		&pcy;&rcy;&icy;&vcy;&iecy;&#769;&tcy;
-		&nbsp; = &nbsp;
-		Gru&szlig;
-	</li>
-	<li>
-		&rcy;&ocy;&#769;&dcy;&icy;&ncy;&acy;
-		&nbsp; = &nbsp;
-		Geburtsland
-		/
-		Heimat
-		/
-		Mutterland
-		/
-		Ursprungsland
-		/
-		Vaterland
-		/
-		Wurzeln
-	</li>
-	<li>
-		&scy;&iecy;&kcy;&ucy;&#769;&ncy;&dcy;&acy;
+		&pcy;&ocy;-
 		&nbsp;
-		<i>(sg.)</i>
-		/
-		&scy;&iecy;&kcy;&ucy;&#769;&ncy;&dcy;&ycy;
-		&nbsp;
-		<i>(pl.)</i>
+		<i>(Sprachpartikel)</i>
 		&nbsp; = &nbsp;
-		Sekunde
-	</li>
-	<li>
-		&scy;&pcy;&ocy;&kcy;&ocy;&#769;&jcy;&ncy;&ycy;&jcy;
-		&nbsp; = &nbsp;
-		gelassen
-		/
-		gleichm&uuml;tig
-		/
-		gut
-		/
-		ruhig
-		/
-		still
-		/
-		ungest&ouml;rt
-	</li>
-	<li>
-		&Scy;&tcy;&ocy;&jcy;!
-		&nbsp; = &nbsp;
-		Halt!
-		/
-		Hiergeblieben!
-		/
-		Stop!
-	</li>
-	<li>
-		&scy;&ucy;&#769;&kcy;&acy;
-		&nbsp;
-		<i>(sg.)</i>
-		/
-		&scy;&ucy;&#769;&kcy;&icy;
-		&nbsp;
-		<i>(pl.)</i>
-		&nbsp; = &nbsp;
-		H&uuml;ndin &nbsp; <i>(weibl. Hund)</i>
-	</li>
-	<li>
-		&tcy;&vcy;&ocy;&jcy;
-		&nbsp;
-		<i>(m)</i>
-		/
-		&tcy;&vcy;&ocy;&yacy;&#769;
-		&nbsp;
-		<i>(f)</i>
-		/
-		&tcy;&vcy;&ocy;&iocy;
-		&nbsp;
-		<i>(n)</i>
-		/
-		&tcy;&vcy;&ocy;&icy;&#769;
-		&nbsp;
-		<i>(pl.)</i>
-		&nbsp; = &nbsp;
-		dein<i>(e)</i>
-	</li>
-	<li>
-		&tcy;&iecy;&bcy;&iecy;&#769;
-		&nbsp; = &nbsp;
-		dir
-	</li>
-	<li>
-		&tcy;&iecy;&bcy;&iecy;&#769;
-		&mcy;&ocy;&#769;&zhcy;&ncy;&ocy;
-		&nbsp; = &nbsp;
-		du darfst
-		/
-		du kannst
-	</li>
-	<li>
-		&tcy;&iecy;&bcy;&iecy;&#769;
-		&ncy;&ucy;&#769;&zhcy;&ncy;&ocy;
-		&nbsp; = &nbsp;
-		du musst
-		/
-		du sollst
-	</li>
-	<li>
-		&tcy;&iecy;&bcy;&yacy;&#769;
-		&nbsp; = &nbsp;
-		dich
-	</li>
-	<li>
-		&tcy;&ucy;&pcy;&ocy;&rcy;&ycy;&#769;&lcy;&ycy;&jcy;
-		&nbsp; = &nbsp;
-		begriffsstutzig
-		/
-		<span style="filter:blur(3px)" title="beknackt">beknackt</span>
-		/
-		bescheuert
-		/
-		beschr&auml;nkt
-		/
-		<i>(geistig)</i>
-		minderbemittelt
-		/
-		grottendoof
-		/
-		strohdoof
-		/
-		strohdumm
-		/
-		strunzdumm
-		/
-		unterbelichtet
-	</li>
-	<li>
-		&tcy;&ycy;
-		&nbsp; = &nbsp;
-		du
+		<i>(auf)</i>
 	</li>
 	<li>
 		&ucy;
@@ -1737,84 +2093,5 @@ tags:
 		&nbsp; = &nbsp;
 		Hast du drei Sekunden
 		<i>(Zeit)</i>?
-	</li>
-	<li>
-		&khcy;&ocy;&dcy;
-		&nbsp; = &nbsp;
-		Gang
-		/
-		Gehen
-		/
-		Lauf<i>(en)</i>
-	</li>
-	<li>
-		&khcy;&ocy;&rcy;&ocy;&#769;&shcy;&icy;&jcy;
-		&nbsp;
-		<i>(adj.)</i>
-		&nbsp; = &nbsp;
-		gut
-	</li>
-	<li>
-		&khcy;&ocy;&rcy;&ocy;&shcy;&ocy;&#769;
-		&nbsp; = &nbsp;
-		<i>(adv.)</i>
-		gut
-	</li>
-	<li>
-		&chcy;&acy;&scy;
-		&nbsp;
-		<i>(sg.)</i>
-		/
-		&chcy;&acy;&scy;&ycy;&#769;
-		&nbsp;
-		<i>(pl.)</i>
-		&nbsp; = &nbsp;
-		Stunde
-	</li>
-	<li>
-		&ecy;&#769;&tcy;&acy;
-		&nbsp;
-		<i>(sg.)</i>
-		/
-		&ecy;&#769;&tcy;&icy;
-		&nbsp;
-		<i>(pl.)</i>
-		&nbsp; = &nbsp;
-		diese
-		&nbsp;
-		<i>(f)</i>
-	</li>
-	<li>
-		&ecy;&#769;&tcy;&ocy;
-		&nbsp;
-		<i>(sg.)</i>
-		/
-		&ecy;&#769;&tcy;&icy;
-		&nbsp;
-		<i>(pl.)</i>
-		&nbsp; = &nbsp;
-		dies
-		/
-		dieses
-		&nbsp;
-		<i>(n)</i>
-	</li>
-	<li>
-		&ecy;&#769;&tcy;&ocy;&tcy;
-		&nbsp;
-		<i>(sg.)</i>
-		/
-		&ecy;&#769;&tcy;&icy;
-		&nbsp;
-		<i>(pl.)</i>
-		&nbsp; = &nbsp;
-		diese
-		&nbsp;
-		<i>(m)</i>
-	</li>
-	<li>
-		&yacy;
-		&nbsp; = &nbsp;
-		ich
 	</li>
 </ul>
