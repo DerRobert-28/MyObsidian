@@ -168,6 +168,13 @@ tags:
 		Bitte!
 	</li>
 	<li>
+		&Pcy;&ocy;&kcy;&acy;&#769;!
+		/
+		&Pcy;&ocy;&kcy;&iecy;&#769;&dcy;&acy;!
+		&nbsp; = &nbsp;
+		Tschüs<i>(s)</i>!
+	</li>
+	<li>
 		&Pcy;&rcy;&icy;&vcy;&iecy;&#769;&tcy;!
 		&nbsp; = &nbsp;
 		Hallo!
@@ -1431,6 +1438,15 @@ tags:
 		&mcy;&ycy;
 		&nbsp; = &nbsp;
 		wir
+	</li>
+	<li>
+		&ncy;&iecy;&#769;&chcy;&iecy;&gcy;&ocy;
+		/
+		&ncy;&icy;&chcy;&iecy;&gcy;&ocy;&#769;
+		/
+		&ncy;&icy;&chcy;&tcy;&ocy;&#769;
+		&nbsp; = &nbsp;
+		nichts
 	</li>
 	<li>
 		&ocy;&ncy;
