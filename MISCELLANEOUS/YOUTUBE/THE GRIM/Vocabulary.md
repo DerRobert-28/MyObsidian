@@ -149,6 +149,59 @@ tags:
 	</li>
 </ul>
 
+<h1>
+	Bitten
+	/
+	Positive Zuspr&uuml;che
+</h1>
+<ul>
+	<li>
+		&Dcy;&acy;&jcy;
+		&mcy;&ncy;&iecy;
+		&hellip;
+		&nbsp; = &nbsp;
+		Gib mir ...
+	</li>
+	<li>
+		&Dcy;&acy;&jcy;
+		&mcy;&ncy;&iecy;
+		&tcy;&rcy;&icy;
+		&scy;&iecy;&kcy;&ucy;&#769;&ncy;&dcy;&ycy;!
+		&nbsp; = &nbsp;
+		Gib mir drei Sekunden!
+	</li>
+	<li>
+		&Dcy;&acy;&#769;&jcy;&tcy;&iecy;
+		&mcy;&ncy;&iecy;
+		&hellip;
+		&nbsp; = &nbsp;
+		Geben Sie mir ...
+	</li>
+	<li>
+		&Icy;&dcy;&icy;&#769;
+		&scy;&yucy;&dcy;&acy;&#769;!
+		&nbsp; = &nbsp;
+		Komm her
+		<i>(zu mir)</i>!
+	</li>
+	<li>
+		&YAcy;
+		&lcy;&yucy;&bcy;&lcy;&yucy;&#769;
+		&tcy;&iecy;&bcy;&yacy;&#769;.
+		&nbsp; = &nbsp;
+		Ich liebe dich.
+	</li>
+	<li>
+		&YAcy;
+		&scy;
+		&tcy;&ocy;&bcy;&ocy;&#769;&jcy;.
+		&nbsp; = &nbsp;
+		Ich bin bei dir.
+		/
+		Ich bin f&uuml;r dich da.
+	</li>
+</ul>
+
 <h1>Essen &amp; Trinken</h1>
 <ul>
 	<li>
@@ -307,35 +360,6 @@ tags:
 		&scy;&ycy;&ncy;
 		&nbsp; = &nbsp;
 		Sohn
-	</li>
-</ul>
-
-<h1>
-	Positive Zuspr&uuml;che
-</h1>
-<ul>
-	<li>
-		&Icy;&dcy;&icy;&#769;
-		&scy;&yucy;&dcy;&acy;&#769;!
-		&nbsp; = &nbsp;
-		Komm her
-		<i>(zu mir)</i>!
-	</li>
-	<li>
-		&YAcy;
-		&lcy;&yucy;&bcy;&lcy;&yucy;&#769;
-		&tcy;&iecy;&bcy;&yacy;&#769;.
-		&nbsp; = &nbsp;
-		Ich liebe dich.
-	</li>
-	<li>
-		&YAcy;
-		&scy;
-		&tcy;&ocy;&bcy;&ocy;&#769;&jcy;.
-		&nbsp; = &nbsp;
-		Ich bin bei dir.
-		/
-		Ich bin f&uuml;r dich da.
 	</li>
 </ul>
 
@@ -578,6 +602,73 @@ tags:
 	</li>
 </ul>
 
+<h1>Zahlen</h1>
+<ul>
+	<li>
+		0
+		&nbsp; = &nbsp;
+		&ncy;&ocy;&lcy;&softcy;
+		/
+		&ncy;&ucy;&lcy;&softcy;
+	</li>
+	<li>
+		1
+		&nbsp; = &nbsp;
+		&ocy;&dcy;&icy;&#769;&ncy;
+		/
+		&ocy;&dcy;&ncy;&acy;&#769;
+		/
+		&ocy;&dcy;&ncy;&ocy;&#769;
+	</li>
+	<li>
+		2
+		&nbsp; = &nbsp;
+		&dcy;&vcy;&acy;
+		/
+		&dcy;&vcy;&iecy;
+	</li>
+	<li>
+		3
+		&nbsp; = &nbsp;
+		&tcy;&rcy;&icy;
+	</li>
+	<li>
+		4
+		&nbsp; = &nbsp;
+		&chcy;&iecy;&tcy;&ycy;&#769;&rcy;&iecy;
+	</li>
+	<li>
+		5
+		&nbsp; = &nbsp;
+		&pcy;&yacy;&tcy;&softcy;
+	</li>
+	<li>
+		6
+		&nbsp; = &nbsp;
+		&shcy;&iecy;&scy;&tcy;&softcy;
+	</li>
+	<li>
+		7
+		&nbsp; = &nbsp;
+		&scy;&iecy;&mcy;&softcy;
+	</li>
+	<li>
+		8
+		&nbsp; = &nbsp;
+		&vcy;&ocy;&#769;&scy;&iecy;&mcy;&softcy;
+	</li>
+	<li>
+		9
+		&nbsp; = &nbsp;
+		&dcy;&iecy;&#769;&vcy;&yacy;&tcy;&softcy;
+	</li>
+	<li>
+		10
+		&nbsp; = &nbsp;
+		&dcy;&iecy;&#769;&scy;&yacy;&tcy;&softcy;
+	</li>
+</ul>
+
 <h1>sonstiges &hellip;</h1>
 <ul>
 	<li>
@@ -592,6 +683,31 @@ tags:
 		Autsch!
 		/
 		Oh weh!
+	</li>
+	<li>
+		&vcy;&rcy;&iecy;&#769;&mcy;&yacy;
+		&nbsp; = &nbsp;
+		Dauer
+		/
+		Uhrzeit
+		/
+		Weile
+		/
+		Zeit
+	</li>
+	<li>
+		&vcy;&ycy;
+		&nbsp; = &nbsp;
+		ihr
+		&nbsp;
+		<i>(pl.)</i>
+	</li>
+	<li>
+		&Vcy;&ycy;
+		&nbsp;
+		<i>(Anrede)</i>
+		&nbsp; = &nbsp;
+		Sie
 	</li>
 	<li>
 		&Dcy;&acy;&vcy;&acy;&#769;&jcy;
@@ -686,6 +802,22 @@ tags:
 		Kreuz&hellip;
 	</li>
 	<li>
+		&mcy;&icy;&ncy;&ucy;&#769;&tcy;&acy;
+		&nbsp;
+		<i>(sg.)</i>
+		/
+		&mcy;&icy;&ncy;&ucy;&#769;&tcy;&ycy;
+		&nbsp;
+		<i>(pl.)</i>
+		&nbsp; = &nbsp;
+		Minute
+	</li>
+	<li>
+		&mcy;&ycy;
+		&nbsp; = &nbsp;
+		wir
+	</li>
+	<li>
 		&ncy;&ucy;
 		&nbsp; = &nbsp;
 		ach
@@ -697,9 +829,53 @@ tags:
 		nun
 	</li>
 	<li>
+		&ocy;&ncy;
+		&nbsp;
+		<i>(sg.)</i>
+		/
+		&ocy;&ncy;&icy;&#769;
+		&nbsp;
+		<i>(pl.)</i>
+		&nbsp; = &nbsp;
+		er
+	</li>
+	<li>
+		&ocy;&ncy;&acy;&#769;
+		&nbsp;
+		<i>(sg.)</i>
+		/
+		&ocy;&ncy;&icy;&#769;
+		&nbsp;
+		<i>(pl.)</i>
+		&nbsp; = &nbsp;
+		sie
+	</li>
+	<li>
+		&ocy;&ncy;&ocy;&#769;
+		&nbsp;
+		<i>(sg.)</i>
+		/
+		&ocy;&ncy;&icy;&#769;
+		&nbsp;
+		<i>(pl.)</i>
+		&nbsp; = &nbsp;
+		es
+	</li>
+	<li>
 		&pcy;&rcy;&icy;&vcy;&iecy;&#769;&tcy;
 		&nbsp; = &nbsp;
 		Gru&szlig;
+	</li>
+	<li>
+		&scy;&iecy;&kcy;&ucy;&#769;&ncy;&dcy;&acy;
+		&nbsp;
+		<i>(sg.)</i>
+		/
+		&scy;&iecy;&kcy;&ucy;&#769;&ncy;&dcy;&ycy;
+		&nbsp;
+		<i>(pl.)</i>
+		&nbsp; = &nbsp;
+		Sekunde
 	</li>
 	<li>
 		&scy;&pcy;&ocy;&kcy;&ocy;&#769;&jcy;&ncy;&ycy;&jcy;
@@ -780,6 +956,27 @@ tags:
 		&nbsp; = &nbsp;
 		<i>(adv.)</i>
 		gut
+	</li>
+	<li>
+		&yacy;
+		&nbsp; = &nbsp;
+		ich
+	</li>
+	<li>
+		&tcy;&ycy;
+		&nbsp; = &nbsp;
+		du
+	</li>
+	<li>
+		&chcy;&acy;&scy;
+		&nbsp;
+		<i>(sg.)</i>
+		/
+		&chcy;&acy;&scy;&ycy;&#769;
+		&nbsp;
+		<i>(pl.)</i>
+		&nbsp; = &nbsp;
+		Stunde
 	</li>
 </ul>
 
