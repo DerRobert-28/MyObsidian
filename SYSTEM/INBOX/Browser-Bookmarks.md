@@ -138,6 +138,7 @@ tags:
 	> [Triggerzonex](https://www.tiktok.com/@triggerzonex)
 	> [Ulrike kocht auch](https://www.tiktok.com/@ulrike.kocht.auch)
 	> [Vincent](https://www.tiktok.com/@vinqcent)
+	> [Yasmin](https://www.tiktok.com/@yasmin.denize)
 - [Vimeo](https://vimeo.com/)
 - [YouTube](https://www.youtube.com/)
 	> [Best of Gronkh 2016](https://www.youtube.com/watch?t=269&v=ypV0SGU3CXI&feature=youtu.be)
@@ -596,6 +597,7 @@ tags:
 - [Video Online Schneiden](https://online-video-cutter.com/de/)
 - [Videobolt](https://videobolt.net/templates/intro)
 - [VirusTotal](https://www.virustotal.com/gui/home/upload)
+- [Vizzy.io](https://vizzy.io/)
 - [vTuner Internet Radio](https://vtuner.com/setupapp/guide/asp/BrowseStations/startpage.asp)
 
 ## W

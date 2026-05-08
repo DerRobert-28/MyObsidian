@@ -416,6 +416,17 @@ tags:
 		<i>&quot;Death Note&quot;</i>
 	</li>
 	<li>
+		&dcy;&ucy;&shcy;&acy;&#769;
+		&nbsp; = &nbsp;
+		Busen
+		/
+		Gem&uuml;t
+		/
+		Inneres
+		/
+		Seele
+	</li>
+	<li>
 		&Zcy;&lcy;&ycy;&#769;&iecy;
 		&Gcy;&lcy;&acy;&zcy;&acy;&#769;
 		&nbsp; = &nbsp;
@@ -612,6 +623,41 @@ tags:
 		<span style="filter:blur(3px)" title="Schei&szlig;e">Schei&szlig;e</span>!
 	</li>
 	<li>
+		&gcy;&ocy;&vcy;&ncy;&ocy;&#769;
+		/
+		&dcy;&iecy;&rcy;&softcy;&mcy;&ocy;&#769;
+		&nbsp; = &nbsp;
+		Kot
+		/
+		<span style="filter:blur(3px)" title="Schei&szlig;e">Schei&szlig;e</span>
+	</li>
+	<li>
+		&gcy;&rcy;&yacy;&scy;&ncy;&ucy;&#769;&lcy;&yacy;
+		&nbsp; = &nbsp;
+		Dreckspatz
+		/
+		<span style="filter:blur(3px)" title="Schlampe">Schlampe</span><i>(rin)</i>
+		/
+		Schmierfink
+		/
+		ungepflegte/unordentliche/unsaubere Person
+		/
+	</li>
+	<li>
+		&Gcy;&ocy;&vcy;&ncy;&ocy;&#769;!
+		/
+		&Dcy;&iecy;&rcy;&softcy;&mcy;&ocy;&#769;!
+		/
+		&Pcy;&icy;&zcy;&dcy;&iecy;&#769;&tscy;!
+		&nbsp; = &nbsp;
+		<i>(Komplette)</i>
+		Katastrophe!
+		/
+		<span style="filter:blur(3px)" title="Schei&szlig;e">Schei&szlig;e</span>!
+		/
+		Totales Ende!
+	</li>
+	<li>
 		&Dcy;&acy;
 		&ncy;&ucy;
 		&ncy;&acy;&#769;&khcy;&ucy;&jcy;!
@@ -624,13 +670,9 @@ tags:
 		</i>
 	</li>
 	<li>
-		&dcy;&iecy;&rcy;&softcy;&mcy;&ocy;&#769;
-		/
-		&gcy;&ocy;&vcy;&ncy;&ocy;&#769;
+		&dcy;&iecy;&bcy;&icy;&#769;&lcy;
 		&nbsp; = &nbsp;
-		Kot
-		/
-		<span style="filter:blur(3px)" title="Schei&szlig;e">Schei&szlig;e</span>
+		Vollidiot
 	</li>
 	<li>
 		&dcy;&ucy;&#769;&rcy;&acy;
@@ -695,6 +737,17 @@ tags:
 		Po
 	</li>
 	<li>
+		&zcy;&acy;&scy;&rcy;&acy;&#769;&ncy;&iecy;&tscy;
+		/
+		&rcy;&acy;&zcy;&gcy;&icy;&#769;&lcy;&softcy;&dcy;&yacy;&jcy;
+		&nbsp; = &nbsp;
+		<span style="filter:blur(3px)" title="Hosenschei&szlig;er">Hosenschei&szlig;er</span>
+		/
+		Schlamper
+		/
+		schlampiger Kerl
+	</li>
+	<li>
 		&Icy;&dcy;&icy;&#769;
 		&ncy;&acy;
 		&khcy;&ucy;&jcy;!
@@ -716,6 +769,15 @@ tags:
 		Verschwinde!
 	</li>
 	<li>
+		&kcy;&ucy;&#769;&rcy;&vcy;&acy;
+		&nbsp; = &nbsp;
+		<span style="filter:blur(3px)" title="Hure">Hure</span>
+		/
+		<span style="filter:blur(3px)" title="Nutte">Nutte</span>
+		/
+		<span style="filter:blur(3px)" title="Schlampe">Schlampe</span>
+	</li>
+	<li>
 		&Mcy;&acy;&tcy;&softcy;
 		&tcy;&vcy;&ocy;&yucy;&#769;
 		&iecy;&bcy;&acy;&#769;&lcy;!
@@ -727,6 +789,25 @@ tags:
 		/
 		Ich habe deine Mutter
 		<span style="filter:blur(3px)" title="gefickt">gefickt</span>!
+	</li>
+	<li>
+		&mcy;&ucy;&dcy;&acy;&#769;&kcy;
+		&nbsp; = &nbsp;
+		<span style="filter:blur(3px)" title="Arschloch">Arschloch</span>
+		/
+		Depp
+		/
+		Dummkopf
+		/
+		Idiot
+		/
+		Mistkerl
+		/
+		Pechvogel
+		/
+		Tollpatsch
+		/
+		Trottel
 	</li>
 	<li>
 		&ncy;&acy;
@@ -819,7 +900,9 @@ tags:
 		&nbsp;
 		<i>(pl.)</i>
 		&nbsp; = &nbsp;
-		<span style="filter:blur(3px)" title="Schlampe">Schlampe</span>
+		Mistst&uuml;ck!
+		/
+		<span style="filter:blur(3px)" title="Schlampe">Schlampe</span>!
 	</li>
 	<li>
 		&Scy;&ucy;&#769;&kcy;&acy;
@@ -840,6 +923,35 @@ tags:
 		&tcy;&ucy;&pcy;&ocy;&rcy;&ycy;&#769;&lcy;&ocy;&jcy;!
 		&nbsp; = &nbsp;
 		Sohn eines Dummkopfs!
+	</li>
+	<li>
+		&Tcy;&iecy;&bcy;&iecy;&#769;
+		&pcy;&icy;&zcy;&dcy;&iecy;&#769;&tscy;!
+		&nbsp; = &nbsp;
+		Du bist am
+		<span style="filter:blur(3px)" title="Arsch">Arsch</span>!
+		/
+		Du bist erledigt!
+	</li>
+	<li>
+		&ucy;&rcy;&ocy;&#769;&dcy;
+		&nbsp; = &nbsp;
+		Freak
+		/
+		h&auml;sslicher Mensch
+		/
+		Missgeburt
+		/
+		Scheusal
+		/
+		Widerling
+	</li>
+	<li>
+		&shcy;&lcy;&yucy;&#769;&khcy;&acy;
+		&nbsp; = &nbsp;
+		<span style="filter:blur(3px)" title="Hure">Hure</span>
+		/
+		<span style="filter:blur(3px)" title="Nutte">Nutte</span>
 	</li>
 	<li>
 		&khcy;&ucy;&jcy;
@@ -1213,6 +1325,13 @@ tags:
 		<i>(Grammatik-)</i>Buch
 	</li>
 	<li>
+		&dcy;&ucy;&shcy;
+		&nbsp; = &nbsp;
+		Brause
+		/
+		Dusche
+	</li>
+	<li>
 		&zcy;&acy;&pcy;&icy;&#769;&scy;&kcy;&acy;
 		&nbsp; = &nbsp;
 		Hinweis
@@ -1231,6 +1350,11 @@ tags:
 		Sand
 	</li>
 	<li>
+		&zcy;&iecy;&#769;&rcy;&kcy;&acy;&lcy;&ocy;
+		&nbsp; = &nbsp;
+		Spiegel
+	</li>
+	<li>
 		&kcy;&ocy;&ncy;&iecy;&#769;&tscy;
 		&nbsp; = &nbsp;
 		Ende
@@ -1245,6 +1369,13 @@ tags:
 		Leute
 		/
 		Menschen
+	</li>
+	<li>
+		&mcy;&acy;&tcy;&rcy;&iecy;&#769;&shcy;&kcy;&acy;
+		/
+		&mcy;&acy;&tcy;&rcy;&iocy;&shcy;&kcy;&acy;
+		&nbsp; = &nbsp;
+		Matr<i>(j)</i>oschka<i>(-Puppe)</i>
 	</li>
 	<li>
 		&mcy;&acy;&shcy;&icy;&#769;&ncy;&acy;
@@ -1279,6 +1410,11 @@ tags:
 		Friede<i>(n)</i>
 		/
 		Welt
+	</li>
+	<li>
+		&mcy;&ocy;&lcy;&ocy;&kcy;&ocy;&#769;
+		&nbsp; = &nbsp;
+		<i>(Kuh-)</i>Milch
 	</li>
 	<li>
 		&Mcy;&ocy;&scy;&kcy;&vcy;&acy;&#769;
@@ -1625,6 +1761,12 @@ tags:
 	</li>
 	<li>
 		&mcy;&ncy;&iecy;
+		&ncy;&ucy;&zhcy;&ncy;&acy;&#769;
+		&nbsp; = &nbsp;
+		ich brauche
+	</li>
+	<li>
+		&mcy;&ncy;&iecy;
 		&ncy;&ucy;&#769;&zhcy;&ncy;&ocy;
 		&nbsp; = &nbsp;
 		ich muss
@@ -1641,6 +1783,14 @@ tags:
 		/
 		<i>(man)</i>
 		kann
+	</li>
+	<li>
+		&ncy;&ucy;&zhcy;&ncy;&acy;&#769;
+		&nbsp;
+		<i>(+ dat.)</i>
+		&nbsp; = &nbsp;
+		<i>(man)</i>
+		braucht
 	</li>
 	<li>
 		&ncy;&ucy;&#769;&zhcy;&ncy;&ocy;
@@ -1708,6 +1858,12 @@ tags:
 		du darfst
 		/
 		du kannst
+	</li>
+	<li>
+		&tcy;&iecy;&bcy;&iecy;&#769;
+		&ncy;&ucy;&zhcy;&ncy;&acy;&#769;
+		&nbsp; = &nbsp;
+		du brauchst
 	</li>
 	<li>
 		&tcy;&iecy;&bcy;&iecy;&#769;
