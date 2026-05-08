@@ -62,35 +62,27 @@ tags:
 	/
 	Gr&uuml;&szlig;e
 	/
-	H&ouml;flichkeit
-</h1>
+	H&ouml;flichkeit</h1>
 <ul>
 	<li>
 		&Acy;&#769;&lcy;&lcy;&ocy;!
-		&nbsp;
-		<i>(am Tel.)</i>
+		&nbsp; <i>(am Tel.)</i>
 		&nbsp; = &nbsp;
 		Hallo!
 	</li>
 	<li>
 		&Gcy;&ocy;&vcy;&ocy;&rcy;&icy;&#769;&tcy;&iecy;
-		&pcy;&ocy;-&hellip;
-		?
+		&pcy;&ocy;-&hellip; ?
 		&nbsp; = &nbsp;
-		Sprechen Sie
-		&hellip;
-		?
+		Sprechen Sie &hellip; ?
 		&nbsp;
 		<i>(Sprache)</i>
 	</li>
 	<li>
 		&Gcy;&ocy;&vcy;&ocy;&rcy;&icy;&#769;&shcy;&softcy;
-		&pcy;&ocy;-&hellip;
-		?
+		&pcy;&ocy;-&hellip; ?
 		&nbsp; = &nbsp;
-		Sprichst du
-		&hellip;
-		?
+		Sprichst du &hellip; ?
 		&nbsp;
 		<i>(Sprache)</i>
 	</li>
@@ -103,8 +95,7 @@ tags:
 		&Dcy;&ocy;&bcy;&rcy;&ocy;&#769;
 		&pcy;&ocy;&zhcy;&acy;&#769;&lcy;&ocy;&vcy;&acy;&tcy;&softcy;!
 		&nbsp; = &nbsp;
-		<i>(Herzlich)</i>
-		willkommen!
+		(Herzlich) willkommen!
 	</li>
 	<li>
 		&Dcy;&ocy;&#769;&bcy;&rcy;&ocy;&iecy;
@@ -131,8 +122,7 @@ tags:
 		&Kcy;&acy;&kcy;
 		&tcy;&ycy;?
 		&nbsp; = &nbsp;
-		Wie geht's
-		<i>(dir)</i>?
+		Wie geht's (dir)?
 	</li>
 	<li>
 		&Lcy;&acy;&#769;&dcy;&ncy;&ocy;!
@@ -172,7 +162,7 @@ tags:
 		/
 		&Pcy;&ocy;&kcy;&iecy;&#769;&dcy;&acy;!
 		&nbsp; = &nbsp;
-		Tschüs<i>(s)</i>!
+		Tschüs(s)!
 	</li>
 	<li>
 		&Pcy;&rcy;&icy;&vcy;&iecy;&#769;&tcy;!
@@ -180,32 +170,49 @@ tags:
 		Hallo!
 	</li>
 	<li>
+		&Pcy;&rcy;&ocy;&scy;&tcy;&icy;&#769;
+		(&mcy;&iecy;&ncy;&yacy;&#769;)!
+		&nbsp; = &nbsp;
+		Entschuldigung!
+		/
+		Verzeih (mir)!
+		/
+		Verzeihung!
+	</li>
+	<li>
+		&Pcy;&rcy;&ocy;&scy;&tcy;&icy;&#769;(&tcy;&iecy;)?
+		&nbsp; = &nbsp;
+		(Wie) bitte?
+	</li>
+	<li>
+		&Pcy;&rcy;&ocy;&scy;&tcy;&icy;&#769;&tcy;&iecy;!
+		(&mcy;&iecy;&ncy;&yacy;&#769;)!
+		&nbsp; = &nbsp;
+		Entschuldigung!
+		/
+		Verzeihen Sie (mir)!
+		/
+		Verzeihung!
+	</li>
+	<li>
 		&Scy;&kcy;&acy;&zhcy;&icy;&#769;,
 		&pcy;&ocy;&zhcy;&acy;&#769;&lcy;&ucy;&jcy;&scy;&tcy;&acy;,
-		&hellip;
-		!
+		&hellip; !
 		&nbsp; = &nbsp;
-		Bitte,
-		sag
-		&hellip;
-		!
+		Bitte, sag &hellip; !
 	</li>
 	<li>
 		&Scy;&kcy;&acy;&zhcy;&icy;&#769;&tcy;&iecy;,
 		&pcy;&ocy;&zhcy;&acy;&#769;&lcy;&ucy;&jcy;&scy;&tcy;&acy;,
-		&hellip;
-		!
+		&hellip; !
 		&nbsp; = &nbsp;
-		Bitte,
-		sagen Sie,
-		&hellip;
-		!
+		Bitte, sagen Sie, &hellip; !
 	</li>
 	<li>
 		&Scy;&pcy;&ocy;&kcy;&ocy;&#769;&jcy;&ncy;&ocy;&jcy;
 		&ncy;&ocy;&#769;&chcy;&icy;!
 		&nbsp; = &nbsp;
-		Angenehme Nacht<i>(ruhe)</i>!
+		Angenehme Nacht(ruhe)!
 		/
 		Gute Nacht!
 	</li>
@@ -218,11 +225,9 @@ tags:
 		&Scy;&pcy;&acy;&scy;&icy;&#769;&bcy;&ocy;
 		&zcy;&acy;
 		&hellip;
-		&nbsp;
-		<i>(+ akk.)</i>
+		&nbsp; <i>(+ akk.)</i>
 		&nbsp; = &nbsp;
-		Danke f&uuml;r
-		&hellip;
+		Danke f&uuml;r &hellip;
 	</li>
 	<li>
 		&Scy;&pcy;&acy;&scy;&icy;&#769;&bcy;&ocy;
@@ -239,17 +244,20 @@ tags:
 		Frohes Schaffen!
 	</li>
 	<li>
+		&CHcy;&tcy;&ocy;
+		&ecy;&#769;&tcy;&ocy;
+		(&tcy;&acy;&kcy;&ocy;&#769;&iecy;)?
+		&nbsp; = &nbsp;
+		Was ist das?
+	</li>
+	<li>
 		&YAcy;
 		&icy;&zcy;
-		&hellip;
-		&nbsp;
-		<i>(+ gen.)</i>
+		&hellip; &nbsp; <i>(+ gen.)</i>
 		&nbsp; = &nbsp;
-		Ich komme aus
-		&hellip;
+		Ich komme aus &hellip;
 		/
-		Ich komme von
-		&hellip;
+		Ich komme von &hellip;
 	</li>
 	<li>
 		&YAcy;
@@ -263,8 +271,7 @@ tags:
 <h1>
 	Bitten
 	/
-	<i>(Positive)</i>
-	Zuspr&uuml;che
+	(Positive) Zuspr&uuml;che
 </h1>
 <ul>
 	<li>
@@ -272,7 +279,7 @@ tags:
 		&mcy;&ncy;&iecy;
 		&hellip;
 		&nbsp; = &nbsp;
-		Gib mir ...
+		Gib mir &hellip;
 	</li>
 	<li>
 		&Dcy;&acy;&jcy;
@@ -287,7 +294,7 @@ tags:
 		&mcy;&ncy;&iecy;
 		&hellip;
 		&nbsp; = &nbsp;
-		Geben Sie mir ...
+		Geben Sie mir &hellip;
 	</li>
 	<li>
 		&Zcy;&acy;
@@ -298,7 +305,7 @@ tags:
 		Prost!
 	</li>
 	<li>
-		<i>(&Zcy;&acy;)</i>
+		(&Zcy;&acy;)
 		&Vcy;&acy;&#769;&shcy;&iecy;
 		&zcy;&dcy;&ocy;&rcy;&ocy;&#769;&vcy;&softcy;&iecy;!
 		&nbsp; = &nbsp;
@@ -307,11 +314,22 @@ tags:
 		Prost!
 	</li>
 	<li>
+		&Zcy;&acy;&#769;&kcy;&rcy;&ocy;&jcy;
+		&gcy;&lcy;&acy;&zcy;&acy;&#769;!
+		&nbsp; = &nbsp;
+		Schlie&szlig; die/deine Augen!
+	</li>
+	<li>
+		&Zcy;&acy;&kcy;&rcy;&ocy;&#769;&jcy;&tcy;&iecy;
+		&gcy;&lcy;&acy;&zcy;&acy;&#769;!
+		&nbsp; = &nbsp;
+		Schlie&szlig;en Sie die/Ihre Augen!
+	</li>
+	<li>
 		&Icy;&dcy;&icy;&#769;
 		&scy;&yucy;&dcy;&acy;&#769;!
 		&nbsp; = &nbsp;
-		Komm her
-		<i>(zu mir)</i>!
+		Komm her (zu mir)!
 	</li>
 	<li>
 		&Lcy;&yucy;&#769;&bcy;&icy;&shcy;&softcy;
@@ -327,17 +345,16 @@ tags:
 		&ncy;&ocy;&#769;&vcy;&ycy;&mcy;
 		&gcy;&ocy;&#769;&dcy;&ocy;&mcy;!
 		&nbsp; = &nbsp;
-		Frohes neues
-		<i>(Jahr)</i>!
+		Frohes neues (Jahr)!
 		/
 		Prosit Neujahr!
 	</li>
 	<li>
-		<i>(&YAcy;)</i>
+		(&YAcy;)
 		&lcy;&yucy;&bcy;&lcy;&yucy;&#769;
 		&tcy;&iecy;&bcy;&yacy;&#769;.
 		/
-		<i>(&YAcy;)</i>
+		(&YAcy;)
 		&tcy;&iecy;&bcy;&yacy;&#769;
 		&lcy;&yucy;&bcy;&lcy;&yucy;&#769;.
 		&nbsp; = &nbsp;
@@ -358,12 +375,10 @@ tags:
 <ul>
 	<li>
 		&bcy;&lcy;&icy;&ncy;
-		&nbsp;
-		<i>(sg.)</i>
+		&nbsp; <i>(sg.)</i>
 		/
 		&bcy;&lcy;&icy;&#769;&ncy;&ycy;
-		&nbsp;
-		<i>(pl.)</i>
+		&nbsp; <i>(pl.)</i>
 		&nbsp; = &nbsp;
 		Eierkuchen
 		/
@@ -376,8 +391,7 @@ tags:
 	</li>
 	<li>
 		&vcy;&ocy;&#769;&dcy;&kcy;&acy;
-		&nbsp;
-		<i>(euphem.)</i>
+		&nbsp; <i>(euphem.)</i>
 		&nbsp; = &nbsp;
 		Schnaps
 		/
@@ -399,7 +413,15 @@ tags:
 	</li>
 </ul>
 <br>
-<h1>Feiertage / Glaube / Religion / Spiritualit&auml;t</h1>
+<h1>
+	Feiertage
+	/
+	Glaube
+	/
+	Religion
+	/
+	Spiritualit&auml;t
+</h1>
 <ul>
 	<li>
 		<b>&Bcy;&Ocy;&Gcy;</b>
@@ -410,10 +432,9 @@ tags:
 		&Gcy;&rcy;&acy;&mcy;&acy;&#769;&tcy;&kcy;&acy;
 		(&Zcy;&acy;&pcy;&icy;&#769;&scy;&kcy;&acy;)
 		&nbsp; = &nbsp;
-		<i>(das)</i>
-		Buch der Toten
+		(das) Buch der Toten
 		/
-		<i>&quot;Death Note&quot;</i>
+		&quot;Death Note&quot;
 	</li>
 	<li>
 		&dcy;&ucy;&shcy;&acy;&#769;
@@ -433,6 +454,19 @@ tags:
 		B&ouml;ser Blick
 	</li>
 	<li>
+		&Icy;&icy;&#769;&scy;&ucy;&scy;
+		&icy;&zcy;
+		&Ncy;&acy;&zcy;&acy;&rcy;&ecy;&#769;&tcy;&acy;
+		&nbsp; = &nbsp;
+		Jesus von Nazareth
+	</li>
+	<li>
+		&Icy;&icy;&#769;&scy;&ucy;&scy;
+		&KHcy;&rcy;&icy;&#769;&scy;&tcy;&ocy;&scy;
+		&nbsp; = &nbsp;
+		Jesus Christus
+	</li>
+	<li>
 		&kcy;&rcy;&iecy;&scy;&tcy;
 		&nbsp; = &nbsp;
 		Kreuz
@@ -440,8 +474,7 @@ tags:
 	<li>
 		&Kcy;&rcy;&iecy;&#769;&scy;&tcy;&ncy;&ycy;&jcy;
 		&KHcy;&ocy;&dcy;
-		&nbsp;
-		<i>(nach Ostern; orthodox)</i>
+		&nbsp; <i>(nach Ostern; orthodox)</i>
 		&nbsp; = &nbsp;
 		Kreuzgang
 		/
@@ -477,21 +510,17 @@ tags:
 		&scy;
 		&Bcy;&ocy;&#769;&gcy;&ocy;&mcy;
 		&nbsp; = &nbsp;
-		mit
-		<b>GOTT</b>
+		mit <b>GOTT</b>
 	</li>
 	<li>
 		&Scy;
 		&Bcy;&ocy;&#769;&gcy;&ocy;&mcy;!
 		&nbsp; = &nbsp;
-		Geh mit
-		<b>GOTT</b>!
+		Geh mit <b>GOTT</b>!
 		/
-		<b>GOTT</b>
-		beh&uuml;te dich!
+		<b>GOTT</b> beh&uuml;te dich!
 		/
-		<b>GOTT</b>
-		segne dich!
+		<b>GOTT</b> segne dich!
 	</li>
 	<li>
 		&Scy;&pcy;&acy;&scy;&icy;&#769;
@@ -500,7 +529,7 @@ tags:
 		&nbsp; = &nbsp;
 		Rette und bewahre!
 		/
-		<i>(Be-)</i>Sch&uuml;tze und bewahre!
+		(Be-)Sch&uuml;tze und bewahre!
 	</li>
 	<li>
 		&CHcy;&iocy;&rcy;&tcy;
@@ -509,13 +538,12 @@ tags:
 	</li>
 </ul>
 <br>
-<h1>Personen<i>(bezeichnungen)</i></h1>
+<h1>Personen(bezeichnungen)</h1>
 <ul>
 	<li>
 		&bcy;&acy;&#769;&bcy;&acy;
 		&nbsp; = &nbsp;
-		<i>(altes)</i>
-		Weib
+		(altes) Weib
 		/
 		Oma
 	</li>
@@ -604,16 +632,14 @@ tags:
 		&nbsp; = &nbsp;
 		<span style="filter:blur(3px)" title="schei&szlig;&hellip;">schei&szlig;&hellip;</span>
 		/
-		<span style="filter:blur(3px)" title="verdammt">verdammt</span>
-		<i>(nochmal)</i>
+		<span style="filter:blur(3px)" title="verdammt">verdammt</span> (nochmal)
 	</li>
 	<li>
 		&Bcy;&lcy;&yacy;&tcy;&softcy;!
 		&nbsp; = &nbsp;
 		<span style="filter:blur(3px)" title="Schei&szlig;e">Schei&szlig;e</span>!
 		/
-		<span style="filter:blur(3px)" title="Verdammt">Verdammt</span>
-		<i>(nochmal)</i>!
+		<span style="filter:blur(3px)" title="Verdammt">Verdammt</span> (nochmal)!
 	</li>
 	<li>
 		&Bcy;&lcy;&yacy;&tcy;&softcy;
@@ -636,7 +662,7 @@ tags:
 		&nbsp; = &nbsp;
 		Dreckspatz
 		/
-		<span style="filter:blur(3px)" title="Schlampe">Schlampe</span><i>(rin)</i>
+		<span style="filter:blur(3px)" title="Schlampe">Schlampe</span>(rin)
 		/
 		Schmierfink
 		/
@@ -650,8 +676,7 @@ tags:
 		/
 		&Pcy;&icy;&zcy;&dcy;&iecy;&#769;&tscy;!
 		&nbsp; = &nbsp;
-		<i>(Komplette)</i>
-		Katastrophe!
+		(Komplette) Katastrophe!
 		/
 		<span style="filter:blur(3px)" title="Schei&szlig;e">Schei&szlig;e</span>!
 		/
@@ -662,12 +687,7 @@ tags:
 		&ncy;&ucy;
 		&ncy;&acy;&#769;&khcy;&ucy;&jcy;!
 		&nbsp; = &nbsp;
-		Ach/Ja,
-		leck mich doch
-		<i>
-			(am
-			<span style="filter:blur(3px)" title="Arsch">Arsch</span>)!
-		</i>
+		Ach/Ja, leck mich doch (am <span style="filter:blur(3px)" title="Arsch">Arsch</span>)!
 	</li>
 	<li>
 		&dcy;&iecy;&bcy;&icy;&#769;&lcy;
@@ -683,11 +703,11 @@ tags:
 		&nbsp; = &nbsp;
 		Bl&ouml;dmann
 		/
-		Depp<i>(in)</i>
+		Depp(in)
 		/
 		Dummkopf
 		/
-		Idiot<i>(in)</i>
+		Idiot(in)
 		/
 		Narr
 		/
@@ -695,7 +715,7 @@ tags:
 		/
 		Schwachkopf
 		/
-		Trottel<i>(in)</i>
+		Trottel(in)
 	</li>
 	<li>
 		&iecy;&bcy;&acy;&#769;&tcy;&softcy;
@@ -721,11 +741,9 @@ tags:
 		&Zcy;&acy;&tcy;&kcy;&ncy;&icy;&#769;&scy;&softcy;
 		&ncy;&acy;&#769;&khcy;&ucy;&jcy;!
 		&nbsp; = &nbsp;
-		Halt die 
-		<span style="filter:blur(3px)" title="Fresse">Fresse</span>!
+		Halt die <span style="filter:blur(3px)" title="Fresse">Fresse</span>!
 		/
-		Halt die 
-		<span style="filter:blur(3px)" title="Schnauze">Schnauze</span>!
+		Halt die <span style="filter:blur(3px)" title="Schnauze">Schnauze</span>!
 	</li>
 	<li>
 		&zhcy;&ocy;&#769;&pcy;&acy;
@@ -782,13 +800,10 @@ tags:
 		&tcy;&vcy;&ocy;&yucy;&#769;
 		&iecy;&bcy;&acy;&#769;&lcy;!
 		&nbsp; = &nbsp;
-		<span style="filter:blur(3px)" title="Fick">Fick</span>
-		deine Mutter!
-		&nbsp;
-		<i>(sinngem&auml;&szlig;)</i>
+		<span style="filter:blur(3px)" title="Fick">Fick</span> deine Mutter!
+		&nbsp; <i>(sinngem&auml;&szlig;)</i>
 		/
-		Ich habe deine Mutter
-		<span style="filter:blur(3px)" title="gefickt">gefickt</span>!
+		Ich habe deine Mutter <span style="filter:blur(3px)" title="gefickt">gefickt</span>!
 	</li>
 	<li>
 		&mcy;&ucy;&dcy;&acy;&#769;&kcy;
@@ -815,13 +830,11 @@ tags:
 		&nbsp; = &nbsp;
 		am Penis
 		/
-		am
-		<span style="filter:blur(3px)" title="Schwanz">Schwanz</span>
+		am <span style="filter:blur(3px)" title="Schwanz">Schwanz</span>
 		/
 		auf den Penis
 		/
-		auf den
-		<span style="filter:blur(3px)" title="Schwanz">Schwanz</span>
+		auf den <span style="filter:blur(3px)" title="Schwanz">Schwanz</span>
 	</li>
 	<li>
 		&Ncy;&acy;&#769;&khcy;&rcy;&iecy;&ncy;!
@@ -830,46 +843,33 @@ tags:
 	</li>
 	<li>
 		&Ncy;&acy;&#769;&khcy;&rcy;&iecy;&ncy;
-		&hellip;
-		?!
+		&hellip; ?!
 		&nbsp; = &nbsp;
 		Warum/Wof&uuml;r
-		<i>
-			(<span style="filter:blur(3px)" title="verdammt">verdammt</span>
-			nochmal
-			/
-			zum
-			<span style="filter:blur(3px)" title="Teufel">Teufel</span>)
-		</i>
-		&hellip;
-		?!
+		(<span style="filter:blur(3px)" title="verdammt">verdammt</span>
+		nochmal/zum
+		<span style="filter:blur(3px)" title="Teufel">Teufel</span>)
+		&hellip; ?!
 	</li>
 	<li>
 		&Ncy;&acy;&#769;&khcy;&ucy;&jcy;!
 		&nbsp; = &nbsp;
-		<span style="filter:blur(3px)" title="Verpiss">Verpiss</span>
-		dich!
+		<span style="filter:blur(3px)" title="Verpiss">Verpiss</span> dich!
 		/
-		Zum
-		<span style="filter:blur(3px)" title="Teufel">Teufel</span>!
+		Zum <span style="filter:blur(3px)" title="Teufel">Teufel</span>!
 	</li>
 	<li>
 		&Ncy;&ucy;
 		&ncy;&acy;&#769;&khcy;&ucy;&jcy;!
 		&nbsp; = &nbsp;
-		Leck mich
-		<i>(doch)</i>
-		<i>
-			(am
-			<span style="filter:blur(3px)" title="Arsch">Arsch</span>)!
-		</i>
+		Leck mich (doch) (am <span style="filter:blur(3px)" title="Arsch">Arsch</span>)!
 		/
 		Na sowas!
 	</li>
 	<li>
 		&pcy;&icy;&dcy;&acy;&rcy;&acy;&#769;&scy;
 		&nbsp; = &nbsp;
-		<span style="filter:blur(3px)" title="Arsch(loch)">Arsch<i>(loch)</i></span>
+		<span style="filter:blur(3px)" title="Arsch(loch)">Arsch(loch)</span>
 		/
 		<span style="filter:blur(3px)" title="Schwuchtel">Schwuchtel</span>
 	</li>
@@ -879,7 +879,7 @@ tags:
 		&nbsp; = &nbsp;
 		<span style="filter:blur(3px)" title="Schei&szlig;/Verdammte(r/s)/Verfickte(r/s) Arsch(loch)/Schwuchtel">
 			Schei&szlig;/Verdammte(r/s)/Verfickte(r/s)
-			Arsch<i>(loch)</i>/Schwuchtel
+			Arsch(loch)/Schwuchtel
 		</span>!
 	</li>
 	<li>
@@ -893,12 +893,10 @@ tags:
 	</li>
 	<li>
 		&Scy;&ucy;&#769;&kcy;&acy;!
-		&nbsp;
-		<i>(sg.)</i>
+		&nbsp; <i>(sg.)</i>
 		/
 		&Scy;&ucy;&#769;&kcy;&icy;!
-		&nbsp;
-		<i>(pl.)</i>
+		&nbsp; <i>(pl.)</i>
 		&nbsp; = &nbsp;
 		Mistst&uuml;ck!
 		/
@@ -915,8 +913,7 @@ tags:
 		&Scy;&ucy;&#769;&kcy;&acy;
 		&tcy;&ucy;&pcy;&acy;&#769;&yacy;!
 		&nbsp; = &nbsp;
-		Dumme
-		<span style="filter:blur(3px)" title="Schlampe">Schlampe</span>!
+		Dumme <span style="filter:blur(3px)" title="Schlampe">Schlampe</span>!
 	</li>
 	<li>
 		&Scy;&ycy;&ncy;
@@ -928,8 +925,7 @@ tags:
 		&Tcy;&iecy;&bcy;&iecy;&#769;
 		&pcy;&icy;&zcy;&dcy;&iecy;&#769;&tscy;!
 		&nbsp; = &nbsp;
-		Du bist am
-		<span style="filter:blur(3px)" title="Arsch">Arsch</span>!
+		Du bist am <span style="filter:blur(3px)" title="Arsch">Arsch</span>!
 		/
 		Du bist erledigt!
 	</li>
@@ -969,39 +965,32 @@ tags:
 		&KHcy;&ucy;&jcy;
 		&scy;
 		&ncy;&iecy;&jcy;!
-		&nbsp;
-		<i>(sg.)</i>
+		&nbsp; <i>(sg.)</i>
 		&nbsp; = &nbsp;
-		<span style="filter:blur(3px)" title="Schei&szlig;">Schei&szlig;</span>
-		auf sie!
+		<span style="filter:blur(3px)" title="Schei&szlig;">Schei&szlig;</span> auf sie!
 	</li>
 	<li>
 		&KHcy;&ucy;&jcy;
 		&scy;
 		&ncy;&icy;&mcy;!
-		&nbsp;
-		<i>(sg.)</i>
+		&nbsp; <i>(sg.)</i>
 		&nbsp; = &nbsp;
-		<span style="filter:blur(3px)" title="Schei&szlig;">Schei&szlig;</span>
-		auf ihn!
+		<span style="filter:blur(3px)" title="Schei&szlig;">Schei&szlig;</span> auf ihn!
 	</li>
 	<li>
 		&KHcy;&ucy;&jcy;
 		&scy;
 		&ncy;&icy;&#769;&mcy;&icy;!
-		&nbsp;
-		<i>(pl.)</i>
+		&nbsp; <i>(pl.)</i>
 		&nbsp; = &nbsp;
-		<span style="filter:blur(3px)" title="Schei&szlig;">Schei&szlig;</span>
-		auf sie!
+		<span style="filter:blur(3px)" title="Schei&szlig;">Schei&szlig;</span> auf sie!
 	</li>
 	<li>
 		&KHcy;&ucy;&jcy;
 		&scy;
 		&tcy;&ocy;&bcy;&ocy;&#769;&jcy;!
 		&nbsp; = &nbsp;
-		<span style="filter:blur(3px)" title="Schei&szlig;">Schei&szlig;</span>
-		auf dich!
+		<span style="filter:blur(3px)" title="Schei&szlig;">Schei&szlig;</span> auf dich!
 	</li>
 	<li>
 		&CHcy;&iocy;&rcy;&tcy;!
@@ -1047,25 +1036,16 @@ tags:
 		&gcy;&iecy;&rcy;&mcy;&acy;&#769;&ncy;&scy;&kcy;&icy;&jcy;
 		&nbsp; = &nbsp;
 		deutsch
-		&nbsp;
-		<i>(Land)</i>
+		&nbsp; <i>(Land)</i>
 	</li>
 	<li>
 		&zcy;&lcy;&ocy;&jcy;
-		&nbsp;
-		<i>(m)</i>
 		/
 		&zcy;&lcy;&acy;&#769;&yacy;
-		&nbsp;
-		<i>(f)</i>
 		/
 		&zcy;&lcy;&ocy;&#769;&iecy;
-		&nbsp;
-		<i>(n)</i>
 		/
 		&zcy;&lcy;&ycy;&#769;&iecy;
-		&nbsp;
-		<i>(pl.)</i>
 		&nbsp; = &nbsp;
 		arg
 		/
@@ -1120,8 +1100,7 @@ tags:
 	</li>
 	<li>
 		&lcy;&acy;&#769;&dcy;&ncy;&ocy;
-		&nbsp;
-		<i>(adv.)</i>
+		&nbsp; <i>(adv.)</i>
 		&nbsp; = &nbsp;
 		gut
 		/
@@ -1143,8 +1122,7 @@ tags:
 		&ncy;&iecy;&mcy;&iecy;&#769;&tscy;&kcy;&icy;&jcy;
 		&nbsp; = &nbsp;
 		deutsch
-		&nbsp;
-		<i>(Sprache)</i>
+		&nbsp; <i>(Sprache)</i>
 	</li>
 	<li>
 		&ncy;&ocy;
@@ -1180,15 +1158,13 @@ tags:
 		&rcy;&ocy;&scy;&scy;&icy;&#769;&jcy;&scy;&kcy;&icy;&jcy;
 		&nbsp; = &nbsp;
 		russisch
-		&nbsp;
-		<i>(Land)</i>
+		&nbsp; <i>(Land)</i>
 	</li>
 	<li>
 		&rcy;&ucy;&#769;&scy;&scy;&kcy;&icy;&jcy;
 		&nbsp; = &nbsp;
 		russisch
-		&nbsp;
-		<i>(Sprache)</i>
+		&nbsp; <i>(Sprache)</i>
 	</li>
 	<li>
 		&scy;&pcy;&ocy;&kcy;&ocy;&#769;&jcy;&ncy;&ycy;&jcy;
@@ -1227,8 +1203,7 @@ tags:
 		/
 		beschr&auml;nkt
 		/
-		<i>(geistig)</i>
-		minderbemittelt
+		(geistig) minderbemittelt
 		/
 		grottendoof
 		/
@@ -1242,28 +1217,30 @@ tags:
 	</li>
 	<li>
 		&khcy;&ocy;&rcy;&ocy;&#769;&shcy;&icy;&jcy;
-		&nbsp;
-		<i>(adj.)</i>
+		&nbsp; <i>(adj.)</i>
 		&nbsp; = &nbsp;
 		gut
 	</li>
 	<li>
 		&khcy;&ocy;&rcy;&ocy;&shcy;&ocy;&#769;
-		&nbsp;
-		<i>(adv.)</i>
+		&nbsp; <i>(adv.)</i>
 		&nbsp; = &nbsp;
 		gut
 	</li>
 </ul>
 <br>
-<h1>Eigennamen / Substantive</h1>
+<h1>
+	Eigennamen
+	/
+	Substantive
+</h1>
 <ul>
 	<li>
 		&acy;&vcy;&tcy;&ocy;&mcy;&ocy;&bcy;&icy;&#769;&lcy;&softcy;
 		&nbsp; = &nbsp;
-		Auto<i>(mobil)</i>
+		Auto(mobil)
 		/
-		<i>(Kraft-)</i>Fahrzeug
+		(Kraft-)Fahrzeug
 		/
 		Kraftwagen
 	</li>
@@ -1296,8 +1273,7 @@ tags:
 		&gcy;&lcy;&acy;&zcy;
 		/
 		&ocy;&#769;&kcy;&ocy;
-		&nbsp;
-		<i>(sg.)</i>
+		&nbsp; <i>(sg.)</i>
 		&nbsp; = &nbsp;
 		Auge
 	</li>
@@ -1305,8 +1281,7 @@ tags:
 		&gcy;&lcy;&acy;&zcy;&acy;&#769;
 		/
 		&ocy;&#769;&chcy;&icy;
-		&nbsp;
-		<i>(pl.)</i>
+		&nbsp; <i>(pl.)</i>
 		&nbsp; = &nbsp;
 		Augen
 		/
@@ -1322,7 +1297,7 @@ tags:
 	<li>
 		&gcy;&rcy;&acy;&mcy;&acy;&#769;&tcy;&kcy;&acy;
 		&nbsp; = &nbsp;
-		<i>(Grammatik-)</i>Buch
+		(Grammatik-)Buch
 	</li>
 	<li>
 		&dcy;&ucy;&shcy;
@@ -1357,14 +1332,13 @@ tags:
 	<li>
 		&kcy;&ocy;&ncy;&iecy;&#769;&tscy;
 		&nbsp; = &nbsp;
-		Ende
+		(Ab-)Schluss
 		/
-		<i>(Ab-)</i>Schluss
+		Ende
 	</li>
 	<li>
 		&lcy;&yucy;&#769;&dcy;&icy;
-		&nbsp;
-		<i>(pl.)</i>
+		&nbsp; <i>(pl.)</i>
 		&nbsp; = &nbsp;
 		Leute
 		/
@@ -1375,12 +1349,12 @@ tags:
 		/
 		&mcy;&acy;&tcy;&rcy;&iocy;&shcy;&kcy;&acy;
 		&nbsp; = &nbsp;
-		Matr<i>(j)</i>oschka<i>(-Puppe)</i>
+		Matr(j)oschka(-Puppe)
 	</li>
 	<li>
 		&mcy;&acy;&shcy;&icy;&#769;&ncy;&acy;
 		&nbsp; = &nbsp;
-		Auto<i>(mobil)</i>
+		Auto(mobil)
 		/
 		Maschine
 	</li>
@@ -1395,26 +1369,24 @@ tags:
 	</li>
 	<li>
 		&mcy;&icy;&ncy;&ucy;&#769;&tcy;&acy;
-		&nbsp;
-		<i>(sg.)</i>
+		&nbsp; <i>(sg.)</i>
 		/
 		&mcy;&icy;&ncy;&ucy;&#769;&tcy;&ycy;
-		&nbsp;
-		<i>(pl.)</i>
+		&nbsp; <i>(pl.)</i>
 		&nbsp; = &nbsp;
 		Minute
 	</li>
 	<li>
 		&mcy;&icy;&rcy;
 		&nbsp; = &nbsp;
-		Friede<i>(n)</i>
+		Friede(n)
 		/
 		Welt
 	</li>
 	<li>
 		&mcy;&ocy;&lcy;&ocy;&kcy;&ocy;&#769;
 		&nbsp; = &nbsp;
-		<i>(Kuh-)</i>Milch
+		(Kuh-)Milch
 	</li>
 	<li>
 		&Mcy;&ocy;&scy;&kcy;&vcy;&acy;&#769;
@@ -1471,23 +1443,19 @@ tags:
 	</li>
 	<li>
 		&scy;&iecy;&kcy;&ucy;&#769;&ncy;&dcy;&acy;
-		&nbsp;
-		<i>(sg.)</i>
+		&nbsp; <i>(sg.)</i>
 		/
 		&scy;&iecy;&kcy;&ucy;&#769;&ncy;&dcy;&ycy;
-		&nbsp;
-		<i>(pl.)</i>
+		&nbsp; <i>(pl.)</i>
 		&nbsp; = &nbsp;
 		Sekunde
 	</li>
 	<li>
 		&scy;&ucy;&#769;&kcy;&acy;
-		&nbsp;
-		<i>(sg.)</i>
+		&nbsp; <i>(sg.)</i>
 		/
 		&scy;&ucy;&#769;&kcy;&icy;
-		&nbsp;
-		<i>(pl.)</i>
+		&nbsp; <i>(pl.)</i>
 		&nbsp; = &nbsp;
 		H&uuml;ndin &nbsp; <i>(weibl. Hund)</i>
 	</li>
@@ -1498,23 +1466,20 @@ tags:
 		/
 		Gehen
 		/
-		Lauf<i>(en)</i>
+		Lauf(en)</i>
 	</li>
 	<li>
 		&chcy;&acy;&scy;
-		&nbsp;
-		<i>(sg.)</i>
+		&nbsp; <i>(sg.)</i>
 		/
 		&chcy;&acy;&scy;&ycy;&#769;
-		&nbsp;
-		<i>(pl.)</i>
+		&nbsp; <i>(pl.)</i>
 		&nbsp; = &nbsp;
 		Stunde
 	</li>
 	<li>
 		&chcy;&iecy;&#769;&lcy;&ocy;&vcy;&iecy;&kcy;
-		&nbsp;
-		<i>(pl.)</i>
+		&nbsp; <i>(sg.)</i>
 		&nbsp; = &nbsp;
 		Mensch
 	</li>
@@ -1524,15 +1489,13 @@ tags:
 <ul>
 	<li>
 		&vcy;&ycy;
+		&nbsp; <i>(pl.)</i>
 		&nbsp; = &nbsp;
 		ihr
-		&nbsp;
-		<i>(pl.)</i>
 	</li>
 	<li>
 		&Vcy;&ycy;
-		&nbsp;
-		<i>(Anrede)</i>
+		&nbsp; <i>(Anrede)</i>
 		&nbsp; = &nbsp;
 		Sie
 	</li>
@@ -1542,33 +1505,15 @@ tags:
 		wer
 	</li>
 	<li>
-		&mcy;&iecy;&ncy;&yacy;&#769;
-		&nbsp; = &nbsp;
-		mich
-	</li>
-	<li>
-		&mcy;&ncy;&iecy;
-		&nbsp; = &nbsp;
-		mir
-	</li>
-	<li>
 		&mcy;&ocy;&jcy;
-		&nbsp;
-		<i>(m)</i>
 		/
 		&mcy;&ocy;&yacy;&#769;
-		&nbsp;
-		<i>(f)</i>
 		/
 		&mcy;&ocy;&iocy;
-		&nbsp;
-		<i>(n)</i>
 		/
 		&mcy;&ocy;&icy;&#769;
-		&nbsp;
-		<i>(pl.)</i>
 		&nbsp; = &nbsp;
-		mein<i>(e)</i>
+		mein(e)
 	</li>
 	<li>
 		&mcy;&ycy;
@@ -1586,76 +1531,51 @@ tags:
 	</li>
 	<li>
 		&ocy;&ncy;
-		&nbsp;
-		<i>(sg.)</i>
 		/
-		&ocy;&ncy;&icy;&#769;
-		&nbsp;
-		<i>(pl.)</i>
-		&nbsp; = &nbsp;
-		er
-		&nbsp;
-		<i>(m)</i>
-	</li>
-	<li>
 		&ocy;&ncy;&acy;&#769;
-		&nbsp;
-		<i>(sg.)</i>
+		/
+		&ocy;&ncy;&ocy;&#769;
 		/
 		&ocy;&ncy;&icy;&#769;
-		&nbsp;
-		<i>(pl.)</i>
 		&nbsp; = &nbsp;
-		sie
-		&nbsp;
-		<i>(f)</i>
+		er / sie / es
 	</li>
 	<li>
-		&ocy;&ncy;&ocy;&#769;
-		&nbsp;
-		<i>(sg.)</i>
+		&tcy;&acy;&kcy;&ocy;&#769;&jcy;
 		/
-		&ocy;&ncy;&icy;&#769;
-		&nbsp;
-		<i>(pl.)</i>
+		&tcy;&acy;&kcy;&acy;&#769;&yacy;
+		/
+		&tcy;&acy;&kcy;&ocy;&#769;&iecy;
+		/
+		&tcy;&acy;&kcy;&icy;&#769;&iecy;
 		&nbsp; = &nbsp;
-		es
-		&nbsp;
-		<i>(n)</i>
+		derartig
+		/
+		solch
 	</li>
 	<li>
 		&tcy;&vcy;&ocy;&jcy;
-		&nbsp;
-		<i>(m)</i>
 		/
 		&tcy;&vcy;&ocy;&yacy;&#769;
-		&nbsp;
-		<i>(f)</i>
 		/
 		&tcy;&vcy;&ocy;&iocy;
-		&nbsp;
-		<i>(n)</i>
 		/
 		&tcy;&vcy;&ocy;&icy;&#769;
-		&nbsp;
-		<i>(pl.)</i>
 		&nbsp; = &nbsp;
-		dein<i>(e)</i>
-	</li>
-	<li>
-		&tcy;&iecy;&bcy;&iecy;&#769;
-		&nbsp; = &nbsp;
-		dir
-	</li>
-	<li>
-		&tcy;&iecy;&bcy;&yacy;&#769;
-		&nbsp; = &nbsp;
-		dich
+		dein(e)
 	</li>
 	<li>
 		&tcy;&ycy;
+		/
+		&tcy;&iecy;&bcy;&iecy;&#769;
+		/
+		&tcy;&iecy;&bcy;&yacy;&#769;
 		&nbsp; = &nbsp;
 		du
+		/
+		dir
+		/
+		dich
 	</li>
 	<li>
 		&chcy;&tcy;&ocy;
@@ -1663,50 +1583,30 @@ tags:
 		was
 	</li>
 	<li>
+		&ecy;&#769;&tcy;&ocy;&tcy;
+		/
 		&ecy;&#769;&tcy;&acy;
-		&nbsp;
-		<i>(sg.)</i>
 		/
-		&ecy;&#769;&tcy;&icy;
-		&nbsp;
-		<i>(pl.)</i>
-		&nbsp; = &nbsp;
-		diese
-		&nbsp;
-		<i>(f)</i>
-	</li>
-	<li>
 		&ecy;&#769;&tcy;&ocy;
-		&nbsp;
-		<i>(sg.)</i>
 		/
 		&ecy;&#769;&tcy;&icy;
-		&nbsp;
-		<i>(pl.)</i>
 		&nbsp; = &nbsp;
 		dies
 		/
-		dieses
-		&nbsp;
-		<i>(n)</i>
-	</li>
-	<li>
-		&ecy;&#769;&tcy;&ocy;&tcy;
-		&nbsp;
-		<i>(sg.)</i>
-		/
-		&ecy;&#769;&tcy;&icy;
-		&nbsp;
-		<i>(pl.)</i>
-		&nbsp; = &nbsp;
-		diese
-		&nbsp;
-		<i>(m)</i>
+		diese(r/s)
 	</li>
 	<li>
 		&yacy;
+		/
+		&mcy;&ncy;&iecy;
+		/
+		&mcy;&iecy;&ncy;&yacy;&#769;
 		&nbsp; = &nbsp;
 		ich
+		/
+		mir
+		/
+		mich
 	</li>
 </ul>
 <br>
@@ -1719,11 +1619,9 @@ tags:
 		&gcy;&ocy;&vcy;&ocy;&rcy;&icy;&#769;&shcy;&softcy;
 		&nbsp; = &nbsp;
 		sprechen:
-		<i>(ich)</i>
-		spreche
+		(ich) spreche
 		/
-		<i>(du)</i>
-		sprichst
+		(du) sprichst
 	</li>
 	<li>
 		&Dcy;&acy;&vcy;&acy;&#769;&jcy;!
@@ -1735,8 +1633,7 @@ tags:
 	<li>
 		&iecy;&scy;&tcy;&softcy;
 		&nbsp; = &nbsp;
-		<i>(es)</i>
-		ist
+		(es) ist
 	</li>
 	<li>
 		&zcy;&ncy;&acy;&tcy;&softcy;:
@@ -1745,11 +1642,9 @@ tags:
 		&zcy;&ncy;&acy;&#769;&iecy;&shcy;&softcy;
 		&nbsp; = &nbsp;
 		wissen:
-		<i>(ich)</i>
-		wei&szlig;
+		(ich) wei&szlig;
 		/
-		<i>(du)</i>
-		wei&szlig;t
+		(du) wei&szlig;t
 	</li>
 	<li>
 		&mcy;&ncy;&iecy;
@@ -1761,47 +1656,55 @@ tags:
 	</li>
 	<li>
 		&mcy;&ncy;&iecy;
-		&ncy;&ucy;&zhcy;&ncy;&acy;&#769;
-		&nbsp; = &nbsp;
-		ich brauche
-	</li>
-	<li>
-		&mcy;&ncy;&iecy;
-		&ncy;&ucy;&#769;&zhcy;&ncy;&ocy;
+		&ncy;&acy;&#769;&dcy;&ocy;/&ncy;&ucy;&#769;&zhcy;&ncy;&ocy;
 		&nbsp; = &nbsp;
 		ich muss
 		/
 		ich soll
 	</li>
 	<li>
+		&mcy;&ncy;&iecy;
+		&ncy;&ucy;&zhcy;&ncy;&acy;&#769;
+		&nbsp; = &nbsp;
+		ich brauche
+	</li>
+	<li>
 		&mcy;&ocy;&#769;&zhcy;&ncy;&ocy;
 		&nbsp;
 		<i>(+ dat.)</i>
 		&nbsp; = &nbsp;
-		<i>(man)</i>
-		darf
+		(man) darf
 		/
-		<i>(man)</i>
-		kann
+		(man) kann
+	</li>
+	<li>
+		&ncy;&acy;&#769;&dcy;&ocy;
+		&nbsp;
+		<i>(+ dat.)</i>
+		&nbsp; = &nbsp;
+		(man) muss
+		/
+		(man) soll
 	</li>
 	<li>
 		&ncy;&ucy;&zhcy;&ncy;&acy;&#769;
 		&nbsp;
 		<i>(+ dat.)</i>
 		&nbsp; = &nbsp;
-		<i>(man)</i>
-		braucht
+		(man) braucht
 	</li>
 	<li>
 		&ncy;&ucy;&#769;&zhcy;&ncy;&ocy;
 		&nbsp;
 		<i>(+ dat.)</i>
 		&nbsp; = &nbsp;
-		<i>(man)</i>
-		muss
+		erforderlich
 		/
-		<i>(man)</i>
-		soll
+		notwendig
+		/
+		(man) muss
+		/
+		(man) soll
 	</li>
 	<li>
 		&pcy;&ocy;&ncy;&icy;&mcy;&acy;&#769;&tcy;&softcy;:
@@ -1810,11 +1713,9 @@ tags:
 		&pcy;&ocy;&ncy;&icy;&mcy;&acy;&#769;&iecy;&shcy;&softcy;
 		&nbsp; = &nbsp;
 		verstehen:
-		<i>(ich)</i>
-		verstehe
+		(ich) verstehe
 		/
-		<i>(du)</i>
-		verstehst
+		(du) verstehst
 	</li>
 	<li>
 		&pcy;&rcy;&ocy;&scy;&icy;&#769;&tcy;&softcy;:
@@ -1822,12 +1723,10 @@ tags:
 		/
 		&pcy;&rcy;&ocy;&#769;&scy;&icy;&shcy;&softcy;
 		&nbsp; = &nbsp;
-		<i>(er)</i>bitten:
-		<i>(ich)</i>
-		<i>(er)</i>bitte
+		(er)bitten:
+		(ich) bitte
 		/
-		<i>(du)</i>
-		<i>(er)</i>bittest
+		(du) bittest
 	</li>
 	<li>
 		&scy;&kcy;&acy;&zcy;&acy;&#769;&tcy;&softcy;:
@@ -1836,11 +1735,9 @@ tags:
 		&scy;&kcy;&acy;&#769;&zhcy;&iecy;&shcy;&softcy;
 		&nbsp; = &nbsp;
 		sagen:
-		<i>(ich)</i>
-		sage
+		(ich) sage
 		/
-		<i>(du)</i>
-		sagst
+		(du) sagst
 	</li>
 	<li>
 		&Scy;&tcy;&ocy;&jcy;!
@@ -1867,7 +1764,7 @@ tags:
 	</li>
 	<li>
 		&tcy;&iecy;&bcy;&iecy;&#769;
-		&ncy;&ucy;&#769;&zhcy;&ncy;&ocy;
+		&ncy;&acy;&#769;&dcy;&ocy;/&ncy;&ucy;&#769;&zhcy;&ncy;&ocy;
 		&nbsp; = &nbsp;
 		du musst
 		/
@@ -1878,18 +1775,14 @@ tags:
 <h1>Zahlen</h1>
 <ul>
 	<li>
-		0
-		&nbsp;
-		<i>(null)</i>
+		0 &nbsp; <i>(null)</i>
 		&nbsp; = &nbsp;
 		&ncy;&ocy;&lcy;&softcy;
 		/
 		&ncy;&ucy;&lcy;&softcy;
 	</li>
 	<li>
-		1
-		&nbsp;
-		<i>(eins)</i>
+		1 &nbsp; <i>(eins)</i>
 		&nbsp; = &nbsp;
 		&ocy;&dcy;&icy;&#769;&ncy;
 		/
@@ -1898,205 +1791,145 @@ tags:
 		&ocy;&dcy;&ncy;&ocy;&#769;
 	</li>
 	<li>
-		2
-		&nbsp;
-		<i>(zwei)</i>
+		2 &nbsp; <i>(zwei)</i>
 		&nbsp; = &nbsp;
 		&dcy;&vcy;&acy;
 		/
 		&dcy;&vcy;&iecy;
 	</li>
 	<li>
-		3
-		&nbsp;
-		<i>(drei)</i>
+		3 &nbsp; <i>(drei)</i>
 		&nbsp; = &nbsp;
 		&tcy;&rcy;&icy;
 	</li>
 	<li>
-		4
-		&nbsp;
-		<i>(vier)</i>
+		4 &nbsp; <i>(vier)</i>
 		&nbsp; = &nbsp;
 		&chcy;&iecy;&tcy;&ycy;&#769;&rcy;&iecy;
 	</li>
 	<li>
-		5
-		&nbsp;
-		<i>(f&uuml;nf)</i>
+		5 &nbsp; <i>(f&uuml;nf)</i>
 		&nbsp; = &nbsp;
 		&pcy;&yacy;&tcy;&softcy;
 	</li>
 	<li>
-		6
-		&nbsp;
-		<i>(sechs)</i>
+		6 &nbsp; <i>(sechs)</i>
 		&nbsp; = &nbsp;
 		&shcy;&iecy;&scy;&tcy;&softcy;
 	</li>
 	<li>
-		7
-		&nbsp;
-		<i>(sieben)</i>
+		7 &nbsp; <i>(sieben)</i>
 		&nbsp; = &nbsp;
 		&scy;&iecy;&mcy;&softcy;
 	</li>
 	<li>
-		8
-		&nbsp;
-		<i>(acht)</i>
+		8 &nbsp; <i>(acht)</i>
 		&nbsp; = &nbsp;
 		&vcy;&ocy;&#769;&scy;&iecy;&mcy;&softcy;
 	</li>
 	<li>
-		9
-		&nbsp;
-		<i>(neun)</i>
+		9 &nbsp; <i>(neun)</i>
 		&nbsp; = &nbsp;
 		&dcy;&iecy;&#769;&vcy;&yacy;&tcy;&softcy;
 	</li>
 	<li>
-		10
-		&nbsp;
-		<i>(zehn)</i>
+		10 &nbsp; <i>(zehn)</i>
 		&nbsp; = &nbsp;
 		&dcy;&iecy;&#769;&scy;&yacy;&tcy;&softcy;
 	</li>
 	<li>
-		11
-		&nbsp;
-		<i>(elf)</i>
+		11 &nbsp; <i>(elf)</i>
 		&nbsp; = &nbsp;
 		&ocy;&dcy;&icy;&#769;&ncy;&ncy;&acy;&dcy;&tscy;&acy;&tcy;&softcy;
 	</li>
 	<li>
-		12
-		&nbsp;
-		<i>(zw&ouml;lf)</i>
+		12 &nbsp; <i>(zw&ouml;lf)</i>
 		&nbsp; = &nbsp;
 		&dcy;&vcy;&iecy;&ncy;&ncy;&acy;&#769;&dcy;&tscy;&acy;&tcy;&softcy;
 	</li>
 	<li>
-		13
-		&nbsp;
-		<i>(dreizehn)</i>
+		13 &nbsp; <i>(dreizehn)</i>
 		&nbsp; = &nbsp;
 		&tcy;&rcy;&icy;&ncy;&ncy;&acy;&#769;&dcy;&tscy;&acy;&tcy;&softcy;
 	</li>
 	<li>
-		14
-		&nbsp;
-		<i>(vierzehn)</i>
+		14 &nbsp; <i>(vierzehn)</i>
 		&nbsp; = &nbsp;
 		&chcy;&iecy;&tcy;&ycy;&#769;&rcy;&ncy;&acy;&dcy;&tscy;&acy;&tcy;&softcy;
 	</li>
 	<li>
-		15
-		&nbsp;
-		<i>(f&uuml;nfzehn)</i>
+		15 &nbsp; <i>(f&uuml;nfzehn)</i>
 		&nbsp; = &nbsp;
 		&pcy;&yacy;&tcy;&ncy;&acy;&#769;&dcy;&tscy;&acy;&tcy;&softcy;
 	</li>
 	<li>
-		16
-		&nbsp;
-		<i>(sechzehn)</i>
+		16 &nbsp; <i>(sechzehn)</i>
 		&nbsp; = &nbsp;
 		&shcy;&iecy;&scy;&tcy;&ncy;&acy;&#769;&dcy;&tscy;&acy;&tcy;&softcy;
 	</li>
 	<li>
-		17
-		&nbsp;
-		<i>(siebzehn)</i>
+		17 &nbsp; <i>(siebzehn)</i>
 		&nbsp; = &nbsp;
 		&scy;&iecy;&mcy;&ncy;&acy;&#769;&dcy;&tscy;&acy;&tcy;&softcy;
 	</li>
 	<li>
-		18
-		&nbsp;
-		<i>(achtzehn)</i>
+		18 &nbsp; <i>(achtzehn)</i>
 		&nbsp; = &nbsp;
 		&vcy;&ocy;&scy;&iecy;&mcy;&ncy;&acy;&#769;&dcy;&tscy;&acy;&tcy;&softcy;
 	</li>
 	<li>
-		19
-		&nbsp;
-		<i>(neunzehn)</i>
+		19 &nbsp; <i>(neunzehn)</i>
 		&nbsp; = &nbsp;
 		&dcy;&iecy;&vcy;&yacy;&tcy;&ncy;&acy;&#769;&dcy;&tscy;&acy;&tcy;&softcy;
 	</li>
 	<li>
-		20
-		&nbsp;
-		<i>(zwanzig)</i>
+		20 &nbsp; <i>(zwanzig)</i>
 		&nbsp; = &nbsp;
 		&dcy;&vcy;&acy;&#769;&dcy;&tscy;&acy;&tcy;&softcy;
 	</li>
 	<li>
-		21
-		&nbsp;
-		<i>(einundzwanzig)</i>
+		21 &nbsp; <i>(einundzwanzig)</i>
 		&nbsp; = &nbsp;
 		&dcy;&vcy;&acy;&#769;&dcy;&tscy;&acy;&tcy;&softcy;
 		&ocy;&dcy;&icy;&#769;&ncy;
 	</li>
 	<li>
-		30
-		&nbsp;
-		<i>(drei&szlig;ig)</i>
+		30 &nbsp; <i>(drei&szlig;ig)</i>
 		&nbsp; = &nbsp;
 		&tcy;&rcy;&icy;&#769;&dcy;&tscy;&acy;&tcy;&softcy;
 	</li>
 	<li>
-		40
-		&nbsp;
-		<i>(vierzig)</i>
+		40 &nbsp; <i>(vierzig)</i>
 		&nbsp; = &nbsp;
 		&scy;&ocy;&#769;&rcy;&ocy;&kcy;
 	</li>
 	<li>
-		50
-		&nbsp;
-		<i>(f&uuml;nfzig)</i>
+		50 &nbsp; <i>(f&uuml;nfzig)</i>
 		&nbsp; = &nbsp;
 		&pcy;&yacy;&tcy;&softcy;&dcy;&iecy;&scy;&yacy;&#769;&tcy;
 	</li>
 	<li>
-		60
-		&nbsp;
-		<i>(sechzig)</i>
+		60 &nbsp; <i>(sechzig)</i>
 		&nbsp; = &nbsp;
 		&shcy;&iecy;&scy;&tcy;&softcy;&dcy;&iecy;&scy;&yacy;&#769;&tcy;
 	</li>
 	<li>
-		70
-		&nbsp;
-		<i>(siebzig)</i>
+		70 &nbsp; <i>(siebzig)</i>
 		&nbsp; = &nbsp;
 		&scy;&iecy;&#769;&mcy;&softcy;&dcy;&iecy;&scy;&yacy;&tcy;
 	</li>
 	<li>
-		80
-		&nbsp;
-		<i>(achtzig)</i>
+		80 &nbsp; <i>(achtzig)</i>
 		&nbsp; = &nbsp;
 		&vcy;&ocy;&#769;&scy;&iecy;&mcy;&softcy;&dcy;&iecy;&scy;&yacy;&tcy;
 	</li>
 	<li>
-		90
-		&nbsp;
-		<i>(neunzig)</i>
+		90 &nbsp; <i>(neunzig)</i>
 		&nbsp; = &nbsp;
 		&dcy;&iecy;&vcy;&yacy;&ncy;&ocy;&#769;&scy;&tcy;&ocy;
 	</li>
 	<li>
-		100
-		&nbsp;
-		<i>
-			(einhundert
-			/
-			hundert)
-		</i>
+		100 &nbsp; <i>((ein)hundert)</i>
 		&nbsp; = &nbsp;
 		&scy;&tcy;&ocy;
 		&nbsp;
@@ -2107,73 +1940,52 @@ tags:
 		<i>(pl.)</i>
 	</li>
 	<li>
-		200
-		&nbsp;
-		<i>(zweihundert)</i>
+		200 &nbsp; <i>(zweihundert)</i>
 		&nbsp; = &nbsp;
 		&dcy;&vcy;&iecy;&#769;&scy;&tcy;&icy;
 	</li>
 	<li>
-		300
-		&nbsp;
-		<i>(dreihundert)</i>
+		300 &nbsp; <i>(dreihundert)</i>
 		&nbsp; = &nbsp;
 		&tcy;&rcy;&icy;&#769;&scy;&tcy;&acy;
 	</li>
 	<li>
-		400
-		&nbsp;
-		<i>(vierhundert)</i>
+		400 &nbsp; <i>(vierhundert)</i>
 		&nbsp; = &nbsp;
 		&chcy;&iecy;&tcy;&ycy;&#769;&rcy;&iecy;&scy;&tcy;&acy;
 	</li>
 	<li>
-		500
-		&nbsp;
-		<i>(f&uuml;nfhundert)</i>
+		500 &nbsp; <i>(f&uuml;nfhundert)</i>
 		&nbsp; = &nbsp;
 		&pcy;&yacy;&tcy;&softcy;&scy;&ocy;&#769;&tcy;
 	</li>
 	<li>
-		600
-		&nbsp;
-		<i>(sechshundert)</i>
+		600 &nbsp; <i>(sechshundert)</i>
 		&nbsp; = &nbsp;
 		&shcy;&iecy;&scy;&tcy;&softcy;&scy;&ocy;&#769;&tcy;
 	</li>
 	<li>
-		700
-		&nbsp;
-		<i>(siebenhundert)</i>
+		700 &nbsp; <i>(siebenhundert)</i>
 		&nbsp; = &nbsp;
 		&scy;&iecy;&mcy;&softcy;&scy;&ocy;&#769;&tcy;
 	</li>
 	<li>
-		800
-		&nbsp;
-		<i>(achthundert)</i>
+		800 &nbsp; <i>(achthundert)</i>
 		&nbsp; = &nbsp;
 		&vcy;&ocy;&scy;&iecy;&mcy;&softcy;&scy;&ocy;&#769;&tcy;
 	</li>
 	<li>
-		900
-		&nbsp;
-		<i>(neunhundert)</i>
+		900 &nbsp; <i>(neunhundert)</i>
 		&nbsp; = &nbsp;
 		&dcy;&iecy;&vcy;&yacy;&tcy;&softcy;&scy;&ocy;&#769;&tcy;
 	</li>
 	<li>
-		1000
-		&nbsp;
-		<i>(tausend)</i>
+		1000 &nbsp; <i>(tausend)</i>
 		&nbsp; = &nbsp;
 		&tcy;&ycy;&#769;&scy;&yacy;&chcy;&acy;
-		&nbsp;
-		<i>(sg.)</i>
-		/
-		&tcy;&ycy;&#769;&scy;&yacy;&chcy;&icy;
-		&nbsp;
-		<i>(pl.)</i>
+		&nbsp; <i>(sg.)</i>
+		/ &tcy;&ycy;&#769;&scy;&yacy;&chcy;&icy;
+		&nbsp; <i>(pl.)</i>
 	</li>
 	<li>
 		&hellip;
@@ -2198,7 +2010,7 @@ tags:
 		&nbsp; = &nbsp;
 		Ach!
 		/
-		Au<i>(a)</i>!
+		Au(a)!
 		/
 		Autsch!
 		/
@@ -2207,28 +2019,23 @@ tags:
 	<li>
 		&dcy;&ocy;
 		&nbsp; = &nbsp;
-		bis
-		<i>(zu)</i>
+		bis (zu)
 		/
 		vor
 	</li>
 	<li>
 		&zcy;&acy;
-		&nbsp;
-		<i>(Anlass/Zweck)</i>
+		&nbsp; <i>(Anlass/Zweck)</i>
 		&nbsp; = &nbsp;
-		au&szlig;erhalb
-		<i>(von)</i>
+		au&szlig;erhalb (von)
 		/
-		<i>(im Austausch)</i>
-		f&uuml;r
+		(im Austausch) f&uuml;r
 		/
 		gegen
 		/
 		hinter
 		/
-		jenseits
-		<i>(von)</i>
+		jenseits (von)
 		/
 		wegen
 		/
@@ -2243,8 +2050,7 @@ tags:
 	</li>
 	<li>
 		&icy;&zcy;
-		&nbsp;
-		<i>(+ gen.)</i>
+		&nbsp; <i>(+ gen.)</i>
 		&nbsp; = &nbsp;
 		aus
 		/
@@ -2252,8 +2058,7 @@ tags:
 	</li>
 	<li>
 		&ncy;&acy;
-		&nbsp;
-		<i>(r&auml;umlich)</i>
+		&nbsp; <i>(r&auml;umlich)</i>
 		&nbsp; = &nbsp;
 		auf
 		/
@@ -2297,10 +2102,9 @@ tags:
 	</li>
 	<li>
 		&pcy;&ocy;-
-		&nbsp;
-		<i>(Sprachpartikel)</i>
+		&nbsp; <i>(Sprachpartikel)</i>
 		&nbsp; = &nbsp;
-		<i>(auf)</i>
+		(auf)
 	</li>
 	<li>
 		&ucy;
@@ -2314,35 +2118,33 @@ tags:
 		&mcy;&iecy;&ncy;&yacy;&#769;
 		&hellip;
 		&nbsp; = &nbsp;
-		Ich habe
-		&hellip;
+		Ich habe &hellip;
 	</li>
 	<li>
 		&Ucy;
 		&tcy;&iecy;&bcy;&yacy;&#769;
 		&hellip;
 		&nbsp; = &nbsp;
-		Du hast
-		&hellip;
+		Du hast &hellip;
 	</li>
 	<li>
 		&Ucy;
 		&tcy;&iecy;&bcy;&yacy;&#769;
-		&hellip;
-		?
+		&hellip; ?
 		&nbsp; = &nbsp;
-		Hast du
-		&hellip;
-		?
+		Hast du &hellip; ?
 	</li>
 	<li>
 		&Ucy;
 		&tcy;&iecy;&bcy;&yacy;&#769;
 		&tcy;&rcy;&icy;
-		&scy;&iecy;&kcy;&ucy;&#769;&ncy;&dcy;&ycy;
-		?
+		&scy;&iecy;&kcy;&ucy;&#769;&ncy;&dcy;&ycy;?
 		&nbsp; = &nbsp;
-		Hast du drei Sekunden
-		<i>(Zeit)</i>?
+		Hast du drei Sekunden (Zeit)?
+	</li>
+	<li>
+		&chcy;&tcy;&ocy;
+		&nbsp; = &nbsp;
+		was
 	</li>
 </ul>
