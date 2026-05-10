@@ -101,7 +101,9 @@ tags:
 - [VAG Nürnberg](https://www.vag.de/)
 - [VGN Onlineshop](https://meinabo.vag.de/Login.aspx)
 
-## Multimeida / Social Media
+## Multimedia / Social Media
+- [Rumble](https://rumble.com)
+	> [Robert aus Nürnberg](https://rumble.com/c/c-7840632/videos)
 - [TikTok](https://www.tiktok.com/de-DE)
 	> [Abdu](https://www.tiktok.com/@thevoiceeman)
 	> [Abduspeaks](https://www.tiktok.com/@abduspeaks0)
@@ -135,10 +137,12 @@ tags:
 	> [Saskia Fr&ouml;hlich](https://www.tiktok.com/@saskiaistfroehlich)
 	> [Spread the gospel](https://www.tiktok.com/@spread.the.gospel854)
 	> [The GRIM](https://www.tiktok.com/@thegrim.network)
+	> [Tim Vollert](https://www.tiktok.com/@3minutenwissen)
 	> [Triggerzonex](https://www.tiktok.com/@triggerzonex)
 	> [Ulrike kocht auch](https://www.tiktok.com/@ulrike.kocht.auch)
 	> [User8267963720372](https://www.tiktok.com/@user8267963720372)
 	> [Vincent](https://www.tiktok.com/@vinqcent)
+	> [WissenSchock](https://www.tiktok.com/@wissenschock_)
 	> [Yasmin](https://www.tiktok.com/@yasmin.denize)
 - [Vimeo](https://vimeo.com/)
 - [YouTube](https://www.youtube.com/)
@@ -514,7 +518,6 @@ tags:
 - [Roblox](https://www.roblox.com/users/9315024541/profile)
 - [Robosen](https://de.robosen.com/)
 - [Rocket League E-Sports](https://esports.rocketleague.com/#)
-- [Rumble](https://rumble.com/c/c-7840632/videos)
 - [Runway](https://app.runwayml.com/login)
 
 ## S
