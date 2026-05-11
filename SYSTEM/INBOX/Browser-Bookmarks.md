@@ -39,6 +39,7 @@ tags:
 - [AI Vocal Remover](https://remusic.ai/ai-vocal-remover)
 - [ChatGPT](https://chatgpt.com/)
 - [Grok](https://grok.com/imagine/post/240a8bed-bc2b-4876-b935-94b36167199b)
+- [Vizzy.io](https://vizzy.io/)
 - [Vocal Remover](https://vocalremover.org/de/)
 - [Watermark Remover](https://www.watermarkremover.io/)
 
@@ -607,7 +608,6 @@ tags:
 - [Video Online Schneiden](https://online-video-cutter.com/de/)
 - [Videobolt](https://videobolt.net/templates/intro)
 - [VirusTotal](https://www.virustotal.com/gui/home/upload)
-- [Vizzy.io](https://vizzy.io/)
 - [vTuner Internet Radio](https://vtuner.com/setupapp/guide/asp/BrowseStations/startpage.asp)
 
 ## W
