@@ -39,16 +39,22 @@ tags:
 - [AI Vocal Remover](https://remusic.ai/ai-vocal-remover)
 - [ChatGPT](https://chatgpt.com/)
 - [Grok](https://grok.com/imagine/post/240a8bed-bc2b-4876-b935-94b36167199b)
+- [ThisPersonDoesNotExist](https://this-person-does-not-exist.com/de)
+- [Udio](https://www.udio.com/my-creations)
 - [Vizzy.io](https://vizzy.io/)
 - [Vocal Remover](https://vocalremover.org/de/)
 - [Watermark Remover](https://www.watermarkremover.io/)
 
-## Christlich / Spirituell
+## Christlich / Lifestyle / Spirituell
 - [1. Mose 1 - Lutherbibel 2017 (LU17) - die-bibel.de](https://www.die-bibel.de/bibeln/online-bibeln/lesen/LU17/GEN.1/1.-Mose-1)
 - [Achtsamkeitsakademie](https://app.achtsamkeitsakademie.de/app)
 - [Bibel TV](https://www.bibeltv.de/home/)
 - [Bibelserver (Neues Leben Bibel)](https://www.bibleserver.com/NLB/R%C3%B6mer10)
 - [Deutsche Bibelgesellschaft](https://www.die-bibel.de/)
+- GRIM-Circle (Ring of GRIM)
+	> [RING of GRIM](https://ringofgrim.com/)
+	> [The GRIM Circles](https://grimcircles.com/)
+	> [The GRIM Reset Protocol](https://www.grimweapon.com/)
 
 ## Downloads
 - [X2Download](https://x2download.com/de28)
@@ -588,7 +594,6 @@ tags:
 - [Tetris](https://tetris.com/play-tetris)
 - [Text To Image - AI Image Generator API | DeepAI](https://deepai.org/machine-learning-model/text2img)
 - [thegraycuber.github.io/gaussian.html](https://thegraycuber.github.io/gaussian.html)
-- [ThisPersonDoesNotExist](https://this-person-does-not-exist.com/de)
 - [Thomann (Musikhaus)](https://www.thomann.de/de/mythomann.html)
 - [Thuum.org](https://www.thuum.org/)
 - [Tiddlyhost](https://tiddlyhost.com/sites)
@@ -603,7 +608,6 @@ tags:
 ## U
 - [Ubisoft](https://ubisoftconnect.com/en-US/games/)
 - [Ubisoft](https://www.ubisoft.com/de-de/)
-- [Udio](https://www.udio.com/my-creations)
 - [Udm14](https://udm14.com/)
 - [UNO-Spielregeln](https://www.uno-kartenspiel.de/spielregeln/)
 - [Useless Web](https://theuselessweb.com/)
