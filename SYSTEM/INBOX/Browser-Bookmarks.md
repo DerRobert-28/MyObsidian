@@ -103,6 +103,8 @@ tags:
 - [90489 - Jobsuche der BA](https://www.arbeitsagentur.de/jobsuche/suche?angebotsart=1&wo=90489&umkreis=25&arbeitsort=N%C3%BCrnberg,%20Mittelfranken&arbeitszeit=vz;tz)
 - [Arbeitsagentur](https://web.arbeitsagentur.de/profil/profil-ui/pd/?state=c73e019ac08647de91db0652e0da2fc2&session_state=749e3046-b3e7-4ed9-84fd-b39bd70359e7&iss=https%3A%2F%2Fsso.arbeitsagentur.de%2Fauth%2Frealms%2FOCP&code=0fbe36eb-7ad5-0155-9b94-2984d8f625f0.749e3046-b3e7-4ed9-84fd-b39bd70359e7.profil-online)
 - [Arbeitsamt](https://web.arbeitsagentur.de/profil/profil-ui/pd/)
+- [Linked-In (Jobsuche)](https://www.linkedin.com/jobs/)
+- [Linked-In (Profil)](https://www.linkedin.com/in/robert-lang-kirchhoefer)
 
 ## Mobilität
 - [VAG Nürnberg](https://www.vag.de/)
@@ -145,6 +147,7 @@ tags:
 	> [Monika kocht](https://www.tiktok.com/@mnika1987)
 	> [Nogostay / Norman Ted](https://www.tiktok.com/@norman_ted)
 	> [Oemer_y61](https://www.tiktok.com/@bludixlive)
+	> [Off Grid Austin](https://www.tiktok.com/@offgridaustin)
 	> [Rahman (Alc)](https://www.tiktok.com/@rahman.alc)
 	> [Rami_redet](https://www.tiktok.com/@rami_redet)
 	> [Royale.Discipline](https://www.tiktok.com/@royale.discipline)
