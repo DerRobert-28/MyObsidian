@@ -1015,6 +1015,177 @@ tags:
 	</ol>
 </p>
 
+# Was ist ehrenfaft &hellip; und was nicht?
+<p style="text-align:justify">
+	<ol>
+		<li>
+			EHRENHAFT
+			&dash; und somit
+			<b>GOTT</b>
+			zu Ehren
+			&dash; sind:
+			<ul>
+				<li>
+					bedingungslose Liebe &amp; Respekt gegen&uuml;ber
+					<b>GOTT</b>,
+					den Mitmenschen und sich selbst
+					&nbsp;
+					<i>(Liebe ist n&auml;mlich zun&auml;chst eine Entscheidung!)</i>
+				</li>
+				<li>
+					Ehrlichkeit/Wahrhheit
+					&nbsp;
+					<i>
+						(in Liebe,
+						Respekt und Weisheit)
+					</i>
+				</li>
+				<li>
+					gute/positive Worte
+					&nbsp;
+					<i>
+						(aufbauend,
+						liebevoll,
+						tollerant,
+						tr&ouml;stend,
+						unterst&uuml;tzend,
+						verst&auml;ndnisvoll,
+						wertsch&auml;tzend,
+						&hellip;)
+					</i>
+				</li>
+				<li>
+					Heraushalten aus fremden Angelegenheiten
+					&nbsp;
+					<i>
+						(das sind alle,
+						die nicht deine eigenen sind;
+						siehe Abschnitt:
+						&quot;Die 3 Angelegenheiten&quot;)
+					</i>
+				</li>
+				<li>Kritik &amp; Meinung objektiv/sachlich &auml;u&szlig;ern</li>
+				<li>
+					l&ouml;sungsorientiertes Denken
+					&nbsp;
+					<i>(&hellip;, wenn es etwas zu tun gibt)</i>
+				</li>
+				<li>
+					positive Selbstgespr&auml;che
+					&nbsp;
+					<i>
+						(z.B.
+						&quot;Ich bin liebenswert.&quot;)
+					</i>
+				</li>
+				<li>
+					teilen mit seinen Mitmenschen,
+					was man hat
+				</li>
+			</ul>
+		</li>
+		<li>
+			S&Uuml;NDHAFT
+			&dash; und somit
+			<b>GOTT</b>
+			und sich selbst gegen&uuml;ber ehren- und respektlos
+			&dash; sind:
+			<ul>
+				<li>
+					Hass
+					&nbsp;
+					<i>
+						(Beleidigungen,
+						Beschimpfungen,
+						&hellip;)
+					</i>
+				</li>
+				<li>
+					L&uuml;gen
+					&nbsp;
+					<i>
+						(Anstandsl&uuml;gen,
+						Besch&ouml;nigungen,
+						gesellschaftlich akzeptierte oder gar erwartete L&uuml;gen,
+						Halbwahrheiten,
+						kleine Unwahrheiten,
+						Notl&uuml;gen,
+						&hellip;)
+					</i>
+				</li>
+				<li>
+					negative Selbstgespr&auml;che
+					&nbsp;
+					<i>
+						(Stichwort:
+						&quot;innerer Kritiker&quot;,
+						z.B.
+						&quot;Ich kann/wei&szlig; nichts.&quot;)
+					</i>
+				</li>
+				<li>
+					<i>(ungefragtes)</i>
+					Einmischen in fremde Angelegenheiten
+					&nbsp;
+					<i>
+						(das sind alle,
+						die nicht deine eigenen sind;
+						siehe Abschnitt:
+						&quot;Die 3 Angelegenheiten&quot;)
+					</i>
+				</li>
+				<li>
+					<i>(st&auml;ndiges)</i>
+					Begehren
+					&nbsp;
+					<i>
+						(Geiz,
+						Gier,
+						Missgunst,
+						Neid,
+						&hellip;)
+					</i>
+				</li>
+				<li>
+					unsachliche Kritik/Meinung
+					&nbsp;
+					<i>
+						(Ironie,
+						Polemik,
+						Sarkasmus
+						&hellip;;
+						Hass ist n&auml;mlich keine Meinung!)
+					</i>
+				</li>
+				<li>
+					st&auml;ndiges Jammern
+					&nbsp;
+					<i>
+						(Fluchen,
+						Klatschen,
+						L&auml;stern,
+						N&ouml;rgeln,
+						Schimpfen,
+						Tratschen,
+						&hellip;)
+					</i>
+				</li>
+				<li>
+					vulg&auml;re Sprache
+					&nbsp;
+					<i>
+						(Ausdrücke,
+						F&auml;kalsprache,
+						Fl&uuml;che,
+						Schimpfwörter,
+						&hellip;)
+					</i>				
+				</li>
+			</ul>
+		</li>
+	</ol>
+</p>
+
 # Was mich an unserer heutigen Gesellschaft nervt bzw. st&ouml;rt &hellip;
 <p style="text-align:justify">
 	Es gibt vieles,
