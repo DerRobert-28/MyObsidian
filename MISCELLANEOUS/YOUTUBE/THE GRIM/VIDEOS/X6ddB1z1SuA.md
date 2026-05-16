@@ -45,7 +45,7 @@ tags:
 			egal ob du reich oder arm bist,
 			lebe dem&uuml;tig!
 			Senke deine Fixkosten,
-			ansonsten wird das materielle,
+			ansonsten wird das Materielle,
 			was du besitzt,
 			irgendwann dich besitzen.
 			Das Geistliche,

@@ -1015,7 +1015,7 @@ tags:
 	</ol>
 </p>
 
-# Was ist ehrenfaft &hellip; und was nicht?
+# Was ist ehrenfaft &hellip; und was nicht? _(Beispiele)_
 <p style="text-align:justify">
 	<ol>
 		<li>
@@ -1108,8 +1108,9 @@ tags:
 						Besch&ouml;nigungen,
 						gesellschaftlich akzeptierte oder gar erwartete L&uuml;gen,
 						Halbwahrheiten,
-						kleine Unwahrheiten,
+						&quot;kleine&quot; Unwahrheiten,
 						Notl&uuml;gen,
+						Verharmlosungen,
 						&hellip;)
 					</i>
 				</li>
@@ -1162,8 +1163,11 @@ tags:
 					&nbsp;
 					<i>
 						(Fluchen,
+						Klagen,
 						Klatschen,
 						L&auml;stern,
+						Maulen,
+						Meckern,
 						N&ouml;rgeln,
 						Schimpfen,
 						Tratschen,
