@@ -1,0 +1,354 @@
+---
+created: 2026-05-17T22:53
+tags:
+- ref
+- reference
+- referenz
+---
+# Das hier geh&ouml;rt alles in die Kategorie/Sparte "Gossipping"/"Jammern"/"Talking Shit":
+- (absichtlich) provokanter oder absurder Online-Content
+- (absichtliches) Erzeugen oder Ausschlachten von Konflikten
+- (absichtliches) Provozieren emotionaler Reaktionen
+- (allgemeines) Klagen &uuml;ber das Leben
+- (alte) Geschichten von vor Jahren wieder ausgraben
+- (dauerhafte) Grundunzufriedenheit
+- (dauerhafte) ironische Negativit&auml;t
+- (dauerhaftes) kritisches Kommentieren kleiner Dinge
+- (dauernd) negative emotionale Aufmerksamkeit ziehen
+- (direktes) Dissen / Dissing
+- (eskalierte) Beschwerden gegen&uuml;ber Servicepersonal
+- (fast) ausschlie&szlig;lich negative Bewertungen
+- (feindselige) Online-Angriffe
+- (gegenseitige) Verst&auml;rkung von Beschwerden
+- (gegenseitiges) &Uuml;berbieten mit Problemen
+- (gegenseitiges) Verst&auml;rken von Zynismus
+- (gemeinsames) Meckern als soziale Bindung
+- (hoch) quengelig &uuml;ber total banale Sachen jammern
+- (indirekte) Online-Beschwerden ohne Namensnennung
+- (indirekte/subtile) Beleidigungen
+- (indirektes) Andeuten von Unzufriedenheit
+- (kleine) gezielte verbale Angriffe
+- (kleine) Probleme dramatisch aufblasen
+- (lockeres) Reden &uuml;ber das Privatleben anderer
+- (meist) belangloses soziales Gerede mit Unterhaltungswert
+- (negative oder peinliche) Infos über jemanden verbreiten, oft mit Schadenfreude
+- (negatives) Hochschaukeln im Gespr&auml;ch
+- (negatives) Kreisen ohne L&ouml;sungsorientierung
+- (negatives) Online-Dauerkommentieren
+- (pauschale) negative Haltung ohne konstruktiven Inhalt
+- (provokantes) &Uuml;berschreiten sozialer Grenzen
+- (provokantes) Herabreden, oft wettbewerbsbezogen
+- (scheinbar) besorgtes Reden, das eigentlich schadet
+- (scheinbar) harmlose Kommentare mit versteckter Spitze
+- (sog.) &quot;Flurfunk&quot;
+- (st&auml;ndig) neue Emp&ouml;rungsthemen suchen
+- (st&auml;ndiges) Fordern emotionaler Best&auml;tigung
+- (st&auml;ndiges) Suchen nach Konflikt und Emotion
+- (stark) selbstmitleidiger Ton
+- (systematische) verbale Herabsetzung
+- (triviale) Beschwerden ohne echte Relevanz
+- (wiederholtes) Darstellen eigener Machtlosigkeit
+- &ouml;ffentliches Anprangern von Fehlverhalten
+- &quot;Just joking&quot;-Beleidigungen
+- &quot;Spa&szlig;&quot;, der eigentlich aggressiv ist
+- &quot;Why me?&quot;-Rhetorik
+- &uuml;ber _(neutrale oder positive)_ Dinge reden, die jemand gemacht hat
+- &uuml;ber andere l&auml;stern und gleichzeitig sich selbst als Opfer darstellen
+- &uuml;ber dieselben Themen immer wieder jammern &nbsp; _(, ohne etwas zu &auml;ndern)_
+- &uuml;bertrieben dramatisches Leiden
+- &uuml;bertrieben emp&ouml;rt sein &uuml;ber etwas, das einen eigentlich nicht wirklich betrifft
+- &uuml;bertriebenes Augenrollen/Mimik/Seufzen ohne Worte
+- abwertendes Reden &uuml;ber andere zur sozialen Abwertung
+- Abwertung aus Neid
+- aggressiv-abwertendes Reden &uuml;ber Personen oder Gruppen
+- aggressiv-negatives Beschweren
+- alles als &quot;Spaß&quot; verpacken &nbsp; _(Roasting-Style)_
+- alles als aussichtslos darstellen
+- alles am System (Gesellschaft/Politik/&hellip;) ist &quot;sch&hellip;e&quot;
+- als &uuml;bertrieben oder unreif wahrgenommenes Klagen
+- andere herabsetzen, um Zugeh&ouml;rigkeit zu kontrollieren
+- andere kritisieren zur eigenen Aufwertung
+- Andeutungen machen, damit andere spekulieren
+- Attention-Whining
+- auf der Arbeit st&auml;ndig &uuml;ber Chef/Kollegen/Kunden l&auml;stern
+- b&ouml;swilliger Klatsch
+- B&uuml;roklatsch &uuml;ber Kollegen oder Management
+- Backtalking
+- Bad-Faith-Criticism
+- Baiting
+- Beleidigungen
+- Beleidigungen hinter Humor verstecken
+- Beschimpfungen statt Argumente
+- Beschwerden &nbsp; _(allg.)_
+- Beschwerden &uuml;ber Arbeit, Kollegen oder F&uuml;hrung
+- Beschwerden mit L&ouml;sungsorientierung &nbsp; _(Graubereich)_
+- Beschwerden zur Selbstdarstellung
+- besonders gen&uuml;sslich negative News &uuml;ber andere verbreiten
+- Betonung der eigenen Sonderbelastung
+- bissige Nebenbemerkungen
+- Bitching
+- Bullying
+- Call-Out-Culture
+- Cancel-Culture / Cancel-Gossipping
+- Catastrophizing-Complaints
+- Celebrity-Gossipping
+- Character-Assassination
+- Cheap-Shots
+- Chronic-Dissatisfaction
+- Chronic-Grievance-Identity
+- Chronically-Online-Outrage
+- Chronisches N&ouml;rgeln
+- Circlejerk-Negativity
+- Clowning-on-Someone
+- Competitive-Suffering
+- Complaining
+- Complaint-Bonding
+- Complaint-Culture
+- Complaint-Spiraling
+- Concern-Trolling
+- Constructive-Complaining
+- Customer-Rage / Customer-Raging
+- Cyberbullying
+- Cynicism-Spirals
+- Dampf ablassen, weil man gerade frustriert ist &nbsp; _(meist einmalig)_
+- Dark-Humour(-Gossipping)
+- Dauerkritik an Politik oder Gesellschaft
+- demonstrative Respektlosigkeit
+- demonstratives Beleidigtsein
+- Dogpiling
+- Doom-Talking / Doom-Whining
+- Doomscroll-Discourse
+- Drama-Addiction / Drama-Farming
+- Echo-Chamber-Resentment
+- Edgelord-Talking
+- Einmischen in _(fremde)_ Angelegenheiten
+- Emotional-Blackmail &nbsp; _(emotionale Erpressung)_
+- Emotional-Dumping
+- emotionaler, oft langer Wutausbruch &uuml;ber ein Thema
+- emotionales Gerede &uuml;ber fremde Internetpersonen
+- emotionales, oft wiederholtes Beklagen
+- Emp&ouml;rung als Statussignal
+- Endlos &uuml;ber den/die Ex herziehen
+- Endlosschleife &uuml;ber das eigene schwere Leben
+- Energy-Vampire-Behaviour
+- Erfolge/Gl&uuml;ck von anderen kleinreden
+- ernsthaftes Ausdruckgeben von Leid oder Problemen
+- Erz&auml;hlen peinlicher Geschichten zur Unterhaltung
+- Ex-Partner-Shit-Talking
+- Existential-Complaining
+- False-Concern
+- Fishing-for-Dirt
+- Flaming
+- Fluchen
+- Fokus auf &quot;wie&quot; jemand redet statt auf Inhalte
+- Fokus auf Skandale und Fehlverhalten
+- Freude am Scheitern anderer
+- Frust &uuml;ber Pendeln oder Infrastruktur
+- Frust ablassen ohne zwingenden L&ouml;sungswunsch
+- Frustabbau mit emotionalem Entlastungsziel
+- Gatekeeping-Criticism
+- Ger&uuml;chte (verbreiten)
+- Ger&uuml;chtek&uuml;che
+- Gerede &uuml;ber andere
+- Gerede zur Kl&auml;rung sozialer Hierarchien
+- gezielt nach belastenden Infos suchen
+- gezielt schlecht &uuml;ber jemanden reden, weil man selbst &quot;angepisst&quot; ist
+- gezielte Rufsch&auml;digung
+- Gossipping
+- Grumbling
+- Gruppen-Gossipping
+- Gruppen, die prim&auml;r vom Spott leben
+- gruppenverst&auml;rkte Negativit&auml;t
+- Hating
+- herablassender, ver&auml;chtlicher Ton
+- Hilfe-heischendes Whining
+- hinter dem R&uuml;cken negativ &uuml;ber jemanden reden.
+- Hopelessness-Looping
+- Hostile-Bantering
+- Humiliation-Gossipping
+- humorgetarntes Shit-Talking
+- humorvolle, aber harte Beleidigungen
+- Hypercritical-Commentary
+- Identit&auml;t stark um Beschwerden herum aufbauen
+- im Kreis mehrerer Leute gleichzeitig &uuml;ber einen Abwesenden herziehen
+- Immer die eigene Opferrolle betonen
+- Informationen, die Gruppenzugeh&ouml;rigkeit signalisieren
+- informeller Austausch &uuml;ber problematische Personen
+- Inhalte, die absichtlich Emp&ouml;rung erzeugen
+- Insider-Gossipping
+- internetgetriebene Daueremp&ouml;rung
+- intime oder dramatische Infos ausplaudern.
+- Ironie
+- Irony-Poisoning
+- Jammern &nbsp; _(allg.)_
+- Jammern &uuml;ber Altern (k&ouml;rperlichen Verfall) und Krankheit(en)
+- Jammern &uuml;ber verpasste Chancen und hypothetische Szenarien
+- Jammern prim&auml;r f&uuml;r Aufmerksamkeit
+- Jammern, damit andere einen tr&ouml;sten oder L&ouml;sungen liefern
+- Jammern, um Zuspruch zu provozieren
+- jammerndes Beschweren
+- Jealous-Trashing
+- jedes Gespr&auml;ch auf negative Themen lenken
+- jemandem offen ins Gesicht oder hinterm R&uuml;cken &apos;runtermachen
+- jemanden &ouml;ffentlich entwerten
+- jemanden gezielt triggern
+- jemanden in der Gruppe zum Running Gag machen
+- jemanden kollektiv auslachen
+- Klagen
+- Klatsch(en)
+- Kleinkind-Whining
+- kleinteiliges, penetrantes Kritisieren
+- Kollegen/Mitbewerber systematisch schlechtmachen
+- kollektives negatives Reden &uuml;ber eine Person
+- Konkurrenz-Bashing
+- Kritik ohne ehrliches Interesse
+- L&auml;stern
+- Learned-Helplessness(-Talking)
+- Leiden betonen, um Anerkennung zu bekommen
+- leises, konstantes Unzufriedensein
+- Low-Stakes-Complaining
+- Martyr-Complaining
+- Maulen
+- Mean-Girl-Talking
+- Meckern
+- Melodramatic-Complaining
+- mit versteckten Andeutungen und &quot;Komplimenten&quot; beleidigen
+- mit Vorw&uuml;rfen &quot;Dreck werfen&quot;
+- Moaning
+- Mobbing-Light
+- Mockery
+- Mocking-Impressions
+- Moral-Grandstanding
+- moralisch aufgeladenes Gerede mit sozialer &Auml;chtung
+- moralische Fehler anderer &uuml;berm&auml;&szlig;ig &uuml;berwachen
+- moralisches Verurteilen anderer zur Selbstdarstellung
+- Mudslinging
+- Mutual-Complaining-Ritual
+- N&ouml;rgeln
+- Nach&auml;ffen oder imitierendes L&auml;cherlichmachen
+- Name-Calling
+- Neediness-Spiraling
+- Negative-Bonding
+- Negativity-Broadcasting
+- Neid-Shit-Talking
+- neutrale Ereignisse als Angriffe interpretieren
+- Nitpicking
+- obsessives Kritisieren von Details
+- Opfer-Whining
+- Opferhaltung (&quot;Das bin/kann/wei&szlig; ich nicht.&quot;)
+- organisierte Diffamierung.
+- Outrage-Cycling
+- Parasocial-Gossipping
+- passiv-aggressive Beschwerden
+- Passive-Aggressive-Gossipping
+- Passive-Complaining
+- Performative-Complaining
+- Performative-Outrage
+- Persecution-Framing
+- Playing-the-Victim
+- Polemik
+- Political-Complaining
+- Posts/Screenshots/Stories von anderen analysieren und kommentieren
+- Pouting
+- Predictive-Gossipping
+- Professionelles Jammern
+- Promi-Ger&uuml;chte und Privatleben
+- Provokation f&uuml;r Aufmerksamkeit
+- Public-Shaming
+- Punching-Down
+- Purity-Policing
+- Rache-/Rage-Talking
+- Ragebait
+- Ranten / Ranting
+- Reaction-Farming
+- Reden &uuml;ber Aff&auml;ren, Beziehungen oder Trennungen
+- Relationship-Gossipping
+- Respektlosigkeit
+- Retro-Gossipping
+- Ridiculing
+- Roasting
+- Rumour-Baiting
+- Sarcastic-Undermining
+- Sarkasmus (zur Entwertung)
+- Scandal-Talking
+- Schadenfreude (-Gossipping/-Talking)
+- Schimpfen
+- Schlechtreden
+- schmollendes R&uuml;ckziehen mit implizitem Vorwurf
+- Schw&auml;chere verbal angreifen
+- Second-Order-Complaining
+- Selbstmitleid
+- Selbstmitleids-Loop
+- Self-Pitying
+- Shade-Werfen
+- Shitposting
+- sich &uuml;ber das Beschweren anderer beschweren
+- sich &uuml;ber Kleinigkeiten aufregen &nbsp; _(Preise, Verkehr, Wetter, &hellip;)_
+- sich beschweren, um moralisch &uuml;berlegen zu wirken
+- sich prim&auml;r als Opfer darstellen
+- Silent-Whining
+- situatives Meckern
+- Smear-Campaign
+- Snark / Snark-Communities
+- Sneering-Commentary
+- Snide-Remarks
+- Sniping
+- so tun, als w&uuml;rde man sich sorgen, w&auml;hrend man eigentlich klatscht
+- Social-Media-Gossipping
+- Soft-Manipulation-through-Sadness
+- sozial manipulative, subtile Herabsetzung
+- soziale Blo&szlig;stellung
+- soziale Norm des permanenten Meckerns
+- soziales Verbinden durch gemeinsames Meckern
+- sp&ouml;ttisch-intelligente Herabsetzung
+- Special-Gossipping
+- Speculative-Gossipping
+- Spekulieren, was jemand als N&auml;chstes tun wird
+- Spilling-Tea
+- Status-Gossipping
+- stereotypisches Alltagsmeckern
+- Sticheln statt direkt sagen
+- subtile Schuldgef&uuml;hle erzeugen
+- subtiles Talking-Shit
+- Subtweeting
+- Sulking
+- System-Bashing
+- Talking Shit
+- Talking-Shit
+- Tea-Spilling
+- Therapeutic-Venting
+- tiefgehende/intime Details aus dem Privatleben anderer &nbsp; _(Beziehungen, Geld, Sex, Streit, &hellip;)_
+- Tone-Policing-Gossip
+- Traffic-Complaining
+- Trash-Talking
+- Tratsch(en) &nbsp; _(&quot;harmloses&quot; tratschen)_
+- Tratsch(en) &nbsp; _(bes. in zynisch-humorvoller Form)_
+- Trauma-Dumping
+- Traurigkeit nutzen, um Druck auszu&uuml;ben
+- Trolling
+- unbest&auml;tigte Geschichten weitererz&auml;hlen _(, die wahrscheinlich nicht stimmen)_
+- unbest&auml;tigte Informationen weitererz&auml;hlen
+- unfair-pers&ouml;nliche Angriffe
+- ungefiltertes Abladen emotionaler Last
+- ungefragt (extrem) private negative Dinge erz&auml;hlen und damit andere belasten
+- Unzufriedenheit &uuml;ber etwas ausdr&uuml;cken
+- Validation fishing
+- Ventilieren
+- Venting
+- Verantwortung vermeiden durch Opferrolle
+- Verantwortungslosigkeit 
+- verbale Aggression
+- Verbindung haupts&auml;chlich &uuml;ber gemeinsame Abneigung
+- Vergleichs-Complaining
+- verspottendes L&auml;cherlichmachen
+- Victim-Signaling
+- Virtue-Gossipping
+- Virtue-Signaling(-Complaining) through Outrage
+- Was-w&auml;re-wenn-Whining
+- Weather-Complaining
+- Weinerliches Jammern
+- Whining
+- Whisper-Network
+- wildes Interpretieren ohne Faktenbasis
+- Workplace-Complaining
+- Workplace-Gossipping
