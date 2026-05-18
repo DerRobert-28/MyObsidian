@@ -37,6 +37,7 @@ tags:
 - [AHA Music (Recognition)](https://www.aha-music.com/identify-songs-music-recognition-online/upload/b1285e9d65c564998cdd9843e8521bc1#upload-div)
 - [AI Kitchen](https://labs.google/fx)
 - [AI Vocal Remover](https://remusic.ai/ai-vocal-remover)
+- [Arena AI](https://arena.ai)
 - [ChatGPT](https://chatgpt.com/)
 - [Grok](https://grok.com/imagine/post/240a8bed-bc2b-4876-b935-94b36167199b)
 - [ThisPersonDoesNotExist](https://this-person-does-not-exist.com/de)
@@ -135,6 +136,7 @@ tags:
 	> [Issam (Zenn)](https://www.tiktok.com/@issam.zenn)
 	> [Jake Lurks](https://www.tiktok.com/@derlurks)
 	> [Joe Di Nardo](https://www.tiktok.com/@joedinardo.offiziell)
+	> [Julesreads](https://www.tiktok.com/@julesreadsthebook)
 	> [Kanzlei Dr. Dannhorn](https://www.tiktok.com/@kanzlei.dr..dannh)
 	> [Khaby Lame](https://www.tiktok.com/@khaby.lame)
 	> [Kuroko](https://www.tiktok.com/@kuroko0697)
@@ -157,6 +159,7 @@ tags:
 	> [Samvrns](https://www.tiktok.com/@samvrns)
 	> [Saskia Fr&ouml;hlich](https://www.tiktok.com/@saskiaistfroehlich)
 	> [Schatten &amp; Licht](https://www.tiktok.com/@schattenxlicht)
+	> [SetupsAI](https://www.tiktok.com/@setups_ai)
 	> [Spread the gospel](https://www.tiktok.com/@spread.the.gospel854)
 	> [The GRIM](https://www.tiktok.com/@thegrim.network)
 	> [Tim Vollert](https://www.tiktok.com/@3minutenwissen)
@@ -188,7 +191,8 @@ tags:
 ## 0-9
 - [(124) AllSpuffyScenes 6x08 Scoobies - The Identities - YouTube](https://www.youtube.com/watch?v=1PHdzz4HLyI)
 - [10 goldene B&uuml;roregeln](http://www.leseklecks.de/klklecks/buero.htm)
-- [123apps](https://123apps.com/de/)
+- [123apps](https://123apps.com)
+- [123apps (Deutsch)](https://123apps.com/de/)
 - [4chan](https://www.4chan.org)
 
 ## A
@@ -453,7 +457,9 @@ tags:
 - [Musicca (Online drum machine)](https://www.musicca.com/drum-machine?data=%224.0.1-4.2.1-4.4.1-4.6.1-4.8.1-4.10.1-4.12.1-4.14.1-5.4.1-5.12.1-6.0.1-6.8.1-m.-t.4-tmp.90-s.0%22)
 - [Muted.io](https://muted.io/)
 - [MW Metadata](https://mattw.io/youtube-metadata/)
+- [Map Genie](https://mapgenie.io/)
 - [My Abandonware](https://www.myabandonware.com/)
+- [Myinstants](https://www.myinstants.com/)
 
 ## N
 - [N-ERGIE (Ableseservice)](https://ablesung.n-ergie-netz.de/)
@@ -491,6 +497,7 @@ tags:
 - [Panjabi Shaan](https://www.panjabishaan.de/menu)
 - [Panzoid (Creations)](https://panzoid.com/creations)
 - [Panzoid (Starbulb)](https://panzoid.com/tools/clipmaker?c=624474)
+- [PaperMe](https://paperme.pixzens.com/)
 - [PayPal](https://www.paypal.com/myaccount/summary)
 - [PDF in PNG](https://pdf2png.com/de/)
 - [PDF24 Tools](https://tools.pdf24.org/de/pdf-zusammenfuegen)
@@ -558,6 +565,7 @@ tags:
 - [Skindex](https://www.minecraftskins.com/skin-editor/)
 - [Sky Ticket](https://skyticket.sky.de/watch/home)
 - [Slap the Monkey](https://www.silvergames.com/de/slap-the-monkey)
+- [Slow Roads](https://slowroads.io/)
 - [Snapchat](https://web.snapchat.com/e6077566-8a71-505d-ac51-afbcddde7fe7)
 - [SnapTik](https://snaptik.app/de)
 - [Sora](https://sora.com/explore/videos)
@@ -633,6 +641,7 @@ tags:
 - [Website.org](https://website.org/dashboard)
 - [Wetter.com](https://www.wetter.com/deutschland/nuernberg/rennweg/DE0007131134.html)
 - [whatsapp folder - Google Suche](https://www.google.com/search?client=opera-gx&q=wehatsapp+folder&sourceid=opera&ie=UTF-8&oe=UTF-8)
+- [White Screen](https://www.whitescreen.online/)
 - [Wie ist meine IP-Adresse?](https://www.wieistmeineip.de/)
 - [WiFi Map](https://www.wifimap.io/)
 - [wikiHow](https://de.wikihow.com/Hauptseite)
