@@ -472,6 +472,7 @@ tags:
 - [Neal.fun](https://neal.fun/)
 - [Nedima KC](https://beacons.ai/nedima_kc)
 - [Netflix](https://www.netflix.com/search?q=star%20trek)
+- [Netflix (Serien)](https://www.netflix.com/browse/genre/83)
 - [Neuroflash](https://app.neuro-flash.com/aiWriter)
 - [Nexus Mods - Users](https://users.nexusmods.com/account/billing/premium?pk_campaign=NewRegistration)
 - [Noclip.Website](https://noclip.website/)
