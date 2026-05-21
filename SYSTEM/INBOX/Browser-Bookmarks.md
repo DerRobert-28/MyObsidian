@@ -130,6 +130,7 @@ tags:
 	> [&Dcy;&acy;&ncy;&icy;&icy;&lcy; &SHcy;&iecy;&vcy;&tscy;&ocy;&vcy;](https://www.tiktok.com/@danya_shevtcov)
 	> [&Dcy;&acy;&ncy;&yacy; &SHcy;&iecy;&vcy;&tscy;&ocy;&vcy;](https://www.tiktok.com/@danya8s)
 	> [Emanuel](https://www.tiktok.com/@emanuelchrist)
+	> [Facts King](https://www.tiktok.com/@rorornbwp6i)
 	> [Facts Zone](https://www.tiktok.com/@quickranks1)
 	> [Grigoryan](https://www.tiktok.com/@gregor.ean)
 	> [Ichbinyounes](https://www.tiktok.com/@ichbinyounes)

@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "MISCELLANEOUS/YOUTUBE/THE GRIM/Vocabulary.md",
+                "file": "MISCELLANEOUS/KOMMUNIKATION/Aktiver Wortschatz.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Vocabulary"
+              "title": "Aktiver Wortschatz"
             }
           }
         ]
@@ -63,8 +63,8 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "netf",
-                "matchingCase": false,
+                "query": "",
+                "matchingCase": true,
                 "explainSearch": false,
                 "collapseAll": false,
                 "extraContext": false,
@@ -186,6 +186,8 @@
   },
   "active": "a4846df000749ce3",
   "lastOpenFiles": [
+    "SYSTEM/INBOX/Gut leben.md",
+    "MISCELLANEOUS/YOUTUBE/THE GRIM/Vocabulary.md",
     "MISCELLANEOUS/YOUTUBE/THE GRIM/VIDEOS/qKXAzllD4ds.md",
     "MISCELLANEOUS/YOUTUBE/THE GRIM/VIDEOS/Td9tYfG8cpQ.md",
     "MISCELLANEOUS/YOUTUBE/THE GRIM/VIDEOS/X6ddB1z1SuA.mp3",
@@ -227,7 +229,6 @@
     "MISCELLANEOUS/YOUTUBE/THE GRIM/LOGOS/Be honourable [Black].jpg",
     "MISCELLANEOUS/YOUTUBE/THE GRIM/Be honourable.md",
     "MISCELLANEOUS/YOUTUBE/THE GRIM/Vocabulary copy.md",
-    "MISCELLANEOUS/YOUTUBE/THE GRIM/Vocabulary.md",
     "MISCELLANEOUS/KOMMUNIKATION/SPRACHEN/RUSSISCH/Substantive.md",
     "MISCELLANEOUS/KOMMUNIKATION/SPRACHEN/RUSSISCH/Substantive2.md",
     "MISCELLANEOUS/KOMMUNIKATION/SPRACHEN/RUSSISCH/Vocabulary - Copy.md",
