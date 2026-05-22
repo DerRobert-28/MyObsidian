@@ -364,6 +364,9 @@ tags:
 - [Hotpot.ai](https://hotpot.ai/)
 - [Hugging Face #1](https://huggingface.co/)
 - [Hugging Face #2](https://huggingface.co/spaces)
+- [Huhu.to](https://huhu.to/web-vod/)
+- [Huhu.to (Columbo)](https://huhu.to/web-vod/item?id=series.873)
+- [Huhu.to (Columbo Folge)](https://huhu.to/web-vod/item?id=series.873)
 - [HUK COBURG](https://www.huk.de/start_kundenbereich.do?code=1ELKfF0hK8R7h8B6HLJFENmlmqk&iss=https%3A%2F%2Fwww.huk.de%2Fauth%2Foauth2%2Frealms%2Froot%2Frealms%2Fciam&state=1c200d7c-7507-43cc-9898-4401ab9994b2&client_id=HUKDE)
 
 ## I
