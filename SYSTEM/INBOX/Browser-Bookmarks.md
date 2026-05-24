@@ -151,6 +151,7 @@ tags:
 	> [Marie](https://www.tiktok.com/@marieeejoan)
 	> [MarMar–LeafArtist](https://www.tiktok.com/@marmar_leafartist)
 	> [Mervegsteuer](https://www.tiktok.com/@mervegsteuer)
+	> [Michael Harrison](https://www.tiktok.com/@dmichaelharrison)
 	> [Mind Mechanics](https://www.tiktok.com/@mind.mechanics23)
 	> [Mind Under Glass](https://www.tiktok.com/@mindunderglass)
 	> [Monika kocht](https://www.tiktok.com/@mnika1987)
@@ -432,6 +433,7 @@ tags:
 - [Lulu](https://www.lulu.com/account/projects?page=1&pageSize=10&type=EB%2CPB%2CCAL%2CCB%2CMAG%2CPPB%2CYB&date=all)
 
 ## M
+- [Made my Day](https://mademyday.com/)
 - [MAGIX](https://www.magix.com/de/support/mein-service-center/)
 - [MAINGAU](https://www.maingau-energie.de/)
 - [Make it Meme](https://makeitmeme.com/)
