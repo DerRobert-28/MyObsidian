@@ -2,10 +2,16 @@
 created: 2026-04-27T04:37
 tags:
 - communication
+- frage
+- fragen
 - glib
 - glibly
 - kommunikation
 - nimble-witted
+- quest
+- question
+- questions
+- quests
 - quick
 - quick-witted
 - quick-wittedness
@@ -795,11 +801,28 @@ tags:
 		</li>
 	</ol>
 </div>
+
+
+
+
+
+
+
+
+
 <br>
 <div style="break-inside:avoid">
 	<h2>
-		Sonstige Angriffe,
-		Aussagen und Vorw&uuml;rfe:
+		sonstiges
+		<i>
+			(Angriffe,
+			Antworten,
+			Aussagen,
+			Philosophien,
+			Vorw&uuml;rfe,
+			Weisheiten,
+			&hellip;)
+		</i>
 	</h2>
 	<ol>
 		<li>
@@ -884,6 +907,85 @@ tags:
 					(v&ouml;llig) irrelevant.&quot;
 					&nbsp;
 					<i>(ironisch/sarkastisch)</i>
+				</li>
+			</ul>
+		</li>
+		<li>
+			Fragen im Konjunktiv,
+			bspw.
+			&quot;H&auml;ttest du &hellip;?&quot;
+			/
+			&quot;K&ouml;nntest du &hellip;?&quot;
+			/
+			&quot;W&uuml;rdest du &hellip;?&quot;
+			<ul>
+				<li>&quot;Wenn was?&quot;</li>
+			</ul>
+		</li>
+		<li>
+			&quot;Ich habe versucht, &hellip;&quot;
+			/
+			&quot;Ich versuche &hellip;&quot;
+			<ul>
+				<li>
+					Das Wort
+					&quot;versuchen&quot;
+					ist ein <i>sog.</i>
+					&quot;Weichmacher&quot;.
+				</li>
+				<li>&quot;Es gibt kein &raquo;versuchen&laquo;.&quot;</li>
+				<li>
+					&quot;Tu es,
+					oder lass es bleiben!&quot;
+				</li>
+				<li>&quot;Tu es oder nicht!&quot;</li>
+				<li>
+					&quot;Tu es,
+					oder tu es nicht!&quot;
+				</li>
+				<li>
+					&quot;Tust du es,
+					oder l&auml;sst du es bleiben?&quot;
+				</li>
+				<li>&quot;Tust du es oder nicht?&quot;</li>
+				<li>&quot;Was meinst du mit &raquo;versuchen&laquo;?&quot;</li>
+			</ul>
+		</li>
+		<li>
+			&quot;Kann ich &hellip;?&quot;
+			/
+			&quot;K&ouml;nnte ich &hellip;?&quot;
+			<ul>
+				<li>
+					&quot;Ich wei&szlig; nicht,
+					ob du das kannst.&quot;
+				</li>
+				<li>
+					&quot;Klar kannst du!&quot;
+					&nbsp;
+					<i>
+						(&quot;Das heisst aber nicht,
+						dass du darfst!&quot;)
+					</i>
+				</li>
+				<li>
+					&quot;Versuch&apos;s doch (einmal/gerne)!&quot;
+				</li>
+			</ul>
+		</li>
+		<li>
+			&quot;Kannst du &hellip;?&quot;
+			/
+			&quot;K&ouml;nntest du &hellip;?&quot;
+			<ul>
+				<li>
+					&quot;Ich w&uuml;nschte,
+					ich k&ouml;nnte,
+					aber ich will nicht.&quot;
+				</li>
+				<li>
+					&quot;Ja,
+					kann ich.&quot;
 				</li>
 			</ul>
 		</li>
@@ -1033,6 +1135,37 @@ tags:
 					w&uuml;rdest
 					<b>du</b>
 					anders aussehen!&quot;
+				</li>
+			</ul>
+		</li>
+		<li>
+			Wenn du eine unerwartete Antwort gibst,
+			bspw. wenn du eine Bitte ablehnst;
+			<br>
+			&rarr;
+			Das sollte man nur bei
+			<b>sehr trivialen</b>
+			Bitten anwenden!
+			<br>
+			Beispiel:
+			&quot;Hilfst du mir bei &hellip; ?&quot;
+			&dash;
+			&quot;Nein.&quot;
+			&dash;
+			&quot;Warum nicht?&quot;
+			<ul>
+				<li>&quot;Du hast mir doch die M&ouml;glichkeit zu w&auml;hlen gegeben.&quot;</li>
+				<li>
+					&quot;Wenn dir meine Antwort nicht gef&auml;llt,
+					dann frag mich nicht!&quot;
+				</li>
+				<li>
+					&quot;Wenn dir meine Antwort nicht gef&auml;llt,
+					dann gib mir nicht die M&ouml;glichkeit zu w&auml;hlen!&quot;
+				</li>
+				<li>
+					siehe auch Abschnitt
+					&quot;Wenn man zu einer Begr&uuml;ndung/Erkl&auml;rung/Rechtfertigung gen&ouml;tigt wird:&quot;
 				</li>
 			</ul>
 		</li>
