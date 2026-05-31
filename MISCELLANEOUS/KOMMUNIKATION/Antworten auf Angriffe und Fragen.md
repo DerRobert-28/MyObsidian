@@ -801,15 +801,6 @@ tags:
 		</li>
 	</ol>
 </div>
-
-
-
-
-
-
-
-
-
 <br>
 <div style="break-inside:avoid">
 	<h2>
@@ -825,6 +816,60 @@ tags:
 		</i>
 	</h2>
 	<ol>
+		<li>
+			&quot;Darf ich (dich) etwas fragen?&quot;
+			/
+			&quot;Darf ich (dir) eine Frage stellen?&quot;
+			<ul>
+				<li>
+					&quot;Das hast du (gerade).&quot;
+				</li>
+				<li>
+					&quot;Can I ask (you) a/one question?&quot;
+					&dash;
+					&quot;You just did.&quot;
+					<br>
+					&dash;
+					&quot;Can I ask (you) two questions?&quot;
+					&dash;
+					&quot;You just did.&quot;
+					<br>
+					&dash;
+					&quot;Ok.
+					Can I ask (you) four questions?&quot;
+					&dash;
+					&quot;(No,)
+					you may not.&quot;
+					<br>
+					&dash;
+					&quot;Why not?&quot;
+					&dash;
+					&quot;Because,
+					you just did.&quot;
+				</li>				
+				<li>
+					&quot;Can I ask (you) a/one question?&quot;
+					&dash;
+					&quot;You just did.&quot;
+					<br>
+					&dash;
+					&quot;Can I ask (you) two questions?&quot;
+					&dash;
+					&quot;You just did.&quot;
+					<br>
+					&dash;
+					&quot;Ok.
+					Can I ask (you) four questions?&quot;
+					&dash;
+					&quot;You just did (again).&quot;
+					<br>
+					&dash;
+					&quot;When?&quot;
+					&dash;
+					&quot;Just/Right now.&quot;
+				</li>				
+			</ul>
+		</li>
 		<li>
 			&quot;Der Kl&uuml;gere gibt nach!&quot;
 			<ul>
