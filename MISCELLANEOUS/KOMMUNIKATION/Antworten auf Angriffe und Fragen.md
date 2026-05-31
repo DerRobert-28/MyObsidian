@@ -51,7 +51,7 @@ tags:
 			da sie leicht eskalieren k&ouml;nnen!
 		</li>
 		<li>
-			&rarr; <a href=&quot;https://www.schlagfertigkeit.com/antwortbibliothek&quot;>
+			&rarr; <a href="https://www.schlagfertigkeit.com/antwortbibliothek">
 				Matthias P&ouml;hms Schlagfertigkeitsantwortbibliothek
 				<i>(online)</i>
 			</a>
@@ -154,6 +154,11 @@ tags:
 					&nbsp;
 					<i>(Beleidigungen gegen &Uuml;bergewichtigkeit)</i>
 				</li>
+				<li>
+					&quot;Du bist
+					(ja so)
+					&uuml;berheblich!&quot;
+				</li>
 			</ul>
 		</li>
 		<li>
@@ -185,6 +190,10 @@ tags:
 					ein dreik&ouml;pfiger Affe!&quot;
 				</li>
 				<li>
+					&quot;Interessant.
+					Wie kommst du zu dem Eindruck?&quot;
+				</li>
+				<li>
 					&quot;Ja super,
 					du kannst ja sprechen!&quot;
 					&nbsp;
@@ -197,14 +206,51 @@ tags:
 					dann stimmt&apos;s!&quot;
 				</li>
 				<li>
+					&quot;Kann sein,
+					dass das so wirkt.
+					Was genau meinst du?&quot;
+				</li>
+				<li>
+					&quot;Oder ich wirke nur klarer,
+					als dir angenehm ist.&quot;
+				</li>
+				<li>
 					&quot;Pass auf,
 					sonst komm&apos; ich und &uuml;berroll&apos; dich!&quot;
 					&nbsp;
 					<i>(bei Beleidigungen gegen &Uuml;bergewichtigkeit)</i>
 				</li>
 				<li>
+					&quot;&Uuml;berheblich wird man nur von Menschen genannt,
+					deren Horizont nicht an das heranreicht, was sie &raquo;&uuml;berheblich&laquo; nennen.&quot;
+					<br>
+					bzw.
+					&quot;&Uuml;berheblich wird man nur von Menschen genannt,
+					deren Horizont nicht an den des (angeblich) &Uuml;berheblichen heranreicht.&quot;
+				</li>
+				<li>&quot;Vielleicht verwechselst du Selbstsicherheit mit &Uuml;berheblichkeit.&quot;</li>
+				<li>
 					&quot;Was f&uuml;r ein edles Wort aus deinem Mund.
 					So intelligent h&auml;tte ich dich gar nicht eingesch&auml;tzt!&quot;
+				</li>
+				<li>
+					&quot;Wenn Klarheit bei dir als Überheblichkeit ankommt,
+					ist das dein Ma&szlig;stab/Problem.&quot;
+				</li>
+				<li>
+					&quot;Wenn &raquo;&uuml;berheblich&laquo; hei&szlig;t,
+					dass ich Dinge direkt anspreche,
+					dann bin ich &uuml;berheblich.
+				</li>
+				<li>
+					&quot;Wenn &raquo;&uuml;berheblich&laquo; hei&szlig;t,
+					dass ich eine klare Meinung habe,
+					dann bin ich &uuml;berheblich.
+				</li>
+				<li>
+					&quot;Wenn &raquo;&uuml;berheblich&laquo; hei&szlig;t,
+					dass ich nicht allem zustimme,
+					dann bin ich &uuml;berheblich.
 				</li>
 				<li>
 					&quot;Wo kommt denn das Wort &hellip; her?&quot;
@@ -871,6 +917,45 @@ tags:
 			</ul>
 		</li>
 		<li>
+			&quot;Dein ernst?!&quot;
+			<i>[Jugendsprache]</i>
+			/
+			&quot;Ist das
+			(etwa/gerade)
+			dein ernst?!&quot;
+			/
+			&quot;Meinst du das
+			(etwa/gerade)
+			ernst?!&quot;
+			<ul>
+				<li>
+					Inspiration:
+					<a href="https://www.youtube.com/watch?v=aAuiz08iZFk">
+						Lieber p&uuml;nktlich kommen
+						[&hellip;]
+					</a>
+				</li>
+				<li>
+					&quot;Nein,
+					das sage ich nur so!
+					Eigentlich ist alles,
+					was ich sage,
+					(v&ouml;llig) belanglos.&quot;
+					&nbsp;
+					<i>(ironisch/sarkastisch)</i>
+				</li>
+				<li>
+					&quot;Nein,
+					ich habe nur einen Spa&szlig; gemacht!
+					Eigentlich ist alles,
+					was ich sage,
+					(v&ouml;llig) irrelevant.&quot;
+					&nbsp;
+					<i>(ironisch/sarkastisch)</i>
+				</li>
+			</ul>
+		</li>
+		<li>
 			&quot;Der Kl&uuml;gere gibt nach!&quot;
 			<ul>
 				<li>
@@ -917,41 +1002,52 @@ tags:
 			</ul>
 		</li>
 		<li>
-			&quot;Dein ernst?!&quot;
-			<i>[Jugendsprache]</i>
+			&quot;Du wei&szlig;t ganz genau,
+			was ich meine!&quot;
 			/
-			&quot;Ist das
-			(etwa/gerade)
-			dein ernst?!&quot;
+			&quot;Du wei&szlig;t ganz genau,
+			wie ich das meine!&quot;
 			/
-			&quot;Meinst du das
-			(etwa/gerade)
-			ernst?!&quot;
+			&hellip;
 			<ul>
 				<li>
-					Inspiration:
-					<a href="https://www.youtube.com/watch?v=aAuiz08iZFk">
-						Lieber p&uuml;nktlich kommen
-						[&hellip;]
-					</a>
+					&quot;Dann erkl&auml;r&apos;s doch kurz,
+					dann sparen wir Zeit!&quot;
+				</li>
+				<li>
+					&quot;Dann sag es doch konkret,
+					(an)statt es offen zu lassen!&quot;
+				</li>				<li>
+					&quot;Gerade deshalb &uuml;bersetze ich es ja
+					&dash;
+					damit wir sehen,
+					ob wir dasselbe meinen.&quot;
+				</li>
+				<li>
+					&quot;Interessant,
+					dass du davon ausgehst,
+					dass wir das Gleiche im Kopf haben!&quot;
 				</li>
 				<li>
 					&quot;Nein,
-					das sage ich nur so!
-					Eigentlich ist alles,
-					was ich sage,
-					(v&ouml;llig) belanglos.&quot;
-					&nbsp;
-					<i>(ironisch/sarkastisch)</i>
+					(genau) deshalb frage ich nach der Bedeutung.&quot;
 				</li>
 				<li>
-					&quot;Nein,
-					ich habe nur einen Spa&szlig; gemacht!
-					Eigentlich ist alles,
-					was ich sage,
-					(v&ouml;llig) irrelevant.&quot;
-					&nbsp;
-					<i>(ironisch/sarkastisch)</i>
+					&quot;Offenbar nicht,
+					sonst m&uuml;ssten wir es nicht kl&auml;ren.&quot;
+				</li>
+				<li>
+					&quot;M&ouml;glicherweise,
+					aber W&ouml;rter sind trotzdem unterschiedlich gemeint.&quot;
+				</li>
+				<li>
+					&quot;Wenn du willst,
+					dass ich es genauso verstehe wie du,
+					dann hilft eine Definition mehr als ein Vorwurf.&quot;
+				</li>
+				<li>
+					&quot;Wenn ich es ganz genau w&uuml;sste,
+					m&uuml;ssten wir nicht diskutieren!&quot;
 				</li>
 			</ul>
 		</li>
@@ -965,6 +1061,49 @@ tags:
 			&quot;W&uuml;rdest du &hellip;?&quot;
 			<ul>
 				<li>&quot;Wenn was?&quot;</li>
+			</ul>
+		</li>
+		<li>
+			&quot;Hast du keine Augen im Kopf?!&quot;
+			<ul>
+				<li>
+					&quot;Aber klar,
+					soll ich Sie nochmal(s) rempeln?&quot;
+				</li>
+				<li>
+					&quot;Doch,
+					aber ich habe dich
+					(absichtlich)
+					&uuml;bersehen.&quot;
+				</li>
+				<li>
+					&quot;Entschuldigung,
+					mein Blindenhund hat Urlaub.&quot;
+				</li>
+				<li>
+					&quot;Entschuldigung,
+					ich wusste nicht,
+					dass du blind bist.&quot;
+				</li>
+				<li>
+					&quot;Gibt es etwas,
+					was ich h&auml;tte sehen sollen?&quot;
+				</li>
+				<li>
+					&quot;Hallo?!
+					Wer spricht da?&quot;
+					&nbsp;
+					<i>(dabei ins Leere schauend)</i>
+				</li>
+				<li>&quot;Im Moment reichen mir meine Ohren.&quot;</li>
+				<li>
+					&quot;Nein,
+					das sind Glasmurmeln.&quot;
+				</li>
+				<li>
+					&quot;Wenn ich dich (so) anschaue/sehe,
+					h&auml;tte ich lieber (gar) keine Augen.&quot;
+				</li>
 			</ul>
 		</li>
 		<li>
