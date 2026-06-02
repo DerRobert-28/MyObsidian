@@ -84,6 +84,32 @@ tags:
 	dass mein Verst&auml;ndnis begrenzt ist und wachsen darf.
 </p>
 
+# Achte auf deine Worte!
+<p style="text-align:justify">
+	<ol>
+		<li>
+			Achte auf deine Worte,
+			denn sie werden zu deinen Taten!
+		</li>
+		<li>
+			Achte auf deine Taten,
+			denn sie werden zu deinem Verhalten!
+		</li>
+		<li>
+			Achte auf dein Verhalten,
+			denn es wird zur Gewohnheit!
+		</li>
+		<li>
+			Achte auf deine Gewohnheiten,
+			denn sie werden zu deinem Charakter!
+		</li>
+		<li>
+			Achte auf deinen Charakter,
+			denn er wird zu deinem Schicksal!
+		</li>
+	</ol>
+</p>
+
 # Be honourable!
 <p style="text-align:justify">
 	Handle immer nach dem kategorischen Imperativ;
