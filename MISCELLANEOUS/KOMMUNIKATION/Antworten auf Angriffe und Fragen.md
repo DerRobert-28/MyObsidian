@@ -128,7 +128,7 @@ tags:
 	<h2>
 		Antworten auf
 		<i>(typische)</i>
-		Beleidigungen:
+		Beleidigungen und auf Respektlosigkeit:
 	</h2>
 	<ol>
 		<li>
@@ -185,6 +185,9 @@ tags:
 					(&uuml;brigens)
 					&hellip;&quot;
 				</li>
+				<li>&quot;Geht&apos;s dir gut?&quot;</li>
+				<li>&quot;Geht&apos;s noch?&quot;</li>
+				<li>&quot;Hattest du einen schlechten/stressigen Tag?&quot;</li>
 				<li>
 					&quot;Hinter dir,
 					ein dreik&ouml;pfiger Affe!&quot;
@@ -233,6 +236,7 @@ tags:
 					&quot;Was f&uuml;r ein edles Wort aus deinem Mund.
 					So intelligent h&auml;tte ich dich gar nicht eingesch&auml;tzt!&quot;
 				</li>
+				<li>&quot;Was hat dir das jetzt gebracht?&quot;</li>
 				<li>
 					&quot;Wenn Klarheit bei dir als Überheblichkeit ankommt,
 					ist das dein Ma&szlig;stab/Problem.&quot;
@@ -266,6 +270,10 @@ tags:
 							nicht mal das weisst du!&quot;
 						</li>
 					</ul>
+				</li>
+				<li>
+					&quot;W&uuml;rdest du das auch sagen,
+					wenn jemand anderes hier steht?&quot;
 				</li>
 			</ul>
 		</li>
@@ -862,6 +870,95 @@ tags:
 		</i>
 	</h2>
 	<ol>
+		<li>
+			Auf eigentlich v&ouml;llig irrelevante Fragen,
+			auf rein hypothetische oder spekulative Fragen,
+			oder auch Fragen im Konjunktiv,
+			bspw.:
+			<ul>
+				<li>
+					&quot;Wenn Astronauten und H&ouml;hlenmenschen gegeneinander k&auml;mpfen
+					(w&uuml;rden),
+					wer w&uuml;rde gewinnen?&quot;
+				</li>
+				<li>
+					&quot;Wenn hundert Menschen gegen einen Gorilla k&auml;mpfen
+					(w&uuml;rden),
+					wer w&uuml;rde gewinnen?&quot;
+				</li>
+			</ul>
+			Antworten:
+			<ul>
+				<li>
+					&quot;Die ganze Welt redet dar&uuml;ber,
+					dass &hellip; ?&quot;
+				</li>
+				<li>
+					&quot;Du hast
+					(wohl)
+					zu viel Essen im K&uuml;hlschrank!&quot;
+				</li>
+				<li>&quot;Hast du keine Arbeit?&quot;</li>
+				<li>&quot;Hast du keine (anderen) Probleme/Sorgen?&quot;</li>
+				<li>&quot;Hast du nichts zu tun?&quot;</li>
+				<li>&quot;Ist dir langweilig?&quot;</li>
+				<li>
+					&quot;Keiner weiß mehr,
+					was er ist,
+					ob er rechts oder links ist,
+					ob er Mensch oder Hund ist.&quot;
+					&nbsp;
+					<i>(Anspielung auf &quot;&hellip; keine Arbeit/Probleme/Sorgen&quot;)</i>
+				</li>
+				<li>
+					&quot;Manche laufen herum,
+					als w&auml;ren sie ein Hund oder eine Katze!&quot;
+					&nbsp;
+					<i>(Anspielung auf &quot;&hellip; keine Arbeit/Probleme/Sorgen&quot;)</i>
+				</li>
+				<li>
+					&quot;Redet die ganze Welt dar&uuml;ber,
+					dass &hellip; ?&quot;
+				</li>
+				<li>&quot;Warum sich &uuml;ber ungelegte Eier unterhalten?&quot;</li>
+				<li>&quot;Warum k&auml;mpfen &hellip; gegeneinander?&quot;</li>
+				<li>
+					&quot;Was hat der Gorilla
+					(denn)
+					gemacht?&quot;
+				</li>
+				<li>
+					&quot;Was muss in deinem Leben passieren,
+					dass du das/sowas fr&auml;gst?&quot;
+				</li>
+				<li>
+					&quot;Was muss in deinem Leben passieren,
+					dass du fr&auml;gst, &hellip; ?&quot;
+				</li>
+				<li>
+					&quot;Wer fr&auml;gt das?&quot;
+					&nbsp;
+					<i>(Anspielung auf &quot;&hellip; keine Arbeit/Probleme/Sorgen&quot;)</i>
+				</li>
+				<li>
+					&quot;Wer ist die Person,
+					die diese Frage zuerst gestellt hat?&quot;
+					&nbsp;
+					<i>(Anspielung auf &quot;&hellip; keine Arbeit/Probleme/Sorgen&quot;)</i>
+				</li>
+				<li>
+					&quot;Wer will das wissen?&quot;
+					&nbsp;
+					<i>(Anspielung auf &quot;&hellip; keine Arbeit/Probleme/Sorgen&quot;)</i>
+				</li>
+				<li>
+					&quot;Wir m&uuml;ssen diese Person finden,
+					die diese Frage zuerst gestellt hat!&quot;
+					&nbsp;
+					<i>(Anspielung auf &quot;&hellip; keine Arbeit/Probleme/Sorgen&quot;)</i>
+				</li>
+			</ul>
+		</li>
 		<li>
 			&quot;Darf ich (dich) etwas fragen?&quot;
 			/
