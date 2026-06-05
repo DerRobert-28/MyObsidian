@@ -178,6 +178,84 @@ tags:
 	entfernt dich das von <b>GOTT</b>.
 </p>
 
+# Being honourable &hellip; &nbsp; <i>(10 Rules)</i>
+<p style="text-align:justify">
+	That&apos;s a strong,
+	simple request
+	&dash;
+	and it can mean a lot of different things depending on the moment,
+	you&apos;re thinking about.
+	Being honourable usually comes down to a few grounded habits:
+	telling the truth even when it&apos;s inconvenient,
+	keeping promises you choose to make,
+	and treating people with fairness even when there&apos;s no benefit in it.
+	It&apos;s less about big dramatic gestures and more about consistency when no one is watching.
+	If you meant this in a specific situation
+	&dash;
+	like something you&apos;re dealing with right now
+	&dash;
+	I can help you think through what
+	&quot;honourable&quot; looks like there in practice.
+	Being honorable is less about image and more about consistent behavior.
+	A few principles matter more than trying to &quot;look&quot; noble:
+	<ol>
+		<li>
+			Keep your word.
+			If you promise something,
+			follow through.
+			If you can&apos;t,
+			admit it early.
+		</li>
+		<li>
+			Tell the truth kindly.
+			Honesty without cruelty.
+		</li>
+		<li>
+			Treat people fairly,
+			especially when you have power over them or nothing to gain.
+		</li>
+		<li>
+			Take responsibility.
+			Don&apos;t hide mistakes or blame others automatically.
+		</li>
+		<li>
+			Be loyal without becoming blind.
+			Support people you care about,
+			but not wrongdoing.
+		</li>
+		<li>
+			Control your impulses.
+			Anger,
+			ego,
+			envy,
+			and pride ruin honour faster than failure does.
+		</li>
+		<li>
+			Give credit and share respect.
+			Honourable people don&apos;t need to steal attention.
+		</li>
+		<li>
+			Do the right thing when nobody notices.
+		</li>
+		<li>
+			Stand up for others when it costs you something.
+		</li>
+		<li>
+			Stay humble.
+			Honour is earned repeatedly,
+			not claimed once.
+		</li>
+	</ol>
+	A useful test is:
+	&quot;Would I respect someone else for acting the way,
+	I&apos;m acting now?&quot;
+	<br>
+	You don&apos;t need perfection to be honourable.
+	You need consistency,
+	accountability,
+	and courage over time.
+</p>
+
 # Die 3 Angelegenheiten
 <p style="text-align:justify">
 	Es gibt laut
