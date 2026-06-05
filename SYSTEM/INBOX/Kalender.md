@@ -277,10 +277,12 @@ tags:
 						<b>Anfallsfreiheit</b>
 						<i>(monatl.; Robert L.-K.)</i>
 					</li>
+					<!--
 					<li value="18">
 						<b>Geburtstag</b>
 						<i>(Kevin K.)</i>
 					</li>
+					-->
 				</ol>
 			</li>
 		</ul>
@@ -315,10 +317,12 @@ tags:
 				<b>Anfallsfreiheit</b>
 				<i>(monatl.; Robert L.-K.)</i>
 			</li>
+			<!--
 			<li value="28">
 				<b>Geburtstag</b>
 				<i>(Mathias K.)</i>
 			</li>
+			-->
 		</ol>
 	</li>
 	<li><b>SEPTEMBER</b>
@@ -433,12 +437,12 @@ tags:
 | 1968 | 11 | 15 | **Geburtstag** _(Stefan B.)_ |
 | 1970 |  4 | 16 | **Geburtstag** _(Dero Goi)_ |
 | 1977 |  4 | 28 | **Hochzeitstag** _(Horst K. &amp; Edeltraud K.)_ |
-| 1981 |  8 | 28 | **Geburtstag** _(Mathias K.)_ |
+| 1981 |  8 | 28 | ~~~**Geburtstag** _(Mathias K.)_~~~ |
 | 1982 |  3 |  9 | **Geburtstag** _(Robert L.-K.)_ |
 | 1984 |  1 |  3 | **Geburtstag** _(Sonja-G. K.)_ |
 | 1988 |  6 |  4 | **Geburtstag** _(Sabrina L.)_ |
 | 2005 |  6 |  6 | **Monats-/Jahrestag** _(Robert L.-K. &amp; Sabrina L.)_ |
-| 2005 |  6 | 18 | **Geburtstag** _(Kevin K.)_ |
+| 2005 |  6 | 18 | ~~~**Geburtstag** _(Kevin K.)_~~~ |
 | 2006 |  3 |  8 | **Todestag** _(Mutter von Sabrina L.)_ |
 | 2009 |  4 | 29 | **Geburtstag** _(Natali K.)_ |
 | 2010 |  6 |  2 | **Todestag** _(Gerd S.)_ |
