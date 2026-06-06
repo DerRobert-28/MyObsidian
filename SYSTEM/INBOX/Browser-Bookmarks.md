@@ -118,6 +118,7 @@ tags:
 - [Rumble](https://rumble.com)
 	> [Robert aus Nürnberg](https://rumble.com/c/c-7840632/videos)
 - [TikTok](https://www.tiktok.com/de-DE)
+	> [4minds (the mental gym)](https://www.tiktok.com/@4.minds)
 	> [AB1728T](https://www.tiktok.com/@ab1728t)
 	> [Abdu](https://www.tiktok.com/@thevoiceeman)
 	> [MTRBARS (Gedichte auf Beat)](https://www.tiktok.com/@mtrbars)
