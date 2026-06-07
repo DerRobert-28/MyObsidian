@@ -519,6 +519,183 @@ tags:
 </div>
 <br>
 <div style="break-inside:avoid">
+	<h2>Typische Regeln bzw. Spr&uuml;che von Eltern</h2>
+	<ul>
+		<li>
+			&quot;Bei mir hockt&apos;s doch nicht (, und hat H&uuml;tchen auf)!&quot;
+			<br>
+			/
+			&quot;Das Geld wächst nicht an Bäumen!&quot;
+			<br>
+			/
+			&quot;Das Leben ist kein Wunschkonzert!&quot;
+			<i>
+				<br>
+				&equals;
+				Jetzt ist daf&uuml;r gerade kein Geld &uuml;brig.
+				<br>
+				&equals;
+				Man bekommt kein Geld geschenkt.
+				<br>
+				&equals;
+				Man muss sich Geld verdienen.
+			</i>
+		</li>
+		<li>
+			&quot;Das hier ist kein Hotel!&quot;
+			<br>
+			/
+			&quot;Das Leben ist kein Wunschkonzert!&quot;
+			<br>
+			/
+			&quot;Dein Zimmer ist kein Biotop!&quot;
+			<br>
+			/
+			&quot;Ich bin nicht dein Taxi!&quot;
+			<i>
+				<br>
+				&equals;
+				Man kann bei seinen Eltern nicht f&uuml;r immer alles ohne Gegenleistung nutzen
+				(bspw. Auto,
+				Wohnen,
+				&hellip;).
+				<br>
+				&equals;
+				Man soll nicht alles f&uuml;r selbstverst&auml;ndlich hinnehmen.
+				<br>
+				&equals;
+				Man soll im Haushalt mithelfen,
+				oder etwas zun Haushaltsbudget beitragen.
+			</i>
+		</li>
+		<li>
+			&quot;Die Kinder in Afrika w&auml;ren froh,
+			wenn sie das/sowas h&auml;tten!&quot;
+			<br>
+			/
+			&quot;Es wird gegessen,
+			was auf den Tisch kommt!&quot;
+			<i>
+				<br>
+				&equals;
+				Aufforderung f&uuml;r mehr Dankbarkeit.
+				<br>
+				&equals;
+				Es gibt keine Lebensmittelverschwendung.
+				<br>
+				&equals;
+				Es wird nicht extra gekocht.
+			</i>
+		</li>
+		<li>
+			&quot;Hier spielt die Musik!&quot;
+			<i>
+				<br>
+				&equals;
+				Man soll jetzt aufpassen bzw. zuh&ouml;ren.
+			</i>
+		</li>
+		<li>
+			&quot;Ich bin nicht dein Freund/Kumpel,
+			sondern dein(e) Mutter/Vater!&quot;
+			<i>
+				<br>
+				&equals;
+				Anspruch auf Authorit&auml;t und Respekt.
+			</i>
+		</li>
+		<li>
+			&quot;Sag &apos;mal,
+			war dein Vater Glaser?!&quot;
+			<i>
+				<br>
+				&equals;
+				Wenn man im Weg steht/sitzt,
+				bspw. vorm Fernsehger&auml;t.
+			</i>
+		</li>
+		<li>
+			&quot;Solange du unter meinem Dach wohnst,
+			&hellip;&quot;
+			<br>
+			/
+			&quot;Solange du deine F&uuml;&szlig;e unter meinem Tisch hast,
+			&hellip;&quot;
+			<i>
+				<br>
+				&equals;
+				Anspruch auf Authorit&auml;t und Respekt.
+				<br>
+				&equals;
+				Man hat zu tun,
+				was einem die Eltern auftragen/sagen.
+			</i>
+		</li>
+		<li>
+			&quot;Und warum hast du kein(e)/nicht &hellip; ?!&quot;
+			&nbsp;
+			<i>
+				(irgendeine gute Leistung oder gute Tat,
+				z.B. eine gute Note in einer Prüfung geschrieben)
+			</i>
+			<i>
+				<br>
+				&equals;
+				Man soll sich nur an denen messen,
+				die Gutes hervorbringen,
+				nicht an denen,
+				die Schlechtes hervorbringen.				
+			</i>
+		</li>
+		<li>
+			&quot;Und wenn &raquo;die anderen&laquo; aus dem Fenster springen,
+			springst du dann hinterher/mit?!&quot;
+			<br>
+			/
+			&quot;Und wenn &raquo;die anderen&laquo; von der Br&uuml;cke springen,
+			springst du dann hinterher/mit?!&quot;
+			<i>
+				<br>
+				&equals;
+				Man soll sich in erster Linie um sich selbst k&uuml;mmern.
+				<br>
+				&equals;
+				Man soll sich nicht an anderen messen oder sich ihnen vergleichen.
+				<br>
+				&equals;
+				Man soll Verantwortung &uuml;bernehmen.
+			</i>
+		</li>
+		<li>
+			&quot;Warte nur bis dein(e) Mutter/Vater nach Hause kommt!&quot;
+			<i>
+				<br>
+				&equals;
+				Auf beide Elternteile wird man (schon) h&ouml;ren!
+				<br>
+				&equals;
+				Der andere Elternteil ist eventuell etwas strenger.
+			</i>
+		</li>
+		<li>
+			&quot;Weil ich das/es sage!&quot;
+			<i>
+				<br>
+				&equals;
+				Anspruch auf Authorit&auml;t.
+				<br>
+				&equals;
+				Es gibt auch Situationen,
+				die keiner Diskussion/Rechtfertigung bed&uuml;rfen.
+				<br>
+				&equals;
+				Wenn die Eltern nicht diskutieren wollen.
+			</i>
+		</li>
+	</ul>
+</div>
+<br>
+<div style="break-inside:avoid">
 	<h2>
 		Wenn etwas
 		<i>(angeblich)</i>
