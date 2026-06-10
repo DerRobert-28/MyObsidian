@@ -839,7 +839,11 @@ tags:
 <p style="text-align:justify">
 	<ol>
 		<li>
-			allgemein / f&uuml;r meine Mitmenschen / zum Nachdenken:
+			allgemein
+			/
+			f&uuml;r meine Mitmenschen
+			/
+			zum Nachdenken:
 			<ul>
 				<li>Alles im Leben ist ein Geschenk oder eine Lektion.</li>
 				<li>Alles ist in Ordnung.</li>
@@ -870,7 +874,7 @@ tags:
 					Zeit verbringt.
 				</li>
 				<li>Jammern ist schlecht.</li>
-					<li>
+				<li>
 					Wenn du ein Volk
 					<i>(oder eine Nation)</i>
 					ohne Krieg zerst&ouml;ren willst,
@@ -899,7 +903,7 @@ tags:
 				</li>
 			</ul>
 		</li>
-		<li>f&uuml;r meinen Glauben:
+		<li>f&uuml;r Gebet und meinen Glauben:
 			<ul>
 				<li>
 					<b>GOTT</b>
@@ -946,6 +950,69 @@ tags:
 				<li>
 					<b>GOTT</b> wird zornig,
 					wenn ich s&uuml;ndige.
+				</li>
+				<li>
+					&quot;<b>HERR</b>, 
+					bitte bring die Stimme des Feindes zum Schweigen,
+					und bring auch f&uuml;r einen Moment meine eigene,
+					innere Stimme zum Schweigen!
+					<br>
+					Ich will jetzt,
+					in diesem Moment,
+					nur
+					<b>DICH</b>
+					h&ouml;ren!
+					Ich will jetzt,
+					in diesem Moment,
+					nur von
+					<b>DIR</b>
+					empfangen!&quot;
+					<br>
+					<ul>
+						<li>
+							Original:
+							<i>
+								&quot;<b>LORD</b>,
+								mute the voice of the enemy,
+								and mute my own voice!
+								<br>
+								I only want to be able to hear
+								<b>YOUR</b>
+								voice.
+								I only want to be able to receive from
+								<b>YOU</b>!&quot;
+							</i>
+						</li>
+						<li>
+							Mit &quot;Feind&quot;
+							<i>(&quot;enemy&quot;)</i>
+							ist nat&uuml;rlich der
+							<span style="filter:blur(3px)" title="Teufel">Teufel</span>
+							gemeint.
+						</li>
+						<li>
+							Nach obigem Gebet alles ansprechen,
+							was einen besch&auml;ftigt:
+							alle &Auml;ngste,
+							alle Sorgen,
+							&hellip;					
+						</li>
+						<li>
+							Danach die H&auml;nde nach oben &ouml;ffnend:
+							&quot;<b>HERR JESUS CHRISTUS</b>,
+							ich gebe das alles an
+							<b>DICH</b>
+							ab!&quot;
+						</li>
+						<li>
+							Anschlie&szlig;end:
+							&quot;<b>(HEILIGER) VATER</b>,
+							bitte,
+							sag mir,
+							wer bin ich f&uuml;r
+							<b>DICH</b>?&quot;
+						</li>
+					</ul>
 				</li>
 				<li>
 					Ich liebe

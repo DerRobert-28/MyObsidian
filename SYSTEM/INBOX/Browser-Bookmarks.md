@@ -204,6 +204,7 @@ tags:
 	> [Schatten &amp; Licht](https://www.tiktok.com/@schattenxlicht)
 	> [SetupsAI](https://www.tiktok.com/@setups_ai)
 	> [ShivGuru](https://www.tiktok.com/@theshivguru)
+	> [Sneaky](https://www.tiktok.com/@sneakyadvice)
 	> [Spread the gospel](https://www.tiktok.com/@spread.the.gospel854)
 	> [Tenebrix](https://www.tiktok.com/@tenebrix.mn)
 	> [The GRIM](https://www.tiktok.com/@thegrim.network)
