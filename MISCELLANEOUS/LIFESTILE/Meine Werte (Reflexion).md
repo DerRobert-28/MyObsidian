@@ -835,23 +835,30 @@ tags:
 	- du bist in Ordnung!
 </p>
 
-# Positive Affirmationen &amp; Weisheiten _(f&uuml;r Gebet, Meditation, schlechte Zeiten, usw. &hellip;)_
+# (Positive) Affirmationen, Philosophien &amp; Weisheiten _(f&uuml;r Gebet, Meditation, schlechte Zeiten, usw. &hellip;)_
 <p style="text-align:justify">
 	<ol>
 		<li>
-			allgemein bzw. f&uuml;r meine Mitmenschen:
+			allgemein / f&uuml;r meine Mitmenschen / zum Nachdenken:
 			<ul>
 				<li>Alles im Leben ist ein Geschenk oder eine Lektion.</li>
 				<li>Alles ist in Ordnung.</li>
 				<li>Es geht mir gut.</li>
-				<li>Ich bin begegne anderen mit Demut.</li>
-				<li>Ich bin begegne anderen mit Mitgef&uuml;hl.</li>
-				<li>Ich bin h&ouml;re aufmerksam zu.</li>
+				<li>Ich begegne anderen mit Demut.</li>
+				<li>Ich begegne anderen mit Mitgef&uuml;hl.</li>
 				<li>Ich bin offen f&uuml;r andere Sichtweisen.</li>
 				<li>Ich bin wertsch&auml;tzend.</li>
 				<li>
 					Ich brauche niemanden,
 					der mich nicht braucht.
+				</li>
+				<li>Ich h&ouml;re aufmerksam zu.</li>
+				<li>
+					Ich kam als Niemand mit nichts.
+					Ich gehe als Niemand mit nichts.
+					<br>
+					Alles dazwischen ist geliehen,
+					und somit optionales Beiwerk.
 				</li>
 				<li>Ich vergebe meinen Mitmenschen immer.</li>
 				<li>
@@ -863,6 +870,33 @@ tags:
 					Zeit verbringt.
 				</li>
 				<li>Jammern ist schlecht.</li>
+					<li>
+					Wenn du ein Volk
+					<i>(oder eine Nation)</i>
+					ohne Krieg zerst&ouml;ren willst,
+					mache Dinge wie
+					<br>
+					Ehebruch,
+					<i>(sexuelle)</i>
+					Freiz&uuml;gigkeit,
+					Nacktheit,
+					Pornographie,
+					Prostitution,
+					Unzucht,
+					&hellip;
+					<br>
+					besonders unter der jungen,
+					noch leicht manipulierbaren Generation zu etwas Allt&auml;glichem,
+					<br>
+					und behaupte,
+					es sei gesund,
+					ein &quot;nat&uuml;rliches&quot;
+					<i>(Grund-)</i>Bed&uuml;rfnis,
+					oder auch &quot;normal&quot;,
+					<br>
+					solange alle beteiligten einverstanden sind,
+					und niemand zu Schaden kommt!
+				</li>
 			</ul>
 		</li>
 		<li>f&uuml;r meinen Glauben:

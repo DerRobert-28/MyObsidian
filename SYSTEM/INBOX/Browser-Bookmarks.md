@@ -207,6 +207,7 @@ tags:
 	> [Spread the gospel](https://www.tiktok.com/@spread.the.gospel854)
 	> [Tenebrix](https://www.tiktok.com/@tenebrix.mn)
 	> [The GRIM](https://www.tiktok.com/@thegrim.network)
+	> [TherapyToThePoint](https://www.tiktok.com/@therapytothepoint)
 	> [Tim Vollert](https://www.tiktok.com/@3minutenwissen)
 	> [Triggerzone(x)](https://www.tiktok.com/@triggerzonex)
 	> [Ulrike kocht auch](https://www.tiktok.com/@ulrike.kocht.auch)
