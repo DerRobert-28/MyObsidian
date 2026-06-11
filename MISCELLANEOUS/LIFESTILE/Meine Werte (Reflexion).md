@@ -868,7 +868,7 @@ tags:
 				<li>
 					Man ist
 					<i>(immer)</i>
-					der Durschnitt der f&uuml;nf Menschen,
+					der Durchschnitt der f&uuml;nf Menschen,
 					mit denen man am
 					<u>meisten</u>
 					Zeit verbringt.
