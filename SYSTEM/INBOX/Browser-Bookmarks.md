@@ -225,6 +225,7 @@ tags:
 	> [User8267963720372](https://www.tiktok.com/@user8267963720372)
 	> [Vanessa Ihmann (Poetry)](https://www.tiktok.com/@vanessa.ihmn)
 	> [VERA](https://www.tiktok.com/@vera.bertran)
+	> [Vibe Samurai](https://www.tiktok.com/@vibe_samurai)
 	> [Vincent](https://www.tiktok.com/@vinqcent)
 	> [Volker Kl&auml;rchen](https://www.tiktok.com/@volkerklaerchen)
 	> [Wildlygeorgia](https://www.tiktok.com/@wildlygeorgia)
