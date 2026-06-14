@@ -618,9 +618,13 @@ tags:
 <br>
 <div style="break-inside:avoid">
 	<h2>
-		Wenn etwas
-		<i>(angeblich)</i>
-		nur ein Spa&szlig; oder ein Witz war:
+		Wenn man eine
+		(h&auml;usliche)
+		Grenz&uuml;berschreitung oder Respektlosigkeit herunterspielen will,
+		<br>
+		indem man es als Spa&szlig;,
+		&Uuml;berreaktion,
+		&Uuml;bertreibung oder Witz &quot;tarnt&quot;:
 	</h2>
 	<ol>
 		<li>
@@ -628,8 +632,14 @@ tags:
 			<ul>
 				<li>&quot;Das war doch nur ein Spa&szlig;/Witz!&quot;</li>
 				<li>&quot;Du hast keinen Humor!&quot;</li>
+				<li>&quot;Du &uuml;berreagierst!&quot;</li>
+				<li>&quot;Du &uuml;bertreibst!&quot;</li>
 				<li>&quot;Du verstehst keinen Spa&szlig;!&quot;</li>
 				<li>&quot;Hast du keinen Humor?!&quot;</li>
+				<li>
+					&quot;Ich lache nicht &uuml;ber dich,
+					ich lache mit dir.&quot;
+				</li>
 				<li>
 					&quot;Versteh doch &apos;mal
 					(ein bisschen)
@@ -641,9 +651,19 @@ tags:
 		<li>
 			m&ouml;gliche Antworten:
 			<ul>
+				<li>&quot;Aber ich lache ja gar nicht.&quot;</li>
+				<li>&quot;Bei mir zu Hause gelten meine Regeln.&quot;</li>
 				<li>&quot;Dann ist es nicht mein Humor.&quot;</li>
 				<li>&quot;Das ist nicht mein Humor.&quot;</li>
-				<li>&quot;Hast du denn einen gemacht?&quot;</li>
+				<li>
+					&quot;F&uuml;r dich vielleicht;
+					f&uuml;r mich ist das nicht in Ordnung!&quot;
+				</li>
+				<li>
+					&quot;Hast du denn einen
+					(Spa&szlig;/Witz)
+					gemacht?&quot;
+				</li>
 				<li>&quot;Hauptsache du verstehst ihn!&quot;</li>
 				<li>
 					&quot;Kann schon sein,
@@ -654,7 +674,21 @@ tags:
 					ich hab&apos; gar nicht gelacht!&quot;
 				</li>
 				<li>&quot;Lieber gar keinen Humor als deinen!&quot;</li>
+				<li>
+					&quot;Mein Zuhause,
+					meine Regeln!&quot;
+				</li>
 				<li>&quot;Nicht schon wieder &hellip; !&quot;</li>
+				<li>
+					&quot;Ob das f&uuml;r dich eine &Uuml;berreaktion ist,
+					ist zweitrangig,
+					f&uuml;r mich ist das nicht in Ordnung.&quot;
+				</li>
+				<li>
+					&quot;Ob ich f&uuml;r dich &uuml;bertreibe,
+					ist zweitrangig,
+					f&uuml;r mich ist das nicht in Ordnung.&quot;
+				</li>
 				<li>
 					&quot;So ernst wie du das jetzt gesagt hast,
 					&hellip; h&auml;tte ich dir das fast geglaubt.&quot;
@@ -672,6 +706,11 @@ tags:
 					dass ich auf dumme Spr&uuml;che/Witze keine Reaktion zeige,
 					ja/stimmt,
 					dann verstehe ich keinen Spa&szlig;.&quot;
+				</li>
+				<li>
+					&quot;Wieso lache ich dann
+					(gar)
+					nicht?!&quot;
 				</li>
 			</ul>
 		</li>
