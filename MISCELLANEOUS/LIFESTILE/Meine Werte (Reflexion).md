@@ -124,6 +124,11 @@ tags:
 	ausgedr&uuml;ckt hat:
 	<ul>
 		<li>
+			&quot;Demnach muss ein jedes vern&uuml;nftige Wesen so handeln,
+			als ob es durch seine Maximen jederzeit ein gesetzgebendes Glied im allgemeinen Reiche der Zwecke w&auml;re.&quot;
+			<i>(Reich-der-Zwecke-Formel)</i>
+		</li>
+		<li>
 			&quot;Handle nur nach derjenigen Maxime,
 			durch die du zugleich wollen kannst,
 			dass sie ein allgemeines Gesetz werde.&quot;
@@ -131,20 +136,15 @@ tags:
 		</li>
 		<li>
 			&quot;Handle so,
-			dass du die Menschheit sowohl in deiner Person,
-			als in der Person eines jeden andern jederzeit zugleich als Zweck,
-			niemals blo&szlig; als Mittel brauchst.&quot;
-			<i>(Menschheitszweckformel)</i>
-		</li>
-		<li>
-			&quot;Handle so,
 			als ob die Maxime deiner Handlung durch deinen Willen zum allgemeinen Naturgesetze werden sollte.&quot;
 			<i>(Naturgesetzformel)</i>
 		</li>
 		<li>
-			&quot;Demnach muss ein jedes vern&uuml;nftige Wesen so handeln,
-			als ob es durch seine Maximen jederzeit ein gesetzgebendes Glied im allgemeinen Reiche der Zwecke w&auml;re.&quot;
-			<i>(Reich-der-Zwecke-Formel)</i>
+			&quot;Handle so,
+			dass du die Menschheit sowohl in deiner Person,
+			als in der Person eines jeden andern jederzeit zugleich als Zweck,
+			niemals blo&szlig; als Mittel brauchst.&quot;
+			<i>(Menschheitszweckformel)</i>
 		</li>
 	</ul>
 	Oder auch,
@@ -235,10 +235,10 @@ tags:
 			Honourable people don&apos;t need to steal attention.
 		</li>
 		<li>
-			Do the right thing when nobody notices.
+			Do the right thing, even when nobody notices.
 		</li>
 		<li>
-			Stand up for others when it costs you something.
+			Stand up for others, even when it costs you something.
 		</li>
 		<li>
 			Stay humble.
@@ -672,6 +672,17 @@ tags:
 			und wie etwas gemeint war.
 		</li>
 		<li>
+			Ich bilde meine Mitmenschen nicht ungefragt ab.
+			Das hei&szlig;t u.a. dass ich sie nicht einfach photographiere oder filme.
+			Das nennt sich Privatsph&auml;re und Recht am eigenen <i>(Ab-)</i>Bild.
+		</li>
+		<li>
+			Ich respektiere und tolleriere die Feiertage und Rituale anderer Kulturen,
+			Religionen
+			und generell meiner Mitmenschen,
+			auch wenn ich sie selbst nicht feiere oder <i>(ein)</i>halte.
+		</li>
+		<li>
 			In der &Ouml;ffentlichkeit,
 			besonders in &ouml;ffentlichen <i>(Innen-)</i>R&auml;umen,
 			verhalte ich mich
@@ -703,17 +714,6 @@ tags:
 					so dass andere m&ouml;glichst nichts davon mitbekommen.
 				</li>
 			</ul>
-		</li>
-		<li>
-			Ich bilde meine Mitmenschen nicht ungefragt ab.
-			Das hei&szlig;t u.a. dass ich sie nicht einfach photographiere oder filme.
-			Das nennt sich Privatsph&auml;re und Recht am eigenen <i>(Ab-)</i>Bild.
-		</li>
-		<li>
-			Ich respektiere und tolleriere die Feiertage und Rituale anderer Kulturen,
-			Religionen
-			und generell meiner Mitmenschen,
-			auch wenn ich sie selbst nicht feiere oder <i>(ein)</i>halte.
 		</li>
 		<li>
 			&quot;Nein.&quot;
@@ -1224,12 +1224,18 @@ tags:
 <p style="text-align:justify">
 	<ol>
 		<li>
-			EHRENHAFT
+			EHRENHAFT und GUT
 			&dash; und somit
 			<b>GOTT</b>
 			zu Ehren
 			&dash; sind:
 			<ul>
+				<li>
+					Barmherzigkeit,
+					Gnade und Vergebung
+					&nbsp;
+					<i>(das heißt aber nicht konsequenzlos)</i>
+				</li>
 				<li>
 					bedingungslose Liebe &amp; Respekt gegen&uuml;ber
 					<b>GOTT</b>,
@@ -1508,4 +1514,7 @@ tags:
 	Aber man
 	&quot;muss&quot;
 	nicht automatisch bei allem mit der Zeit gehen!
+	Au&szlig;erdem gibt es auch zeitlose Tugenden und Werte,
+	wie z.B. Ehrlichkeit,
+	N&auml;chstenliebe oder Vergebung.
 </p>
