@@ -493,12 +493,12 @@ tags:
 	<b>&quot;Be honourable!&quot;</b>
 </p>
 
-# Ein kleiner Alltagsknigge
+# Ein kleiner Alltagsknigge für gegenseitigen Respekt
 <p style="text-align:justify">
-	Hier ein paar einfache kleine Regeln für den Alltag,
+	Hier ein paar einfache kleine Grenzen und Regeln f&uuml;r den Alltag,
 	als kleine Etiquette bzw. als kleiner &quot;Knigge&quot;.
 	Sie sind zwar in der <b>ICH</b>-Form ausformuliert,
-	solten aber f&uuml;r alle Menschen gelten!
+	sollten aber f&uuml;r alle Menschen gelten!
 	<ol>
 		<li>
 			Alles,
@@ -677,10 +677,31 @@ tags:
 			Das nennt sich Privatsph&auml;re und Recht am eigenen <i>(Ab-)</i>Bild.
 		</li>
 		<li>
+			Ich lasse andere bei Verabredungen nicht zu lange warten.
+			Notfalls gebe ich rechtzeitig bescheid,
+			warum und wieviel es sp&auml;ter wird.
+			Ebenso darf ich durch eine unangek&uuml;ndigte Versp&auml;tung einfach gehen,
+			besonders,
+			wenn jemand &quot;chronischen&quot; unzuverl&auml;ssig ist.
+		</li>
+		<li>
 			Ich respektiere und tolleriere die Feiertage und Rituale anderer Kulturen,
 			Religionen
 			und generell meiner Mitmenschen,
 			auch wenn ich sie selbst nicht feiere oder <i>(ein)</i>halte.
+		</li>
+		<li>
+			Ich vergleiche meine Mitmenschen nicht mit- oder gegeneinander.
+			Ebenso brauche ich mich auch nicht mit meinen Mitmenschen vergleichen lassen.
+			Ich darf auf gesunde Art und Weise meinen Wert kennen,
+			der nicht in einer Zahl ausdrückbar ist.
+			Ebenso darf ich auch auf gesunde Art und Weise den Wert meiner Mitmenschen kennen,
+			der auch nicht in einer Zahl ausdrückbar ist.
+			Das hat nichts mit Arroganz, &quot;Ego&quot; oder Narzissmus zu tun;
+			das ist einfacher,
+			gesunder <i>(Selbst-)</i>Respekt.
+			Leider ist das in unserer Leistungsgesellschaft oft schwer umzusetzen,
+			bspw. im Bewerbungsprozess wird man st&auml;ndig verglichen.
 		</li>
 		<li>
 			In der &Ouml;ffentlichkeit,
@@ -725,6 +746,18 @@ tags:
 			denn das geht mich nichts an!
 		</li>
 		<li>
+			Sp&auml;te Einladungen darf ich ablehnen,
+			wenn sie
+			<i>(zu)</i>
+			kurzfristig sind.
+			Ebenso lade ich andere rechtzeitig und
+			<b>nicht</b>
+			<i>(zu)</i>
+			kurzfristig ein.
+			Diese Regel ist nicht absolut,
+			kann also je nach Kontext relativiert werden.
+		</li>
+		<li>
 			&Uuml;berall,
 			wo Leute aus- und eingehen k&ouml;nnen
 			- Aufz&uuml;ge,
@@ -734,6 +767,17 @@ tags:
 			usw.
 			-, lasse ich zuerst alle hinaus,
 			bevor ich selbst eintrete.
+		</li>
+		<li>
+			Wenn ich bei einer Verabredung
+			<i>(dauerhaft)</i>
+			ignoriert werde,
+			darf ich einfach gehen.
+			Wenn ich von meinem Besuch
+			<i>(dauerhaft)</i>
+			ignoriert werde,
+			darf ich den Besuch bitten,
+			zu gehen.
 		</li>
 		<li>
 			Wenn ich einen Termin,
@@ -775,6 +819,27 @@ tags:
 			das hei&szlig;t auch jemandem die Hand zu geben.
 		</li>
 		<li>
+			Wenn ich immer nur angeschrieben werde,
+			wenn man mich &quot;gerade einmal&quot; braucht,
+			muss ich nicht antworten.
+		</li>
+		<li>
+			Wenn ich keine besondere Priorität im Leben eines anderen bin,
+			brauche ich nicht nachfragen und verzweifeln.
+			Ich lasse die Person einfach in Ruhe,
+			oder ich gehe.
+		</li>
+		<li>
+			Wenn ich mich unerw&uuml;nscht f&uuml;hle,
+			brauche ich mir keine M&uuml;he geben,
+			dazugeh&ouml;ren zu wollen.
+		</li>
+		<li>
+			Wenn ich st&auml;ndig und auch noch bewusst verletzt werde,
+			darf ich gehen.
+			Das geb&uuml;hrt der Selbstrespekt.
+		</li>
+		<li>
 			Wenn mir jemand ein technisches Ger&auml;t gibt,
 			z.B. um mir etwas zu zeigen,
 			ber&uuml;hre oder dr&uuml;cke ich nichts,
@@ -783,6 +848,12 @@ tags:
 			Bspw. wenn mir jemand auf seinem Handy ein Bild zeigt,
 			dann scrolle ich nicht einfach zum n&auml;chsten Bild weiter!
 			Das nennt man auch Privatsph&auml;re und Recht auf Besitz bzw. Eigentum.
+		</li>
+		<li>
+			Wo ich nicht eingeladen werde,
+			gehe ich auch nicht hin.
+			Ebenso lasse ich niemanden ohne Einladung eintreten
+			<i>(au&szlig;er in Notf&auml;llen)</i>.
 		</li>
 	</ol>
 </p>
