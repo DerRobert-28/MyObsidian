@@ -34,6 +34,7 @@ tags:
 
 ## Artificial Intelligence
 - [AgentGPT](https://agentgpt.reworkd.ai/de)
+
 - [AHA Music (Recognition)](https://www.aha-music.com/identify-songs-music-recognition-online/upload/b1285e9d65c564998cdd9843e8521bc1#upload-div)
 - [AI Kitchen](https://labs.google/fx)
 - [AI Vocal Remover](https://remusic.ai/ai-vocal-remover)
