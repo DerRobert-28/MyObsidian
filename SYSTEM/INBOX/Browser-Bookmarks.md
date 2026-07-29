@@ -138,6 +138,7 @@ tags:
 	> [Biyon Kattilathu](https://www.tiktok.com/@biyon)
 	> [BlastFromThePast](https://www.tiktok.com/@trippingintime)
 	> [Bludixlive](https://www.tiktok.com/@oemer_y61)
+	> [Bruce](https://www.tiktok.com/@bruce.msgr)
 	> [Bryan Low](https://www.tiktok.com/@bryanlowwww)
 	> [BuseZeynep](https://www.tiktok.com/@busezeynep)
 	> [Caleb Partain](https://www.tiktok.com/@calebbpartain)
