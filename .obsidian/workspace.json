@@ -63,7 +63,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "belkin",
                 "matchingCase": true,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -75,7 +75,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "horizontal",
@@ -184,7 +184,7 @@
       "bases:Create new base": false
     }
   },
-  "active": "4acc2124ed5361df",
+  "active": "380cdf8161982f1e",
   "lastOpenFiles": [
     "MISCELLANEOUS/LIFESTILE/Meine Werte (Reflexion).md",
     "MISCELLANEOUS/YOUTUBE/Tenicor/VIDEOS/M7yZ8OyLaSk.md",
