@@ -51,7 +51,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "Files"
@@ -63,7 +65,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "belkin",
+                "query": "",
                 "matchingCase": true,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -75,7 +77,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -184,16 +186,19 @@
       "bases:Create new base": false
     }
   },
-  "active": "380cdf8161982f1e",
+  "active": "4acc2124ed5361df",
   "lastOpenFiles": [
+    "SYSTEM/INBOX/Miete.md",
+    "SYSTEM/INBOX/Taschenkontrolle.md",
+    "SYSTEM/INBOX/Video.html",
+    "SYSTEM/INBOX/Video.md",
+    "SYSTEM/INBOX/Ich entscheide mich für.md",
+    "SYSTEM/INBOX/Browser-Bookmarks.md",
     "MISCELLANEOUS/LIFESTILE/Meine Werte (Reflexion).md",
     "MISCELLANEOUS/YOUTUBE/Tenicor/VIDEOS/M7yZ8OyLaSk.md",
     "SYSTEM/INBOX/Journal.md",
-    "SYSTEM/INBOX/Miete.md",
     "SYSTEM/INBOX/Kalender.md",
-    "SYSTEM/INBOX/Ich entscheide mich für.md",
     "SYSTEM/INBOX/Tabletten.md",
-    "SYSTEM/INBOX/Browser-Bookmarks.md",
     "SYSTEM/INBOX/geospy.ai.md",
     "MISCELLANEOUS/TIKTOK/Tenebrix/VIDEOS/1780181579238.md",
     "MISCELLANEOUS/TIKTOK/Tenebrix/VIDEOS/1780013490932.mp4",
@@ -213,15 +218,12 @@
     "MISCELLANEOUS/TIKTOK/Tenebrix/New folder",
     "MISCELLANEOUS/TIKTOK/Tenebrix",
     "MISCELLANEOUS/TIKTOK/New folder",
-    "MISCELLANEOUS/TIKTOK",
     "MISCELLANEOUS/KOMMUNIKATION/Sprachen.md",
     "MISCELLANEOUS/KOMMUNIKATION/Angriffe und Antworten.md",
     "MISCELLANEOUS/KOMMUNIKATION/Kommunikation und Respekt.md",
     "MISCELLANEOUS/LIFESTILE/CHRISTLICH/10 REGELN für ein GUTES Leben.md",
     "SYSTEM/INBOX/Gut leben.md",
     "MISCELLANEOUS/YOUTUBE/THE GRIM/VIDEOS/Td9tYfG8cpQ.md",
-    "SYSTEM/INBOX/Video.md",
-    "SYSTEM/INBOX/Wegnahme von Besitz und Eigentum.md",
     "MISCELLANEOUS/YOUTUBE/THE GRIM/LOGOS/Be honorable [GRIM].png",
     "MISCELLANEOUS/YOUTUBE/THE GRIM/LOGOS/Be honourable [GRIM].png",
     "MISCELLANEOUS/YOUTUBE/THE GRIM/LOGOS/Draft/Be honourable [GRIM].png",
