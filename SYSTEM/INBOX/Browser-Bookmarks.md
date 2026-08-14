@@ -90,7 +90,8 @@ tags:
 ## Essen / Trinken
 - [Asiahappy](https://asiahappy.de/de/)
 
-## Finanzen
+## Finanzen / Organisatorisches
+- [N-Ergie AG](www.n-ergie.de/privatkunden)
 - [Sparkasse Nürnberg](https://www.sparkasse-nuernberg.de/de/home.html?n=true&stref=logo)
 
 ## Games
@@ -118,6 +119,7 @@ tags:
 - [Rumble](https://rumble.com)
 	> [Robert aus Nürnberg](https://rumble.com/c/c-7840632/videos)
 - [TikTok](https://www.tiktok.com/de-DE)
+	> [@NaviThemessenger](https://www.tiktok.com/@navifaith1)
 	> [&#119810;&#119848;&#119837;&#119838; &#119825;&#119838;&#119837;](https://www.tiktok.com/@code_red_lab)
 	> [&#119915;&#119938;&#119955;&#119948; &#119912;&#119955;&#119940;&#119945;&#119946;&#119959;&#119942;&#119956;1](https://www.tiktok.com/@glowsparkllc)
 	> [&#120184;&#120202;&#120216;&#120216;&#120202;&#120211;&#120204;&#120202;&#120215;](https://www.tiktok.com/@the.msgr)
@@ -174,12 +176,14 @@ tags:
 	> [Gesetzbuch](https://www.tiktok.com/@gesetz_buch)
 	> [Gicieo](https://www.tiktok.com/@gicntoe)
 	> [God is Planner](https://www.tiktok.com/@godisplanner1)
+	> [Godfirst_official](https://www.tiktok.com/@godfirst_official)
 	> [Grace](https://www.tiktok.com/@creed.grace)
 	> [Grigoryan](https://www.tiktok.com/@gregor.ean)
 	> [Guided Parenting](https://www.tiktok.com/@guidedparenting)
 	> [Hayman](https://www.tiktok.com/@haymanon)
 	> [Health Haven](https://www.tiktok.com/@healthhaven724)
 	> [Hidencase](https://www.tiktok.com/@hidencase)
+	> [Hilciaaa](https://www.tiktok.com/@hilciaaa)
 	> [HistoryUnfolded](https://www.tiktok.com/@history.unfolded_)
 	> [HowToKillAnHour](https://www.tiktok.com/@howtokillanhour)
 	> [Ibobelfort](https://www.tiktok.com/@ibobelfort)
@@ -257,6 +261,7 @@ tags:
 	> [Parsa](https://www.tiktok.com/@pparsayap)
 	> [Phoebe&#129505;](https://www.tiktok.com/@phoebeisginger1)
 	> [Phua Kea Tong](https://www.tiktok.com/@realkeatong)
+	> [PSY-](https://www.tiktok.com/@donwuin0)
 	> [Psymanis](https://www.tiktok.com/@psymanis)
 	> [r3alism_0fficial](https://www.tiktok.com/@r3alism_0fficial)
 	> [Rahman (Alc)](https://www.tiktok.com/@rahman.alc)
@@ -274,6 +279,7 @@ tags:
 	> [Samvrns](https://www.tiktok.com/@samvrns)
 	> [Saskia Fr&ouml;hlich](https://www.tiktok.com/@saskiaistfroehlich)
 	> [Schatten &amp; Licht](https://www.tiktok.com/@schattenxlicht)
+	> [Secret Zone](https://www.tiktok.com/@secretzonetiktok)
 	> [SetupsAI](https://www.tiktok.com/@setups_ai)
 	> [Shi Heng Yi](https://www.tiktok.com/@shihengyi.online)
 	> [Sneaky](https://www.tiktok.com/@sneakyadvice)

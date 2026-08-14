@@ -150,15 +150,15 @@ tags:
 
 # Hyperoperator (Operationslevel; rechtsassoziativ)
 - Schreibweisen:
-	- allg. Hyper-Operator: a <sup>(n)</sup> b = a <sub>(n)</sub> b
+	- allg. Hyper-Operator: a [n] b = a <sup>(n)</sup> b = a <sub>(n)</sub> b
 	- Hyper-Funktion: H<sub>n</sub>(a, b) = <i>hyper</i>n(a, b) = <i>hyper</i>(a, n, b)
 	- Pfeilschreibweise: a &uarr;<sup>(n-2)</sup> b
-- Level 0: Nachfolger (b &plus; 1)
+- Level 0: Nachfolger (b &plus; 1; <i>b Wiederholungen des Nachfolgers von 1</i>)
 - Level 1: Addition (a &plus; b; <i>b Wiederholungen des Nachfolgers</i>)
 - Level 2: Multiplikation (a &times; b; <i>b Wiederholungen der Addition</i>)
 - Level 3: Potenzierung (a<sup>b</sup>; <i>b Wiederholungen der Multiplikation</i>)
 - Level 4: Tetration (<sup>b</sup>a = a &uarr;&uarr; b; <i>b Wiederholungen der Potenzierung</i>)
-- Level 5: Pentation (a &uarr;&uarr;&uarr; b = a &uarr;<sup>3</sup> b; <i>b Wiederholungen der Tetration</i>)
+- Level 5: Pentation (<sub>b</sub>a = a &uarr;&uarr;&uarr; b = a &uarr;<sup>3</sup> b; <i>b Wiederholungen der Tetration</i>)
 - Level 6: Hexation (a &uarr;&uarr;&uarr;&uarr; b = a &uarr;<sup>4</sup> b; <i>b Wiederholungen der Pentation</i>)
 - usw.
 - H<sub>n</sub> = <i>hyper</i>n(a, b) = <i>hyper</i>(a, n, b) = a<sup>(n)</sup>b = a &uarr;<sup>(n&minus;2)</sup> b
