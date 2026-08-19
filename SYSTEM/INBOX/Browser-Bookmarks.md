@@ -313,6 +313,8 @@ tags:
 - [Vimeo](https://vimeo.com/)
 - [YouTube](https://www.youtube.com/)
 	> [Best of Gronkh 2016](https://www.youtube.com/watch?t=269&v=ypV0SGU3CXI&feature=youtu.be)
+	> [Tracy Moodalie](https://www.youtube.com/@tracymodalie/videos)
+	> [YouTube Kommentare](https://myactivity.google.com/b/110708289480899164840/page?hl=de&utm_medium=web&utm_source=youtube&pli=1&page=youtube_comments)
 	> [YouTube Music](https://music.youtube.com/)
 	> [YouTube Studio](https://studio.youtube.com/channel/UCjpS5bIpu003lLgnlW8TlLA)
 	> [YouTube Transcript Generator](https://www.youtube-transcript.io/)
