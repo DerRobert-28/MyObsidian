@@ -91,7 +91,12 @@ tags:
 - [Asiahappy](https://asiahappy.de/de/)
 
 ## Finanzen / Organisatorisches
-- [N-Ergie AG](www.n-ergie.de/privatkunden)
+- N-ERGIE AG
+	- [MAINGAU](https://www.maingau-energie.de/)
+	- [N-ERGIE (Ableseservice)](https://ablesung.n-ergie-netz.de/)
+	- [N-Ergie (Online-Rechnung)](https://www.n-ergie.de/privatkunden/online-kundenkonto/online-rechnung/!ut/p/z1/nZDBDoIwEES_xS_oslqox1akwdjUqgXci-Fkmih6MH6_Hi0hSNzbJG9mJ8OINYy69hUu7TPcu_b60SdKz6ZcQaIsGFtUS3AbfsAj8l0lElb3ANAIMiuc4GuBWnBGU_wQnQS1RzUH0Bb_8X8nTfOPADQeXzOKXwhQOThutiqTHk22GAdcmvSBgQ0HWsQj_ar5uHnvGwhlkLM3VkxjAg!!/dz/d5/L2dBISEvZ0FBIS9nQSEh/)
+	- [N-Ergie AG](https://www.n-ergie.de/privatkunden)
+	- `[N-ERGIE Netz GmbH](https://www.nngksa.de/KSA-CP/)`
 - [Sparkasse Nürnberg](https://www.sparkasse-nuernberg.de/de/home.html?n=true&stref=logo)
 
 ## Games
@@ -254,11 +259,13 @@ tags:
 	> [Next jumper jump](https://www.tiktok.com/@vedikiaajkh)
 	> [NEXTSAUCE (ALL CONTENT)](https://www.tiktok.com/@nextsauce)
 	> [NG&Ocirc;N USAVN](https://www.tiktok.com/@ngonusavn)
+	> [Nick Jackson](https://www.tiktok.com/@niickjackson)
 	> [Nogostay / Norman Ted](https://www.tiktok.com/@norman_ted)
 	> [Nona.foodstory](https://www.tiktok.com/@nona.foodstory)
 	> [Oemer_y61](https://www.tiktok.com/@bludixlive)
 	> [Off Grid Austin](https://www.tiktok.com/@offgridaustin)
 	> [Parsa](https://www.tiktok.com/@pparsayap)
+	> [Pastor Shervin](https://www.tiktok.com/@pastorshervin)
 	> [Phoebe&#129505;](https://www.tiktok.com/@phoebeisginger1)
 	> [Phua Kea Tong](https://www.tiktok.com/@realkeatong)
 	> [PSY-](https://www.tiktok.com/@donwuin0)
@@ -579,7 +586,6 @@ tags:
 ## M
 - [Made my Day](https://mademyday.com/)
 - [MAGIX](https://www.magix.com/de/support/mein-service-center/)
-- [MAINGAU](https://www.maingau-energie.de/)
 - [Make it Meme](https://makeitmeme.com/)
 - [Map Genie](https://mapgenie.io/)
 - [Markus Voss | &#35;bibelfit](https://bibelfit.markusvoss.net/payer)
@@ -616,9 +622,6 @@ tags:
 - [Myinstants](https://www.myinstants.com/)
 
 ## N
-- [N-ERGIE (Ableseservice)](https://ablesung.n-ergie-netz.de/)
-- [N-Ergie (Online-Rechnung)](https://www.n-ergie.de/privatkunden/online-kundenkonto/online-rechnung/!ut/p/z1/nZDBDoIwEES_xS_oslqox1akwdjUqgXci-Fkmih6MH6_Hi0hSNzbJG9mJ8OINYy69hUu7TPcu_b60SdKz6ZcQaIsGFtUS3AbfsAj8l0lElb3ANAIMiuc4GuBWnBGU_wQnQS1RzUH0Bb_8X8nTfOPADQeXzOKXwhQOThutiqTHk22GAdcmvSBgQ0HWsQj_ar5uHnvGwhlkLM3VkxjAg!!/dz/d5/L2dBISEvZ0FBIS9nQSEh/)
-- [N-ERGIE Netz GmbH](https://www.nngksa.de/KSA-CP/)
 - [NameMC](https://namemc.com/search?q=DerRobert28)
 - [NaturalReader](https://www.naturalreaders.com/online/)
 - [Neal.fun](https://neal.fun/)

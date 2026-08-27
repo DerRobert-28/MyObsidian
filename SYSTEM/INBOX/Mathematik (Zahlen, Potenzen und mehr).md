@@ -53,7 +53,7 @@ tags:
 # Zahlen <i>(10-19)</i>
 - 10 = Zehn
 - 11 = Elf
-- 12 = Zw&ouml;ft
+- 12 = Zw&ouml;lf
 - 13 = Dreizehn
 - 14 = Vierzehn
 - 15 = F&uuml;nfzehn
@@ -153,7 +153,7 @@ tags:
 	- allg. Hyper-Operator: a [n] b = a <sup>(n)</sup> b = a <sub>(n)</sub> b
 	- Hyper-Funktion: H<sub>n</sub>(a, b) = <i>hyper</i>n(a, b) = <i>hyper</i>(a, n, b)
 	- Pfeilschreibweise: a &uarr;<sup>(n-2)</sup> b
-- Level 0: Nachfolger (b &plus; 1; <i>b Wiederholungen des Nachfolgers von 1</i>)
+- Level 0: Nachfolger (1 &plus; b; <i>b Wiederholungen des Nachfolgers von 1</i>)
 - Level 1: Addition (a &plus; b; <i>b Wiederholungen des Nachfolgers</i>)
 - Level 2: Multiplikation (a &times; b; <i>b Wiederholungen der Addition</i>)
 - Level 3: Potenzierung (a<sup>b</sup>; <i>b Wiederholungen der Multiplikation</i>)
@@ -162,7 +162,7 @@ tags:
 - Level 6: Hexation (a &uarr;&uarr;&uarr;&uarr; b = a &uarr;<sup>4</sup> b; <i>b Wiederholungen der Pentation</i>)
 - usw.
 - H<sub>n</sub> = <i>hyper</i>n(a, b) = <i>hyper</i>(a, n, b) = a<sup>(n)</sup>b = a &uarr;<sup>(n&minus;2)</sup> b
-	- H<sub>0</sub>(a, b) = <i>hyper</i>0(a, b) = <i>hyper</i>(a, 0, b) = b &plus; 1
+	- H<sub>0</sub>(a, b) = <i>hyper</i>0(a, b) = <i>hyper</i>(a, 0, b) = 1 &plus; b
 	- H<sub>1</sub>(a, b) = <i>hyper</i>1(a, b) = <i>hyper</i>(a, 1, b) = a &plus; b
 	- H<sub>2</sub>(a, b) = <i>hyper</i>2(a, b) = <i>hyper</i>(a, 2, b) = a &times; b
 	- H<sub>3</sub>(a, b) = <i>hyper</i>3(a, b) = <i>hyper</i>(a, 3, b) = a &uarr; b = a<sup>b</sup>
@@ -173,3 +173,110 @@ tags:
 - H<sub>n</sub> = H<sub>n&minus;1</sub>(a, H<sub>n</sub>(a, b&minus;1))
 - Warum ist H<sub>0</sub>(a, b) = b + 1?
 	<img src="./Mathematik (Zahlen, Potenzen und mehr) [Hyperoperator].png" />
+
+
+# Beispiel für ein primitives, formales System:
+| ID | ZEICHEN | STEHT F&Uuml;R |
+|:-:|:-:|:-:|
+| _00_ / _0_ | &apos; | Nachfolger _(von)_ |
+| _01_ / _1_ | 0 | _(die)_ Zahl Null |
+| _02_ / _2_ | ( | &ouml;ffnende Klammer &nbsp; _("Klammer auf")_ |
+| _03_ / _3_ | ) | schlie&szlig;ende Klammer &nbsp; _("Klammer zu")_ |
+| _04_ / _4_ | _f_ | _(bin&auml;re)_ Operation &nbsp; _(Hyper-Operator)_ |
+| _05_ / _5_ | <sub>&ast;</sub> | Index &nbsp; _(tiefgestellter Stern)_ |
+| _06_ / _6_ | _v_ | Variable &nbsp; _(statt üblicherweise a, b, c oder x, y, z)_ |
+| _07_ / _7_ | &not; | Negation &nbsp; _("nicht")_ |
+| _08_ / _8_ | &DoubleRightArrow; | Implikation &nbsp; _("daraus folgt")_ |
+| _09_ / _9_ | &forall; | Allquantor &nbsp; _("f&uuml;r alle ... gilt")_ |
+| _10_ / _A_ | &equals; | Gleichheit &nbsp; _("ist gleich")_ |
+| _11_ / _B_ | &le; | Ungleichheit &nbsp; _("kleiner gleich")_ |
+| _12_ / _C_ | &num; | _eigentlich, laut R. Smullyan:_ Verkettung von Ausdr&uuml;cken in der Form &num;X<sub>1</sub>&num;X<sub>2</sub>&num;X<sub>3</sub>&num;&hellip;&num;<br>Das k&ouml;nnen bspw. Beweisketten sein, aus denen man dann eine G&ouml;delnummer generieren kann.<br>_meine Alternative:_ Kardinalit&auml;t &nbsp; _("Anzahl (von)"; weitere Alternative: Auswertung eines Ausdrucks)_ |
+
+# Beispiel für ein erweitertes, formales System:
+| ID | ZEICHEN | STEHT F&Uuml;R |
+|:-:|:-:|:-:|
+| _00_ / _0_ | &apos; / _S_(_..._) | Nachfolger _(von)_ |
+| _01_ / _1_ | 0 | _(die)_ Zahl Null |
+| _02_ / _2_ | ( | &ouml;ffnende Klammer &nbsp; _("Klammer auf")_ |
+| _03_ / _3_ | ) | schlie&szlig;ende Klammer &nbsp; _("Klammer zu")_ |
+| _04_ / _4_ | _f_ | _(bin&auml;re)_ Operation &nbsp; _(Hyper-Operator)_ |
+| _05_ / _5_ | <sub>&ast;</sub> | Index &nbsp; _(tiefgestellter Stern)_ |
+| _06_ / _6_ | _v_ | Variable &nbsp; _(statt üblicherweise a, b, c oder x, y, z)_ |
+| _07_ / _7_ | &not; | Negation &nbsp; _("nicht")_ |
+| _08_ / _8_ | &DoubleRightArrow; | Implikation &nbsp; _("daraus folgt")_ |
+| _09_ / _9_ | &forall; | Allquantor &nbsp; _("f&uuml;r alle ... gilt")_ |
+| _10_ / _A_ | &exist; | Existenzquantor &nbsp; _("es existiert ein ..., f&uuml;r das gilt")_ |
+| _11_ / _B_ | &equals; | Gleichheit &nbsp; _("ist gleich")_ |
+| _12_ / _C_ | &ne; | Ungleichheit &nbsp; _("(ist) nicht gleich")_ |
+| _13_ / _D_ | &le; | Ungleichheit &nbsp; _("kleiner gleich")_ |
+| _14_ / _E_ | &gt; | Ungleichheit &nbsp; _("gr&ouml;&szlig;er als")_ |
+| _15_ / _F_ | &ge; | Ungleichheit &nbsp; _("gr&ouml;&szlig;er oder gleich")_ |
+| _16_ / _G_ | &lt; | Ungleichheit &nbsp; _("kleiner als")_ |
+| _17_ / _H_ | &num; | _eigentlich, laut R. Smullyan:_ Verkettung von Ausdr&uuml;cken in der Form &num;X<sub>1</sub>&num;X<sub>2</sub>&num;X<sub>3</sub>&num;&hellip;&num;<br>Das k&ouml;nnen bspw. Beweisketten sein, aus denen man dann eine G&ouml;delnummer generieren kann.<br>_meine Alternative:_ Kardinalit&auml;t &nbsp; _("Anzahl (von)"; weitere Alternative: Auswertung eines Ausdrucks)_ |
+
+# Begrenzung des erweiterten Systems auf 16 Zeichen (limitiert/hexadezimal):
+| ID | ZEICHEN | STEHT F&Uuml;R |
+|:-:|:-:|:-:|
+| _00_ / _0_ | &apos; / _S_(_..._) | Nachfolger _(von)_ |
+| _01_ / _1_ | 0 | _(die)_ Zahl Null |
+| _02_ / _2_ | ( | &ouml;ffnende Klammer &nbsp; _("Klammer auf")_ |
+| _03_ / _3_ | ) | schlie&szlig;ende Klammer &nbsp; _("Klammer zu")_ |
+| _04_ / _4_ | _f_ | _(bin&auml;re)_ Operation &nbsp; _(Hyper-Operator)_ |
+| _05_ / _5_ | <sub>&ast;</sub> | Index &nbsp; _(tiefgestellter Stern)_ |
+| _06_ / _6_ | _v_ | Variable &nbsp; _(statt üblicherweise a, b, c oder x, y, z)_ |
+| _07_ / _7_ | &not; | Negation &nbsp; _("nicht")_ |
+| _08_ / _8_ | &DoubleRightArrow; | Implikation &nbsp; _("daraus folgt")_ |
+| _09_ / _9_ | &forall; | Allquantor &nbsp; _("f&uuml;r alle ... gilt")_ |
+| _10_ / _A_ | &exist; | Existenzquantor &nbsp; _("es existiert ein ..., f&uuml;r das gilt")_ |
+| _11_ / _B_ | &equals; | Gleichheit &nbsp; _("ist gleich")_ |
+| _12_ / _C_ | &ne; | Ungleichheit &nbsp; _("(ist) nicht gleich")_ |
+| _13_ / _D_ | &le; | Ungleichheit &nbsp; _("kleiner gleich")_ |
+| _14_ / _E_ | &gt; | Ungleichheit &nbsp; _("gr&ouml;&szlig;er als")_ |
+| _15_ / _F_ | &num; | _eigentlich, laut R. Smullyan:_ Verkettung von Ausdr&uuml;cken in der Form &num;X<sub>1</sub>&num;X<sub>2</sub>&num;X<sub>3</sub>&num;&hellip;&num;<br>Das k&ouml;nnen bspw. Beweisketten sein, aus denen man dann eine G&ouml;delnummer generieren kann.<br>_meine Alternative:_ Kardinalit&auml;t &nbsp; _("Anzahl (von)"; weitere Alternative: Auswertung eines Ausdrucks)_ |
+
+# Anwendung und Regeln der obigen beiden formalen Systeme:
+| ANWENDUNG | HEISST / STEHT F&Uuml;R |
+|:-:|:-:|
+| (&not;&psi;[_n_]) &DoubleRightArrow; &phi;[_n_] | _(inklusive)_ Disjunktion: A &or; B &nbsp; _("oder (auch)" / OR)_ |
+| (&psi;[_n_] &DoubleRightArrow; &phi;[_n_]) &DoubleRightArrow; &not;(&phi;[_n_] &DoubleRightArrow; &psi;[_n_]) | _(exklusive)_ Disjunktion: A &oplus; B &nbsp; _("entweder ... oder" / EOR / XOR)_ |
+| &exist; &equals; &not;&forall; | &exist;x: _P_(x) &hArr; &not;(&forall;x: &not;_P_(x)) |
+| &exist;x: &not;((x<sup>2</sup> &equals; 2) &DoubleRightArrow; (x &le; 0)) | _(es existiert die Zahl)_ &radic;2 |
+| &exist;x: 2x &equals; 1 | _(es existiert die Zahl)_ &half; |
+| &exist;x: x<sup>2</sup> &equals; 2 | _(es existiert die Zahl)_ &plusmn;&radic;2 |
+| &exist;x: x<sup>2</sup>&plus;1 &equals; 0 | _(es existiert die Zahl)_ &plusmn;_i_ |
+| &forall; &equals; &not;&exist; | &forall;x: _P_(x) &hArr; &not;(&exist;x: &not;_P_(x)) |
+| &not; _[...]_ &equals; | &ne; / &lt;&gt; &nbsp; _("nicht gleich")_|
+| &not; _[...]_ &le; | &gt; &nbsp; _("gr&ouml;&szlig;er als")_ |
+| &not;((&not;&psi;[_n_]) &DoubleRightArrow; &phi;[_n_]) | negierte Disjunktion: A &or; B &nbsp; _("weder ... noch" / NOR)_ |
+| &not;((&psi;[_n_] &DoubleRightArrow; &phi;[_n_]) &DoubleRightArrow; &not;(&phi;[_n_] &DoubleRightArrow; &psi;[_n_])) | &Auml;quivalenz: A &hArr; B &nbsp; _("ist gleichwertig (mit/zu)" / EQU / EQV)_ |
+| &not;(&psi;[_n_] &DoubleRightArrow; &not;&phi;[_n_]) | Konjunktion: A &and; B &nbsp; _("und (auch)" / AND)_ |
+| &not;(&psi;[_n_] &DoubleRightArrow; &psi;[_n_]) / &not(_n_ &equals; _n_) / &not(0 &equals; 0) / 0 &equals; 0&apos; | eine _(beliebige/immer)_ falsche Aussage &nbsp; _("falsch" / FALSE)_ |
+| &not;&exist; &equals; &forall; | &not;(&exist;x: _P_(x)) &hArr; &forall;x: &not;_P_(x) |
+| &not;&forall; &equals; &exist; | &not;(&forall;x: _P_(x)) &hArr; &exist;x: &not;_P_(x) |
+| &not;&forall;_v_<sub>&ast;</sub> (_v_<sub>&ast;</sub> _f_<sub>&ast;&ast;&ast;</sub> 0&apos;&apos; &equals; 0&apos;&apos;) &DoubleRightArrow; (_v_<sub>&ast;</sub> &le; 0) | &exist;x: &not;((x<sup>2</sup> &equals; 2) &DoubleRightArrow; (x &le; 0)) &nbsp; _("es existiert die Zahl &radic;2")_ |
+| &not;&forall;_v_<sub>&ast;</sub> &not;(_v_<sub>&ast;</sub> _f_<sub>&ast;&ast;&ast;</sub> 0&apos;&apos; _f_<sub>&ast;</sub> 0&apos; &equals; 0) | &exist;x: x<sup>2</sup>&plus;1 &equals; 0 &nbsp; _("es existiert die Zahl &plusmn;i")_ |
+| &not;&forall;_v_<sub>&ast;</sub> &not;(_v_<sub>&ast;</sub> _f_<sub>&ast;&ast;&ast;</sub> 0&apos;&apos; &equals; 0&apos;&apos;) | &exist;x: x<sup>2</sup> &equals; 2 &nbsp; _("es existiert die Zahl &plusmn;&radic;2")_ |
+| &not;&forall;_v_<sub>&ast;</sub> &not;(0&apos;&apos; _f_<sub>&ast;&ast;</sub> _v_<sub>&ast;</sub> &equals; 0&apos;) | &exist;x: 2x &equals; 1 &nbsp; _("es existiert die Zahl &half;")_ |
+| &not;&psi;[_n_] | Negation: &not;A / &sim;A &nbsp; _("nicht" / NOT)_ |
+| &num;(&exist;x: 2x &equals; 1) | _(die Zahl)_ &half; &nbsp; _(als Alternativbedeutung zur Kardinalität)_|
+| &num;(&exist;x: x<sup>2</sup> &equals; 2) | _(die Zahl)_ &plusmn;&radic;2 &nbsp; _(als Alternativbedeutung zur Kardinalität)_|
+| &num;(&exist;x: x<sup>2</sup>&plus;1 &equals; 0) | _(die Zahl)_ &plusmn;_i_ &nbsp; _(als Alternativbedeutung zur Kardinalität)_|
+| &phi; / &psi; | Pr&auml;dikat &nbsp; _(generell mit griech. Buchstaben)_ |
+| &phi; = (_v_<sub>&ast;</sub>) &le; 0&apos;&apos;&apos; <br> &phi;[0&apos;&apos;] <br> &ulcorner;&phi;&urcorner; | Pr&auml;dikat f&uuml;r eine Zahl, die kleiner oder gleich 3 ist <br> _(wahre)_ Aussage: _"Die Zahl 2 ist kleiner oder gleich 3."_ <br> G&ouml;delnummer von &phi; = 2653B1000<sub>13</sub><br>_(erweitert/limitiert: 2653D1000<sub>18/16</sub> / dezimal: 2.033.516.836)_ |
+| &phi;[_n_] / &psi;[_n_] | Aussage &nbsp; _(generell mit griech. Buchstaben)_ |
+| &psi;[_n_] &DoubleRightArrow; &not;&phi;[_n_] | negierte Konjunktion: &not(A &and; B) &nbsp; _("nicht beide" / "nicht gleichzeitig ... und" / NAND)_ |
+| &psi;[_n_] &DoubleRightArrow; &phi;[_n_] | Implikation: A &DoubleRightArrow; B / A &sup; B &nbsp; _("daraus folgt" / "wenn ... dann" / IMP / IMPL)_ |
+| &psi;[_n_] &DoubleRightArrow; &psi;[_n_] / _n_ &equals; _n_ / 0 &equals; 0 | eine _(beliebige/immer)_ wahre Aussage &nbsp; _("wahr" / TRUE)_ |
+| &ulcorner;&phi;&urcorner; / &ulcorner;&psi;&urcorner; | G&ouml;delnummer des Pr&auml;dikats _(Umwandlung der Symbole als Strings in eine große Zahl)_ |
+| <sub>1</sub> / <sub>&ast;</sub> | Index 1 |
+| <sub>2</sub> / <sub>&ast;&ast;</sub> | Index 2 |
+| <sub>3</sub> / <sub>&ast;&ast;&ast;</sub> | Index 3 |
+| 0&apos; / _S_(0) | _(die Zahl)_ 1 |
+| 0&apos;&apos; / _S_(_S_(0)) | _(die Zahl)_ 2 |
+| 0&apos;&apos;&apos; / _S_(_S_(_S_(0))) | _(die Zahl)_ 3 |
+| f<sub>1</sub> / f<sub>&ast;</sub> | &plus; &nbsp; _(Addition)_ |
+| f<sub>2</sub> / f<sub>&ast;&ast;</sub> | &times; &nbsp; _(Multiplikation)_ |
+| f<sub>3</sub> / f<sub>&ast;&ast;&ast;</sub> | &circ; / &uarr; &nbsp; _(Potenzierung)_ |
+| v<sub>1</sub> / v<sub>&ast;</sub> | v<sub>1</sub> &nbsp; _(alternativ: a oder x)_ |
+| v<sub>2</sub> / v<sub>&ast;&ast;</sub> | v<sub>2</sub> &nbsp; _(alternativ: b oder y)_ |
+| v<sub>3</sub> / v<sub>&ast;&ast;&ast;</sub> | v<sub>3</sub> &nbsp; _(alternativ: c oder z)_ |
