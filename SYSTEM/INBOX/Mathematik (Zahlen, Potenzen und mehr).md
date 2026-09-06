@@ -113,11 +113,18 @@ tags:
 
 # weitere (besondere/gro&szlig;e) Zahlen
 - 10<sup>99</sup> = 1 Sedezilliarde
-- 10<sup>100</sup> = 1 Googol (10 Sedezilliarden)
-- 10<sup>Googol</sup> = 1 Googolplex (= 10<sup>10<sup>100</sup></sup>)
+- 10<sup>100</sup> = 1 Googol / 1 Hundertplex (10 Sedezilliarden)
+- 10<sup>Googol</sup> = 1 Googolplex / 1 Googolsimplex (= 10<sup>10<sup>100</sup></sup>)
 - 10<sup>Googolplex</sup> = 1 Googolduplex/Googolplexian/Googolplexplex (= 10<sup>10<sup>10<sup>100</sup></sup></sup>)
 - 10<sup>Googolduplex</sup> = 1 Googoltriplex/Googolplexplexplex (= 10<sup>10<sup>10<sup>10<sup>100</sup></sup></sup></sup>)
-- <i>x</i>-plex  = 10<sup><i>x</i></sup> &rarr; Googol, Googolplex, Googolduplex, Googoltriplex, Googolquadriplex, usw.
+- <i>x</i>-plex  = 10<sup><i>x</i></sup> &rarr; Googol, Googolplex, Googolduplex, Googoltriplex, Googolquadruplex, Googolquintuplex, usw.
+
+# Plex-Basis
+- 10<sup>1</sup> = 1 Simplex / 1 Ein<i>(s)</i>plex (10)
+- 10<sup>Simplex</sup> = 1 Duplex / 1 Plexian / 1 Plexplex (10<sup>10</sup> = 10 Milliarden)
+- 10<sup>Duplex</sup> = 1 Triplex / 1 Plexplexplex
+- 10<sup>Triplex</sup> = 1 Quadruplex
+- 10<sup>Quadruplex</sup> = 1 Quintuplex
 
 # Potenzt&uuml;rme / Tetration
 - a<sup>b<sup>c</sup></sup> = a<sup>(b<sup>c</sup>)</sup>
@@ -130,7 +137,6 @@ tags:
 	- _Beispiel #4:_ <sup>2</sup>3 = 3<sup>3<sup> = 27
 	- _Beispiel #5:_ <sup>3</sup>3 = 3<sup>3<sup>3</sup></sup> = 3<sup>27</sup> = 7.625.597.484.987
 	- _Beispiel #6:_ <sup>4</sup>3 = 3<sup>3<sup>3<sup>3</sup></sup></sup> = 3<sup>3<sup>27</sup></sup> = 3<sup>7.625.597.484.987</sup> &asymp; 3,637 &times; 10<sup>7.625.597.484.986<sup>
-	
 
 # Pfeilschreibweise
 - a &uarr; b = a &circ; b = a<sup>b</sup>; z.B.: 2 &uarr; 3 = 2<sup>3</sup> = 8
@@ -146,7 +152,6 @@ tags:
 	- a &uarr;<sup>2</sup> b = a &uarr;&uarr; b = <sup>b</sup>a
 	- a &uarr;<sup>3</sup> b = a &uarr;&uarr;&uarr; b = a &uarr;&uarr; (a &uarr;&uarr; a)
 	- a &uarr;<sup>4</sup> b = a &uarr;&uarr;&uarr;&uarr; b = a &uarr;&uarr;&uarr; (a &uarr;&uarr;&uarr; a) = a &uarr;<sup>3</sup> (a &uarr;<sup>3</sup> a)
-
 
 # Hyperoperator (Operationslevel; rechtsassoziativ)
 - Schreibweisen:
@@ -173,7 +178,6 @@ tags:
 - H<sub>n</sub> = H<sub>n&minus;1</sub>(a, H<sub>n</sub>(a, b&minus;1))
 - Warum ist H<sub>0</sub>(a, b) = b + 1?
 	<img src="./Mathematik (Zahlen, Potenzen und mehr) [Hyperoperator].png" />
-
 
 # Beispiel für ein primitives, formales System:
 | ID | ZEICHEN | STEHT F&Uuml;R |
@@ -280,3 +284,23 @@ tags:
 | v<sub>1</sub> / v<sub>&ast;</sub> | v<sub>1</sub> &nbsp; _(alternativ: a oder x)_ |
 | v<sub>2</sub> / v<sub>&ast;&ast;</sub> | v<sub>2</sub> &nbsp; _(alternativ: b oder y)_ |
 | v<sub>3</sub> / v<sub>&ast;&ast;&ast;</sub> | v<sub>3</sub> &nbsp; _(alternativ: c oder z)_ |
+
+# Boolsche Verknüpfungen _(&star; &equals; Operation / F &equals; &quot;false&quot; / T &equals; &quot;true&quot;)_:
+| ID | NAME | F &star; F | F &star; T | T &star; F | T &star; T |
+|:-:|:-:|:-:|:-:|:-:|:-:|
+| 00 | _(die Gesamtaussage ist)_ immer falsch | F | F | F | F |
+| 01 | Konjunktion &nbsp; _(&quot;A und (auch) B&quot;)_ | F | F | F | T |
+| 02 | negierte Implikation &nbsp; _(&quot;A aber nicht B&quot;)_ | F | F | T | F |
+| 03 | _(es gilt immer A)_ | F | F | T | T |
+| 04 | negierte, umgekehrte Implikation &nbsp; _(&quot;B aber nicht A&quot;)_ | F | T | F | F |
+| 05 | _(es gilt immer B)_ | F | T | F | T |
+| 06 | (exklusive) Disjunktion &nbsp; _(&quot;entweder A oder B&quot;)_ | F | T | T | F |
+| 07 | (inklusive) Disjunktion &nbsp; _(&quot;A oder (auch) B&quot;)_ | F | T | T | T |
+| 08 | negierte Disjunktion &nbsp; _(&quot;weder A noch B&quot;)_ | T | F | F | F |
+| 09 | &Auml;quivalenz &nbsp; _(&quot;A ist gleichwertig mit B&quot;)_ | T | F | F | T |
+| 10 | _(es gilt immmer &quot;nicht B&quot;)_ | T | F | T | F |
+| 11 | umgekehrte Implikation &nbsp; _(&quot;aus B folgt A&quot;)_ | T | F | T | T |
+| 12 | _(es gilt immmer &quot;nicht A&quot;)_ | T | T | F | F |
+| 13 | Implikation &nbsp; _(&quot;aus A folgt B&quot;)_ | T | T | F | T |
+| 14 | negierte Konjunktion &nbsp; _(&quot;nicht (gleichzeitig) A und B&quot;)_ | T | T | T | F |
+| 15 | _(die Gesamtaussage ist)_ immer wahr | T | T | T | T |

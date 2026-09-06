@@ -65,6 +65,7 @@ tags:
 - gnädig / der Gnädige
 - gut / Guter **GOTT**
 - H&ouml;chster _(El Elyon)_
+- HaShem _("der Name", aus Respekt)_
 - heilig / der Heilige
 - Heiliger Geist
 - himmlisch
