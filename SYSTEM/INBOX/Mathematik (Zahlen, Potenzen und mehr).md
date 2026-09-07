@@ -286,21 +286,51 @@ tags:
 | v<sub>3</sub> / v<sub>&ast;&ast;&ast;</sub> | v<sub>3</sub> &nbsp; _(alternativ: c oder z)_ |
 
 # Boolsche Verknüpfungen _(&star; &equals; Operation / F &equals; &quot;false&quot; / T &equals; &quot;true&quot;)_:
-| ID | NAME | F &star; F | F &star; T | T &star; F | T &star; T |
-|:-:|:-:|:-:|:-:|:-:|:-:|
-| 00 | _(die Gesamtaussage ist)_ immer falsch | F | F | F | F |
-| 01 | Konjunktion &nbsp; _(&quot;A und (auch) B&quot;)_ | F | F | F | T |
-| 02 | negierte Implikation &nbsp; _(&quot;A aber nicht B&quot;)_ | F | F | T | F |
-| 03 | _(es gilt immer A)_ | F | F | T | T |
-| 04 | negierte, umgekehrte Implikation &nbsp; _(&quot;B aber nicht A&quot;)_ | F | T | F | F |
-| 05 | _(es gilt immer B)_ | F | T | F | T |
-| 06 | (exklusive) Disjunktion &nbsp; _(&quot;entweder A oder B&quot;)_ | F | T | T | F |
-| 07 | (inklusive) Disjunktion &nbsp; _(&quot;A oder (auch) B&quot;)_ | F | T | T | T |
-| 08 | negierte Disjunktion &nbsp; _(&quot;weder A noch B&quot;)_ | T | F | F | F |
-| 09 | &Auml;quivalenz &nbsp; _(&quot;A ist gleichwertig mit B&quot;)_ | T | F | F | T |
-| 10 | _(es gilt immmer &quot;nicht B&quot;)_ | T | F | T | F |
-| 11 | umgekehrte Implikation &nbsp; _(&quot;aus B folgt A&quot;)_ | T | F | T | T |
-| 12 | _(es gilt immmer &quot;nicht A&quot;)_ | T | T | F | F |
-| 13 | Implikation &nbsp; _(&quot;aus A folgt B&quot;)_ | T | T | F | T |
-| 14 | negierte Konjunktion &nbsp; _(&quot;nicht (gleichzeitig) A und B&quot;)_ | T | T | T | F |
-| 15 | _(die Gesamtaussage ist)_ immer wahr | T | T | T | T |
+| ID | FORMEL(N) | BESCHREIBUNG | F &star; F | F &star; T | T &star; F | T &star; T |
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+| 00 | `FALSE`<br>`NOT TRUE` | _(die Gesamtaussage ist)_ immer falsch | F | F | F | F |
+| 01 | `A AND B`<br>`B AND A` | Konjunktion &nbsp; _(&quot;A und (auch) B&quot;)_ | F | F | F | T |
+| 02 | `A NIMP B`<br>`A NIMPL B`<br>`NOT((NOT A) OR B)`<br>`NOT(A IMP B)`<br>`NOT(A IMPL B)`<br>`NOT(B OR (NOT A))` | negierte Implikation<br>_(&quot;A aber/und nicht B&quot;)_ | F | F | T | F |
+| 03 | `A`<br>`NOT(NOT A)` | _(es gilt immer)_ die erste Aussage | F | F | T | T |
+| 04 | `(NOT A) AND B`<br>`B AND (NOT A)`<br>`NOT((NOT B) OR A)`<br>`NOT(A OR (NOT B))`<br>`NOT(B IMP A)`<br>`NOT(B IMPL A)` | negierte, umgekehrte Implikation<br>_(&quot;B aber/und nicht A&quot;)_ | F | T | F | F |
+| 05 | `B`<br>`NOT(NOT B)` | _(es gilt immer)_ die zweite Aussage | F | T | F | T |
+| 06 | `(NOT A) EOR (NOT B)`<br>`(NOT A) EQU B`<br>`(NOT A) EQV B`<br>`(NOT A) XOR (NOT B)`<br>`(NOT B) EOR (NOT A)`<br>`(NOT B) EQU A`<br>`(NOT B) EQV A`<br>`(NOT B) XOR (NOT A)`<br>`A EOR B`<br>`A EQU (NOT B)`<br>`A EQV (NOT B)`<br>`A NEQ B`<br>`A NEQU B`<br>`A NEQV B`<br>`A XOR B`<br>`B EOR A`<br>`B EQU (NOT A)`<br>`B EQV (NOT A)`<br>`B NEQ A`<br>`B NEQU A`<br>`B NEQV A`<br>`B XOR A`<br>`NOT(A EQU B)`<br>`NOT(A EQV B)`<br>`NOT(B EQU A)`<br>`NOT(B EQV A)` | (exklusive) Disjunktion<br>_(&quot;entweder A oder B&quot;)_ | F | T | T | F |
+| 07 | `A OR B`<br>`B OR A`<br>`NOT((NOT A) AND (NOT B))`<br>`NOT((NOT B) AND (NOT A))` | (inklusive) Disjunktion<br>_(&quot;A oder (auch) B&quot;)_ | F | T | T | T |
+| 08 | `(NOT A) AND (NOT B)`<br>`(NOT B) AND (NOT A)`<br>`A NOR B`<br>`B NOR A`<br>`NOT(A OR B)`<br>`NOT(B OR A)` | negierte Disjunktion<br>_(&quot;weder A noch B&quot;)_ | T | F | F | F |
+| 09 | `(NOT A) EOR B`<br>`(NOT A) EQU (NOT B)`<br>`(NOT A) EQV (NOT B)`<br>`(NOT A) XOR B`<br>`(NOT B) EOR A`<br>`(NOT B) EQU (NOT A)`<br>`(NOT B) EQV (NOT A)`<br>`(NOT B) XOR A`<br>`A ENOR B`<br>`A EOR (NOT B)`<br>`A EQU B`<br>`A EQV B`<br>`A NEOR B`<br>`A NXOR B`<br>`A XNOR B`<br>`A XOR (NOT B)`<br>`B ENOR A`<br>`B EQU A`<br>`B EQV A`<br>`B NEOR A`<br>`B NXOR A`<br>`B XNOR A`<br>`B XOR (NOT A)`<br>`NOT(A EOR B)`<br>`NOT(A XOR B)`<br>`NOT(B EOR A)`<br>`NOT(B XOR A)` | &Auml;quivalenz<br>_(&quot;A ist gleichwertig mit B&quot;)_ | T | F | F | T |
+| 10 | `NOT B`<br>`NOT(NOT(NOT B))` | _(es gilt immer)_ das Gegenteil der zweiten Aussage | T | F | T | F |
+| 11 | `(NOT B) OR A`<br>`A OR (NOT B)`<br>`B IMP A`<br>`B IMPL A` | umgekehrte Implikation<br>_(&quot;A folgt aus B&quot;)_ | T | F | T | T |
+| 12 | `NOT A`<br>`NOT(NOT(NOT A))` | _(es gilt immer)_ das Gegenteil der ersten Aussage | T | T | F | F |
+| 13 | `(NOT A) OR B`<br>`A IMP B`<br>`A IMPL B`<br>`B OR (NOT A)` | Implikation<br>_(&quot;aus A folgt B&quot;)_ | T | T | F | T |
+| 14 | `NOT(A AND B)`<br>`NOT(B AND A)`<br>`A NAND B`<br>`B NAND A` | negierte Konjunktion<br>_(&quot;nicht (gleichzeitig) A und B&quot;)_ | T | T | T | F |
+| 15 | `NOT FALSE`<br>`TRUE` | _(die Gesamtaussage ist)_ immer wahr | T | T | T | T |
+
+
+
+
+| 02 | ? | negierte Implikation<br>_(&quot;A aber/und nicht B&quot;)_ | F | F | T | F |
+| 04 | `(NOT A) AND B`<br>`B AND (NOT A)`<br>`NOT(B IMP A)`<br>`NOT(B IMPL A)`  | negierte, umgekehrte Implikation<br>_(&quot;B aber/und nicht A&quot;)_ | F | T | F | F |
+| 07 | `A OR B`<br>`B OR A` | (inklusive) Disjunktion<br>_(&quot;A oder (auch) B&quot;)_ | F | T | T | T |
+
+`(NOT A) IMP (NOT B)`<br>`(NOT A) IMPL (NOT B)`<br>`(NOT A) OR B`<br>`A IMP B`<br>`A IMPL B`<br>`B OR (NOT A)`
+ `(NOT B) AND A`<br>`A AND (NOT B)`<br>`NOT(A IMP B)`<br>`NOT(A IMPL B)`
+`A IMP (NOT B)`<br>
+`A IMPL (NOT B)`<br>
+`(NOT A) IMP B`<br>
+`(NOT A) IMPL B`<br>
+`(NOT A) OR (NOT B)`<br>
+`(NOT B) OR (NOT A)`<br>
+`A NIMP B`<br>
+`A NIMPL B`<br>
+`NOT(A AND B)`<br>
+`NOT(B AND A)`
+
+
+for a = 0 to 1
+    for b = 0 to 1
+        c = (not b) or a
+        print using "# ! # = #"; a, "+", b, (c and 1)
+    next
+next
+
+
