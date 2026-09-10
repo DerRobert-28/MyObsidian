@@ -86,13 +86,16 @@ tags:
 - 29 = Neunundzwanzig
 
 # Zehnerpotenzen
-- 1<sup>0</sup> = Eins <i>(1)</i>
-- 1<sup>1</sup> = Zehn <i>(10)</i>
-- 1<sup>2</sup> = Hundert <i>(100)</i>
-- 1<sup>3</sup> = Tausend <i>(1.000)</i>
-- 1<sup>4</sup> = Zehntausend <i>(10.000)</i>
-- 1<sup>5</sup> = Hunderttausend <i>(100.000)</i>
-- 1<sup>6</sup> = Million <i>(1.000.000)</i>
+- 10<sup>0</sup> = Eins <i>(1)</i>
+- 10<sup>1</sup> = Zehn <i>(10)</i>
+- 10<sup>2</sup> = Hundert <i>(100)</i>
+- 10<sup>3</sup> = Tausend <i>(1.000)</i>
+- 10<sup>4</sup> = <i>(eine)</i> Myriade / Zehntausend <i>(10.000)</i>
+	- <i>(Eine)</i> Myriade steht &uuml;blicherweise nur im Singular f&uuml;r 10.000.
+	- Im Plural hei&szlig;t <i>Myriaden</i> eine sehr gro&szlig;e, unz&auml;hlbare Menge.
+- 10<sup>5</sup> = Hunderttausend <i>(100.000)</i>
+- 10<sup>6</sup> = Million <i>(1.000.000)</i><br>
+- 10<sup>8</sup> = <i>(eine)</i> Myriade Myriaden <i>(gem&auml;&szlig; [Archimedes](https://de.wikipedia.org/wiki/Zahlennamen#Myriade_und_Myriaden))</i>
 
 # Zahlen ab 1 Million <i>(kurze Skala)</i>
 - 10<sup>6</sup> = Million <i>(1.000.000)</i>
@@ -101,15 +104,36 @@ tags:
 - usw. &rarr; Zahl <i>-ion</i> entspricht Name (n) = 1.000<sup>(n &minus; 1)</sup> &times; 1.000.000 = 10<sup>3(n &minus; 1)</sup> &times; 10<sup>6</sup>  = 10<sup>(3n &plus; 3)</sup>
 
 # Zahlen ab 1 Million <i>(lange Skala)</i>
-- 10<sup>6</sup> = Million <i>(1.000.000)</i>
-- 10<sup>9</sup> = Milliarde <i>(1.000.000.000)</i>
-- 10<sup>12</sup> = Billion <i>(1.000.000.000.000)</i>
-- 10<sup>15</sup> = Billiarde <i>(1.000.000.000.000.000)</i>
-- 10<sup>18</sup> = Trillion <i>(1.000.000.000.000.000.000)</i>
-- 10<sup>21</sup> = Trilliarde <i>(1.000.000.000.000.000.000.000)</i>
+- siehe auch: [Zahlennamen (Wikipedia)](https://de.wikipedia.org/wiki/Zahlennamen#Nomenklatur_f%C3%BCr_Zahlen_ab_1.000.000)
+- 10<sup>6</sup> = (10<sup>6</sup>)<sup>1</sup> = Million <i>(1.000.000)</i>
+- 10<sup>9</sup> = 1000 &times; (10<sup>6</sup>)<sup>1</sup> = Milliarde <i>(1.000.000.000)</i>
+- 10<sup>12</sup> = (10<sup>6</sup>)<sup>2</sup> = Billion <i>(1.000.000.000.000)</i>
+- 10<sup>15</sup> = 1000 &times; (10<sup>6</sup>)<sup>2</sup> = Billiarde <i>(1.000.000.000.000.000)</i>
+- 10<sup>18</sup> = (10<sup>6</sup>)<sup>3</sup> = Trillion <i>(1.000.000.000.000.000.000)</i>
+- 10<sup>21</sup> = 1000 &times; (10<sup>6</sup>)<sup>3</sup> = Trilliarde <i>(1.000.000.000.000.000.000.000)</i>
+- 10<sup>2026</sup> = 10.000 &times; (10<sup>6</sup>)<sup>337</sup> = 10 Septentrigintatrezentilliarden
 - usw.
 &rarr; Zahl <i>-ion</i> entspricht Name (n) = 1.000.000<sup>n</sup> = 10<sup>6n</sup>
 &rarr; Zahl <i>-iarde</i> entspricht Name (n) = 1.000 &times; 1.000.000<sup>n</sup> = 10<sup>(6n &plus; 3)</sup>
+
+# noch gr&ouml;&szlig;ere Zahlen ab 1 Million <i>(lange Skala)</i>
+- 10<sup>6000</sup> - 1 = <i>(gr&ouml;&szlig;enordnungstechnisch)</i> 10<sup>5999</sup> = 10<sup>5</sup> &times; 10<sup>5994</sup> = 10<sup>2+3</sup> &times; (10<sup>6</sup>)<sup>999</sup> = 100 Novenonagintanongentilliarden
+	- Das ist die h&ouml;chste Zahl, die sich mit einem klassischen Zahlennamen benennen l&auml;sst.
+	- Streng genommen sind das &uuml;ber 999 Novenonagintanongentilliarden und ist genau eins weniger als eine Millinillion.
+- 10<sup>6000</sup> = Millinillion; Schema: <b>X</b><i>illi</i><b>Y</b><i>illi</i><b>Z</b><i>illi</i>-on/-arde
+	- Steht für eine Millionenpotenz (10<sup>6</sup>).
+	- <b>X</b> mal eine Million
+	- <b>Y</b> mal Eintausend
+	- <b>Z</b> mal Eins
+	- Als Platzhalter für den Faktor 0 wird <i>"nilli"</i> verwendet.
+- 10<sup>6.000</sup> = 10<sup>6&times;1000</sup> = (10<sup>6</sup>)<sup>1000</sup> = eine Million hoch (1xTausend + 0xEins) = eine Millinillion
+- 10<sup>6.003</sup> = 1000 &times; 10<sup>6&times;1000</sup> = 1000 &times; (10<sup>6</sup>)<sup>1000</sup> = tausend mal eine Million hoch (1xTausend + 0xEins) = eine Millinilliarde
+- 10<sup>6.006</sup> = 10<sup>6&times;1000</sup> = (10<sup>6</sup>)<sup>1001</sup> = eine Million hoch (1xTausend + 1xEins) = eine Millimillion
+- 10<sup>12.156</sup> = 10<sup>6&times;2026</sup> = (10<sup>6</sup>)<sup>2026</sup> = eine Million hoch (2xTausend + 26xEins) = eine Billise(x)vigintillion
+- 10<sup>12.159</sup> = 1000 &times; 10<sup>6&times;2026</sup> = 1000 &times; (10<sup>6</sup>)<sup>2026</sup> = tausend mal eine Million hoch (2xTausend + 26xEins) = eine Billise(x)vigintilliarde
+- 10<sup>6.000.000</sup> = 10<sup>6&times;1.000.000</sup> = (10<sup>6</sup>)<sup>1.000.000</sup> = eine Million hoch (1xMillion + 0xTausend + 0xEins) = eine Millinillinillion
+- 10<sup>6.000.003</sup> = 1000 &times; 10<sup>6&times;1.000.000</sup> = 1000 &times; (10<sup>6</sup>)<sup>1.000.000</sup> = tausend mal eine Million hoch (1xMillion + 0xTausend + 0xEins) = eine Millinillinilliarde
+- 10<sup>6.000.006</sup> = 10<sup>6&times;1.000.001</sup> = (10<sup>6</sup>)<sup>1.000.001</sup> = tausend mal eine Million hoch (1xMillion + 0xTausend + 1xEins) = eine Millinillimillion
 
 # weitere (besondere/gro&szlig;e) Zahlen
 - 10<sup>99</sup> = 1 Sedezilliarde
@@ -285,7 +309,7 @@ tags:
 | v<sub>2</sub> / v<sub>&ast;&ast;</sub> | v<sub>2</sub> &nbsp; _(alternativ: b oder y)_ |
 | v<sub>3</sub> / v<sub>&ast;&ast;&ast;</sub> | v<sub>3</sub> &nbsp; _(alternativ: c oder z)_ |
 
-# Boolsche Verknüpfungen _(&star; &equals; Operation / F &equals; &quot;false&quot; / T &equals; &quot;true&quot;)_:
+# Boolsche Verknüpfungen _(ohne Anspruch auf Vollst&auml;ndigkeit; &star; &equals; Operation / F &equals; &quot;false&quot; / T &equals; &quot;true&quot;)_:
 | ID | FORMEL(N) | BESCHREIBUNG | F &star; F | F &star; T | T &star; F | T &star; T |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 | 00 | `FALSE`<br>`NOT TRUE` | _(die Gesamtaussage ist)_ immer falsch | F | F | F | F |
@@ -307,7 +331,7 @@ tags:
 
 
 
-
+<!-- 
 | 02 | ? | negierte Implikation<br>_(&quot;A aber/und nicht B&quot;)_ | F | F | T | F |
 | 04 | `(NOT A) AND B`<br>`B AND (NOT A)`<br>`NOT(B IMP A)`<br>`NOT(B IMPL A)`  | negierte, umgekehrte Implikation<br>_(&quot;B aber/und nicht A&quot;)_ | F | T | F | F |
 | 07 | `A OR B`<br>`B OR A` | (inklusive) Disjunktion<br>_(&quot;A oder (auch) B&quot;)_ | F | T | T | T |
@@ -333,4 +357,4 @@ for a = 0 to 1
     next
 next
 
-
+ -->
