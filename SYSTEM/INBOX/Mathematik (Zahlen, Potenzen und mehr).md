@@ -136,6 +136,7 @@ tags:
 - 10<sup>6.000.006</sup> = 10<sup>6&times;1.000.001</sup> = (10<sup>6</sup>)<sup>1.000.001</sup> = tausend mal eine Million hoch (1xMillion + 0xTausend + 1xEins) = eine Millinillimillion
 
 # weitere (besondere/gro&szlig;e) Zahlen
+- 10<sup>96</sup> = 1 Sedezillion
 - 10<sup>99</sup> = 1 Sedezilliarde
 - 10<sup>100</sup> = 1 Googol / 1 Hundertplex (10 Sedezilliarden)
 - 10<sup>Googol</sup> = 1 Googolplex / 1 Googolsimplex (= 10<sup>10<sup>100</sup></sup>)
@@ -227,7 +228,7 @@ tags:
 | _01_ / _1_ | 0 | _(die)_ Zahl Null |
 | _02_ / _2_ | ( | &ouml;ffnende Klammer &nbsp; _("Klammer auf")_ |
 | _03_ / _3_ | ) | schlie&szlig;ende Klammer &nbsp; _("Klammer zu")_ |
-| _04_ / _4_ | _f_ | _(bin&auml;re)_ Operation &nbsp; _(Hyper-Operator)_ |
+| _04_ / _4_ | _f_ | Funktion / _(bin&auml;re)_ Operation &nbsp; _(Hyper-Operator)_ |
 | _05_ / _5_ | <sub>&ast;</sub> | Index &nbsp; _(tiefgestellter Stern)_ |
 | _06_ / _6_ | _v_ | Variable &nbsp; _(statt üblicherweise a, b, c oder x, y, z)_ |
 | _07_ / _7_ | &not; | Negation &nbsp; _("nicht")_ |
@@ -268,11 +269,15 @@ tags:
 | (&not;&psi;[_n_]) &DoubleRightArrow; &phi;[_n_] | _(inklusive)_ Disjunktion: A &or; B &nbsp; _("oder (auch)" / OR)_ |
 | (&psi;[_n_] &DoubleRightArrow; &phi;[_n_]) &DoubleRightArrow; &not;(&phi;[_n_] &DoubleRightArrow; &psi;[_n_]) | _(exklusive)_ Disjunktion: A &oplus; B &nbsp; _("entweder ... oder" / EOR / XOR)_ |
 | &exist; &equals; &not;&forall; | &exist;x: _P_(x) &hArr; &not;(&forall;x: &not;_P_(x)) |
-| &exist;x: &not;((x<sup>2</sup> &equals; 2) &DoubleRightArrow; (x &le; 0)) | _(es existiert die Zahl)_ &radic;2 |
-| &exist;x: 2x &equals; 1 | _(es existiert die Zahl)_ &half; |
-| &exist;x: x<sup>2</sup> &equals; 2 | _(es existiert die Zahl)_ &plusmn;&radic;2 |
+| &exist;x: &not;((x<sup>2</sup> &equals; 2) &DoubleRightArrow; (x &le; 0)) | _(es existiert die Zahl)_ $\sqrt{2}$ |
+| &exist;x: 2x &equals; 1 | _(es existiert die Zahl)_ $\frac{1}{2}$ |
+| &exist;x: x<sup>2</sup> &equals; 2 | _(es existiert die Zahl)_ &plusmn;$\sqrt{2}$ |
 | &exist;x: x<sup>2</sup>&plus;1 &equals; 0 | _(es existiert die Zahl)_ &plusmn;_i_ |
 | &forall; &equals; &not;&exist; | &forall;x: _P_(x) &hArr; &not;(&exist;x: &not;_P_(x)) |
+| &forall;<i>v</i><sub>&ast;</sub> 0 &le; <i>v</i><sub>&ast;</sub> | x &isin; $\mathbb{R}^{+}_{0}$ |
+| &forall;<i>v</i><sub>&ast;</sub>(<i>v</i><sub>&ast;</sub> &le; 0) | x &isin; $\mathbb{R}^{-}_{0}$ |
+| &forall;<i>v</i><sub>&ast;</sub>&not;(<i>v</i><sub>&ast;</sub> &le; 0) | x &isin; $\mathbb{R}^{+}$ |
+| &forall;<i>v</i><sub>&ast;</sub>&not;(0 &le; <i>v</i><sub>&ast;</sub>) | x &isin; $\mathbb{R}^{-}$ |
 | &not; _[...]_ &equals; | &ne; / &lt;&gt; &nbsp; _("nicht gleich")_|
 | &not; _[...]_ &le; | &gt; &nbsp; _("gr&ouml;&szlig;er als")_ |
 | &not;((&not;&psi;[_n_]) &DoubleRightArrow; &phi;[_n_]) | negierte Disjunktion: A &or; B &nbsp; _("weder ... noch" / NOR)_ |
@@ -281,13 +286,13 @@ tags:
 | &not;(&psi;[_n_] &DoubleRightArrow; &psi;[_n_]) / &not(_n_ &equals; _n_) / &not(0 &equals; 0) / 0 &equals; 0&apos; | eine _(beliebige/immer)_ falsche Aussage &nbsp; _("falsch" / FALSE)_ |
 | &not;&exist; &equals; &forall; | &not;(&exist;x: _P_(x)) &hArr; &forall;x: &not;_P_(x) |
 | &not;&forall; &equals; &exist; | &not;(&forall;x: _P_(x)) &hArr; &exist;x: &not;_P_(x) |
-| &not;&forall;_v_<sub>&ast;</sub> (_v_<sub>&ast;</sub> _f_<sub>&ast;&ast;&ast;</sub> 0&apos;&apos; &equals; 0&apos;&apos;) &DoubleRightArrow; (_v_<sub>&ast;</sub> &le; 0) | &exist;x: &not;((x<sup>2</sup> &equals; 2) &DoubleRightArrow; (x &le; 0)) &nbsp; _("es existiert die Zahl &radic;2")_ |
+| &not;&forall;_v_<sub>&ast;</sub> (_v_<sub>&ast;</sub> _f_<sub>&ast;&ast;&ast;</sub> 0&apos;&apos; &equals; 0&apos;&apos;) &DoubleRightArrow; (_v_<sub>&ast;</sub> &le; 0) | &exist;x: &not;((x<sup>2</sup> &equals; 2) &DoubleRightArrow; (x &le; 0)) &nbsp; _("es existiert die Zahl $\sqrt{2}$")_ |
 | &not;&forall;_v_<sub>&ast;</sub> &not;(_v_<sub>&ast;</sub> _f_<sub>&ast;&ast;&ast;</sub> 0&apos;&apos; _f_<sub>&ast;</sub> 0&apos; &equals; 0) | &exist;x: x<sup>2</sup>&plus;1 &equals; 0 &nbsp; _("es existiert die Zahl &plusmn;i")_ |
-| &not;&forall;_v_<sub>&ast;</sub> &not;(_v_<sub>&ast;</sub> _f_<sub>&ast;&ast;&ast;</sub> 0&apos;&apos; &equals; 0&apos;&apos;) | &exist;x: x<sup>2</sup> &equals; 2 &nbsp; _("es existiert die Zahl &plusmn;&radic;2")_ |
-| &not;&forall;_v_<sub>&ast;</sub> &not;(0&apos;&apos; _f_<sub>&ast;&ast;</sub> _v_<sub>&ast;</sub> &equals; 0&apos;) | &exist;x: 2x &equals; 1 &nbsp; _("es existiert die Zahl &half;")_ |
+| &not;&forall;_v_<sub>&ast;</sub> &not;(_v_<sub>&ast;</sub> _f_<sub>&ast;&ast;&ast;</sub> 0&apos;&apos; &equals; 0&apos;&apos;) | &exist;x: x<sup>2</sup> &equals; 2 &nbsp; _("es existiert die Zahl &plusmn;$\sqrt{2}$")_ |
+| &not;&forall;_v_<sub>&ast;</sub> &not;(0&apos;&apos; _f_<sub>&ast;&ast;</sub> _v_<sub>&ast;</sub> &equals; 0&apos;) | &exist;x: 2x &equals; 1 &nbsp; _("es existiert die Zahl $\frac{1}{2}$")_ |
 | &not;&psi;[_n_] | Negation: &not;A / &sim;A &nbsp; _("nicht" / NOT)_ |
-| &num;(&exist;x: 2x &equals; 1) | _(die Zahl)_ &half; &nbsp; _(als Alternativbedeutung zur Kardinalität)_|
-| &num;(&exist;x: x<sup>2</sup> &equals; 2) | _(die Zahl)_ &plusmn;&radic;2 &nbsp; _(als Alternativbedeutung zur Kardinalität)_|
+| &num;(&exist;x: 2x &equals; 1) | _(die Zahl)_ $\frac{1}{2}$ &nbsp; _(als Alternativbedeutung zur Kardinalität)_|
+| &num;(&exist;x: x<sup>2</sup> &equals; 2) | _(die Zahl)_ &plusmn;$\sqrt{2}$ &nbsp; _(als Alternativbedeutung zur Kardinalität)_|
 | &num;(&exist;x: x<sup>2</sup>&plus;1 &equals; 0) | _(die Zahl)_ &plusmn;_i_ &nbsp; _(als Alternativbedeutung zur Kardinalität)_|
 | &phi; / &psi; | Pr&auml;dikat &nbsp; _(generell mit griech. Buchstaben)_ |
 | &phi; = (_v_<sub>&ast;</sub>) &le; 0&apos;&apos;&apos; <br> &phi;[0&apos;&apos;] <br> &ulcorner;&phi;&urcorner; | Pr&auml;dikat f&uuml;r eine Zahl, die kleiner oder gleich 3 ist <br> _(wahre)_ Aussage: _"Die Zahl 2 ist kleiner oder gleich 3."_ <br> G&ouml;delnummer von &phi; = 2653B1000<sub>13</sub><br>_(erweitert/limitiert: 2653D1000<sub>18/16</sub> / dezimal: 2.033.516.836)_ |
@@ -296,6 +301,8 @@ tags:
 | &psi;[_n_] &DoubleRightArrow; &phi;[_n_] | Implikation: A &DoubleRightArrow; B / A &sup; B &nbsp; _("daraus folgt" / "wenn ... dann" / IMP / IMPL)_ |
 | &psi;[_n_] &DoubleRightArrow; &psi;[_n_] / _n_ &equals; _n_ / 0 &equals; 0 | eine _(beliebige/immer)_ wahre Aussage &nbsp; _("wahr" / TRUE)_ |
 | &ulcorner;&phi;&urcorner; / &ulcorner;&psi;&urcorner; | G&ouml;delnummer des Pr&auml;dikats _(Umwandlung der Symbole als Strings in eine große Zahl)_ |
+| <i>v</i><sub>&ast;&ast;</sub> &equals; <i>v</i><sub>&ast;</sub> <i>f</i><sub>&ast;</sub> 0&apos; | <i>Nachfolger S(a):</i> &nbsp; <i>b</i> &equals; <i>a</i> &plus; 1 |
+| <i>v</i><sub>&ast;</sub> <i>f</i><sub>&ast;</sub> 0&apos; &equals; <i>v</i><sub>&ast;&ast;</sub> | <i>Vorg&auml;nger P(a):</i> &nbsp; <i>a</i> &equals; <i>b</i> &minus; 1 &nbsp; <i>(eigentlich: a &plus; 1 &equals; b)</i>|
 | <sub>1</sub> / <sub>&ast;</sub> | Index 1 |
 | <sub>2</sub> / <sub>&ast;&ast;</sub> | Index 2 |
 | <sub>3</sub> / <sub>&ast;&ast;&ast;</sub> | Index 3 |
