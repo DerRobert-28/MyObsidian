@@ -168,14 +168,18 @@ tags:
 		<li>Wie immer du lebst - lebe, um <b>GOTT</b> damit zu ehren!</li>
 		<li>Wie immer du liebst - liebe, um <b>GOTT</b> damit zu ehren!</li>
 		<li>Wo immer du hingehst - geh dorthin, um <b>GOTT</b> damit zu ehren!</li>
+		<li>
+			&rarr;
+			Wenn du <b>GOTT</b>,
+			den <b>HERRN</b>,
+			ehrst,
+			bringt es dich <b>IHM</b> n&auml;her.
+			<br>
+			Wenn du dich unehrenhaft verh&auml;ltst,
+			bspw. indem du s&uuml;ndigst,
+			entfernt dich das von <b>GOTT</b>.
+		</li>
 	</ul>
-	Wenn du <b>GOTT</b>,
-	den <b>HERRN</b>,
-	ehrst,
-	bringt es dich <b>IHM</b> n&auml;her.
-	Wenn du dich unehrenhaft verh&auml;ltst,
-	bspw. indem du s&uuml;ndigst,
-	entfernt dich das von <b>GOTT</b>.
 </p>
 
 # Being honourable &hellip; &nbsp; <i>(10 Rules)</i>
@@ -1118,7 +1122,7 @@ tags:
 		</li>
 		<li>
 			f&uuml;r mich selbst
-			<i>(ich-Affimationen)</i>:
+			<i>(ich-Affirmationen/-Suggestionen)</i>:
 			<ul>
 				<li>Ich bin bescheiden.</li>
 				<li>Ich bin bewusst.</li>
@@ -1182,6 +1186,36 @@ tags:
 					<i>(innerlich)</i>.
 				</li>
 				<li>Ich werde immer gelassener.</li>
+			</ul>
+		</li>
+		<li>
+			f&uuml;r mich (meine Ehe und meine Gesundheit)
+			<i>(ich-Affirmationen/-Suggestionen)</i>:
+			<ul>
+				<li>
+					Ich bin ein
+					<b>verantwortungsvoller</b>
+					Ehemann.
+				</li>
+				<li>
+					Ich habe eine
+					<b>gesunde</b>
+					Sexualit&auml;t.
+				</li>
+				<li>
+					Ich kann mich
+					<i>(selbst)</i>
+					<b>beherrschen</b>.
+				</li>
+				<li>
+					Ich treffe
+					<b>bewusste</b>
+					Entscheidungen.
+				</li>
+				<li>
+					Sucht ist eine
+					<b>Illusion</b>!
+				</li>
 			</ul>
 		</li>
 	</ol>
@@ -1269,7 +1303,7 @@ tags:
 			Ich darf
 			&quot;nein&quot;
 			sagen.
-			Ich muss
+			Ich muss nicht
 			&quot;ja&quot;
 			sagen,
 			um es jedem Recht zu machen,
