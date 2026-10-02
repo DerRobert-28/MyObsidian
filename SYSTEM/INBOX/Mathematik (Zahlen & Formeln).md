@@ -202,7 +202,7 @@ tags:
 	- usw.
 - H<sub>n</sub> = H<sub>n&minus;1</sub>(a, H<sub>n</sub>(a, b&minus;1))
 - Warum ist H<sub>0</sub>(a, b) = b + 1?
-	<img src="./Mathematik (Zahlen, Potenzen und mehr) [Hyperoperator].png" />
+	<img src="./Mathematik (Zahlen & Formeln) [Hyperoperator].png" />
 
 # Beispiel für ein primitives, formales System:
 | ID | ZEICHEN | STEHT F&Uuml;R |
@@ -336,8 +336,6 @@ tags:
 | 14 | `NOT(A AND B)`<br>`NOT(B AND A)`<br>`A NAND B`<br>`B NAND A` | negierte Konjunktion<br>_(&quot;nicht (gleichzeitig) A und B&quot;)_ | T | T | T | F |
 | 15 | `NOT FALSE`<br>`TRUE` | _(die Gesamtaussage ist)_ immer wahr | T | T | T | T |
 
-
-
 <!-- 
 | 02 | ? | negierte Implikation<br>_(&quot;A aber/und nicht B&quot;)_ | F | F | T | F |
 | 04 | `(NOT A) AND B`<br>`B AND (NOT A)`<br>`NOT(B IMP A)`<br>`NOT(B IMPL A)`  | negierte, umgekehrte Implikation<br>_(&quot;B aber/und nicht A&quot;)_ | F | T | F | F |
@@ -365,3 +363,6 @@ for a = 0 to 1
 next
 
  -->
+
+# Ableitung und Stammfunktion der Exponential-Funktion
+
