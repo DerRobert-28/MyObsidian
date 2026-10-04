@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "SYSTEM/INBOX/Kalender.md",
+                "file": "SYSTEM/INBOX/Browser-Bookmarks.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Kalender"
+              "title": "Browser-Bookmarks"
             }
           }
         ]
@@ -186,8 +186,9 @@
       "bases:Create new base": false
     }
   },
-  "active": "84a3d92834745b8b",
+  "active": "128eff3298f4165b",
   "lastOpenFiles": [
+    "SYSTEM/INBOX/Kalender.md",
     "SYSTEM/INBOX/Browser-Bookmarks.md",
     "SYSTEM/INBOX/Mathematik (Zahlen & Formeln).md",
     "SYSTEM/INBOX/Mathematik (Zahlen & Formeln) [Hyperoperator].png",
@@ -205,7 +206,6 @@
     "SYSTEM/INBOX/5 machtvolle Wörter.md",
     "SYSTEM/INBOX/Tabletten.md",
     "SYSTEM/INBOX/Miete.md",
-    "SYSTEM/INBOX/Kalender.md",
     "SYSTEM/INBOX/KAPUTT.md",
     "SYSTEM/INBOX/Größte, bekannte Primzahl.md",
     "SYSTEM/INBOX/Video.md",
