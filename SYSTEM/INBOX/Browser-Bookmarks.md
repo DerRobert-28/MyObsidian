@@ -231,6 +231,7 @@ tags:
 	> [Jefferson Fisher](https://www.tiktok.com/@justaskjefferson)
 	> [JerrySuperTV](https://www.tiktok.com/@jerry_super)
 	> [Jesse Katches](https://www.tiktok.com/@jessekatches)
+	> [Jesus is Lord](https://www.tiktok.com/@jtoker1)
 	> [Jim Speeches](https://www.tiktok.com/@rohn_jimm)
 	> [JK Stealing The Internet](https://www.tiktok.com/@jkstealingtheinternet)
 	> [Joe Di Nardo](https://www.tiktok.com/@joedinardo.offiziell)
