@@ -179,6 +179,7 @@ tags:
 	> [Creating Wonders](https://www.tiktok.com/@creatingwonders)
 	> [creative explained](https://www.tiktok.com/@creative_explained)
 	> [Croc Theory&#128010;](https://www.tiktok.com/@thecroctheory)
+	> [Curious Cat](https://www.tiktok.com/@curiouscathq1)
 	> [Der Vater](https://www.tiktok.com/@dervateroffiziell)
 	> [Diary Of A CEO Clips](https://www.tiktok.com/@stevenbartlettclip)
 	> [DigitalNoahh](https://www.tiktok.com/@digitalnoahh)
