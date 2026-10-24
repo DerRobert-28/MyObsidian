@@ -184,6 +184,7 @@ tags:
 	> [Diary Of A CEO Clips](https://www.tiktok.com/@stevenbartlettclip)
 	> [DigitalNoahh](https://www.tiktok.com/@digitalnoahh)
 	> [Divine Light](https://www.tiktok.com/@divinelight_store)
+	> [Dr Jerry Sargeant](https://www.tiktok.com/@jerrystarmagic)
 	> [Dr. Eric Berg DC](https://www.tiktok.com/@drbergofficial)
 	> [Dr. Kyle (Psychologist)](https://www.tiktok.com/@drkyleo)
 	> [Dr. Skatz DC](https://www.tiktok.com/@dr.skatz)
