@@ -364,5 +364,32 @@ next
 
  -->
 
+# Conlang/Internet-Meme &quot;Bilutabowase&quot; (oder kurz &quot;Bilu Taba&quot;)
+| ZEICHEN | AUSSPRACHE | MATHEMATIK | STEHT F&Uuml;R |
+|:-:|:-:|:-:|:-:|
+| &plus; | Yu | &and; | &quot;und&quot; |
+| V | Ru | &or; | &quot;oder&quot; |
+| ! | Nu | &not; | &quot;nicht&quot; |
+| &equals; | Su | &equals; | &quot;(ist) gleich&quot; |
+| ( | Bi | ( | &ouml;ffnende Klammer |
+| ) | Bu _(/ Bo)_ | ) | schlie&szlig;ende Klammer |
+| &lambda; | La | &fnof; | (beliebige) Funktion |
+| X | Wo | _x_ | (beliebige) Variable |
+| R | Re | &Sigma; / &Pi; / ! / &hellip; | Wiederholung (bedingt oder feste Anzahl) |
+| ? | Wu | &DoubleLeftArrow; | &quot;(nur) wenn &hellip;&quot; |
+| O | Ta | &dash; | (beliebiges) Objekt |
+| S | Se | M | (beliebige) Menge |
+| C | Ka | &ni; | &quot;enth&auml;lt&quot; (z.B.: SCO) |
+| !C | Nu &hellip; Ka | &notni; | &quot;enth&auml;lt nicht&quot; (z.B.: !SCO) |
+| E | Wa | &isin; | &quot;ist Element von&quot; (z.B.: OES) |
+| !E | Nu &hellip; Wa | &notin; | &quot;ist kein Element von&quot; (z.B.: !OES) |
+| &mid; | Si | &num;M / &mid;M&mid; | Gr&ouml;&szlig;e (einer Menge; z.B. &mid;S{OOO} = 3) |
+| N | Ne | &dash; | n-tes Objekt einer Menge (beginnend bei 1) |
+| A | Lu | &dash; | &quot;(absolut) alles&quot; |
+| M | Ma | &dash; | Planck-Masse (ca. 21,76&mu;g) |
+| Z | Za | &dash; | Elementarladung (ca. 1,60217663&times;10<sup>-19</sup>_C_) |
+| P | Pa | &dash; | Spin / Wirkungsquantum (in _&hbar;_) |
+| L | Lo | &dash; | Position in der Raumzeit (in Plancklänge und Planckzeit;<br>ca. 1,616255&times;10<sup>-35</sup>_m_ und 5,391247&times;10<sup>-44</sup>&nbsp;_s_) |
+
 # Ableitung und Stammfunktion der Exponential-Funktion
 
