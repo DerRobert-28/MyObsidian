@@ -367,29 +367,43 @@ next
 # Conlang/Internet-Meme &quot;Bilutabowase&quot; (oder kurz &quot;Bilu Taba&quot;)
 | ZEICHEN | AUSSPRACHE | MATHEMATIK | STEHT F&Uuml;R |
 |:-:|:-:|:-:|:-:|
-| &plus; | Yu | &and; | &quot;und&quot; |
-| V | Ru | &or; | &quot;oder&quot; |
-| ! | Nu | &not; | &quot;nicht&quot; |
-| &equals; | Su | &equals; | &quot;(ist) gleich&quot; |
-| ( | Bi | ( | &ouml;ffnende Klammer |
-| ) | Bu _(/ Bo)_ | ) | schlie&szlig;ende Klammer |
-| &lambda; | La | &fnof; | (beliebige) Funktion |
-| X | Wo | _x_ | (beliebige) Variable |
-| R | Re | &Sigma; / &Pi; / ! / &hellip; | Wiederholung (bedingt oder feste Anzahl) |
-| ? | Wu | &DoubleLeftArrow; | &quot;(nur) wenn &hellip;&quot; |
-| O | Ta | &dash; | (beliebiges) Objekt |
-| S | Se | M | (beliebige) Menge |
-| C | Ka | &ni; | &quot;enth&auml;lt&quot; (z.B.: SCO) |
-| !C | Nu &hellip; Ka | &notni; | &quot;enth&auml;lt nicht&quot; (z.B.: !SCO) |
-| E | Wa | &isin; | &quot;ist Element von&quot; (z.B.: OES) |
-| !E | Nu &hellip; Wa | &notin; | &quot;ist kein Element von&quot; (z.B.: !OES) |
-| &mid; | Si | &num;M / &mid;M&mid; | Gr&ouml;&szlig;e (einer Menge; z.B. &mid;S{OOO} = 3) |
-| N | Ne | &dash; | n-tes Objekt einer Menge (beginnend bei 1) |
-| A | Lu | &dash; | &quot;(absolut) alles&quot; |
-| M | Ma | &dash; | Planck-Masse (ca. 21,76&mu;g) |
-| Z | Za | &dash; | Elementarladung (ca. 1,60217663&times;10<sup>-19</sup>_C_) |
-| P | Pa | &dash; | Spin / Wirkungsquantum (in _&hbar;_) |
-| L | Lo | &dash; | Position in der Raumzeit (in Plancklänge und Planckzeit;<br>ca. 1,616255&times;10<sup>-35</sup>_m_ und 5,391247&times;10<sup>-44</sup>&nbsp;_s_) |
+| &plus; | yu | &and; | &quot;und&quot; |
+| V | ru | &or; | &quot;oder&quot; |
+| ! | nu | &not; | &quot;nicht&quot; |
+| &equals; | su | &equals; | &quot;(ist) gleich&quot; |
+| ( | bi | ( | &ouml;ffnende Klammer |
+| ) | bu _(/ bo)_ | ) | schlie&szlig;ende Klammer |
+| &lambda; | la | &fnof; | (beliebige) Funktion |
+| X | wo | _x_ | (beliebige) Variable |
+| R | re | &Sigma; / &Pi; / ! / &hellip; | Wiederholung (bedingt oder feste Anzahl) |
+| ? | wu | &DoubleLeftArrow; | &quot;(nur) wenn &hellip;&quot; |
+| O | ta | &dash; | (beliebiges) Objekt |
+| S | se | M | (beliebige) Menge |
+| C | ka | &ni; | &quot;enth&auml;lt&quot; (z.B.: SCO) |
+| E | wa | &isin; | &quot;ist Element von&quot; (z.B.: OES) |
+| &vert; | si | &num;M / &vert;M&vert; | Gr&ouml;&szlig;e (einer Menge; z.B. &vert;S{OOO} = 3) |
+| N | ne | &dash; | n-tes Objekt einer Menge (beginnend bei 1) |
+| A | lu | &forall; | &quot;alles&quot; (auch bedingt) |
+| M | ma | &dash; | Planck-Masse (ca. 21,76&mu;g) |
+| Z | za | &dash; | Elementarladung (ca. 1,60217663&times;10<sup>-19</sup>_C_) |
+| P | pa | &dash; | Spin / Wirkungsquantum (in _&hbar;_) |
+| L | lo | &dash; | Position in der Raumzeit (in Plancklänge und Planckzeit;<br>ca. 1,616255&times;10<sup>-35</sup>_m_ und 5,391247&times;10<sup>-44</sup>&nbsp;_s_) |
+|||||
+| C! | _(s.o.)_ | &notni; | &quot;enth&auml;lt nicht&quot; (z.B.: SC!O) |
+| E! | _(s.o.)_ | &notin; | &quot;ist kein Element von&quot; (z.B.: OE!S) |
+| AO | _(s.o.)_ | &dash; | &quot;_(absolut)_ alles&quot; |
+| SC(AO) | _(s.o.)_ | &dash; | die Menge, die _(absolut)_ alles enth&auml;lt |
+| SC!(AO) | _(s.o.)_ | {} / &Oslash; / &empty; | die Menge, die (absolut) nichts enth&auml;lt _(also die leere Menge)_ |
+| &vert;SC!(AO) | _(s.o.)_ | &vert;{}&vert; / &vert;&Oslash;&vert; | die Gr&ouml;&szlig;e der leeren Menge _(also 0)_ |
+| O(&vert;SC!(AO)) | _(s.o.)_ | 0 | _(die Zahl)_ 0 |
+| SC(O(&vert;SC!(AO))) | _(s.o.)_ | {0} | die Menge, die die Null enth&auml;lt |
+| !SC!(AO) | _(s.o.)_ | &ne; 0 | alles, was ungleich Null ist |
+| !C(!SC!(AO)) | _(s.o.)_ | &bsol; {x: x &ne; 0} | ohne alles, was ungleich Null ist _(also nichts, außer die Null)_ |
+| SC(O(&vert;SC!(AO)))!C(!SC!(AO)) | _(s.o.)_ | {0} | die Menge, die **nur** die Null enth&auml;lt _(und sonst nichts)_ |
+| &vert;SC(O(&vert;SC!(AO)))!C(!SC!(AO)) | _(s.o.)_ | {1} | die Gr&ouml;&szlig;e der Menge, die **nur** die Null enth&auml;lt _(also 1)_ |
+| O(&vert;SC(O(&vert;SC!(AO)))!C(!SC!(AO))) | _(s.o.)_ | 1 | _(die Zahl)_ 1 |
+| &vert;S | _(s.o.)_ | &vert;M&vert; | Gr&ouml;&szlig;e einer Menge _(Kardinalit&auml;t)_ oder Datentyp &quot;Zahl&quot; |
+| O(&vert;S) | _(s.o.)_ | &dash; | eine Zahl |
 
 # Ableitung und Stammfunktion der Exponential-Funktion
 
