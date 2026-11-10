@@ -5,49 +5,49 @@ tags:
 - reference
 - referenz
 ---
-# Das hier geh&ouml;rt alles in die Kategorie/Sparte "Gossipping"/"Jammern"/"Talking Shit":
-- (absichtlich) provokanter oder absurder Online-Content
-- (absichtliches) Erzeugen oder Ausschlachten von Konflikten
-- (absichtliches) Provozieren emotionaler Reaktionen
-- (allgemeines) Klagen &uuml;ber das Leben
-- (alte) Geschichten von vor Jahren wieder ausgraben
-- (dauerhafte) Grundunzufriedenheit
-- (dauerhafte) ironische Negativit&auml;t
-- (dauerhaftes) kritisches Kommentieren kleiner Dinge
-- (dauernd) negative emotionale Aufmerksamkeit ziehen
-- (direktes) Dissen / Dissing
-- (eskalierte) Beschwerden gegen&uuml;ber Servicepersonal
-- (fast) ausschlie&szlig;lich negative Bewertungen
-- (feindselige) Online-Angriffe
-- (gegenseitige) Verst&auml;rkung von Beschwerden
-- (gegenseitiges) &Uuml;berbieten mit Problemen
-- (gegenseitiges) Verst&auml;rken von Zynismus
-- (gemeinsames) Meckern als soziale Bindung
-- (hoch) quengelig &uuml;ber total banale Sachen jammern
-- (indirekte) Online-Beschwerden ohne Namensnennung
-- (indirekte/subtile) Beleidigungen
-- (indirektes) Andeuten von Unzufriedenheit
-- (kleine) gezielte verbale Angriffe
-- (kleine) Probleme dramatisch aufblasen
-- (lockeres) Reden &uuml;ber das Privatleben anderer
-- (meist) belangloses soziales Gerede mit Unterhaltungswert
-- (negative oder peinliche) Infos über jemanden verbreiten, oft mit Schadenfreude
-- (negatives) Hochschaukeln im Gespr&auml;ch
-- (negatives) Kreisen ohne L&ouml;sungsorientierung
-- (negatives) Online-Dauerkommentieren
-- (pauschale) negative Haltung ohne konstruktiven Inhalt
-- (provokantes) &Uuml;berschreiten sozialer Grenzen
-- (provokantes) Herabreden, oft wettbewerbsbezogen
-- (scheinbar) besorgtes Reden, das eigentlich schadet
-- (scheinbar) harmlose Kommentare mit versteckter Spitze
-- (sog.) &quot;Flurfunk&quot;
-- (st&auml;ndig) neue Emp&ouml;rungsthemen suchen
-- (st&auml;ndiges) Fordern emotionaler Best&auml;tigung
-- (st&auml;ndiges) Suchen nach Konflikt und Emotion
-- (stark) selbstmitleidiger Ton
-- (systematische) verbale Herabsetzung
-- (triviale) Beschwerden ohne echte Relevanz
-- (wiederholtes) Darstellen eigener Machtlosigkeit
+# Das hier geh&ouml;rt alles in die Kategorie/Sparte "Gossipping"/"Jammern"/"Schlechte Kommunikation"/""Talking Shit":
+- _(absichtlich)_ provokanter oder absurder Online-Content
+- _(absichtliches)_ Erzeugen oder Ausschlachten von Konflikten
+- _(absichtliches)_ Provozieren emotionaler Reaktionen
+- _(allgemeines)_ Klagen &uuml;ber das Leben
+- _(alte)_ Geschichten von vor Jahren wieder ausgraben
+- _(dauerhafte)_ Grundunzufriedenheit
+- _(dauerhafte)_ ironische Negativit&auml;t
+- _(dauerhaftes)_ kritisches Kommentieren kleiner Dinge
+- _(dauernd)_ negative emotionale Aufmerksamkeit ziehen
+- _(direktes)_ Dissen / Dissing
+- _(eskalierte)_ Beschwerden gegen&uuml;ber Servicepersonal
+- _(fast)_ ausschlie&szlig;lich negative Bewertungen
+- _(feindselige)_ Online-Angriffe
+- _(gegenseitige)_ Verst&auml;rkung von Beschwerden
+- _(gegenseitiges)_ &Uuml;berbieten mit Problemen
+- _(gegenseitiges)_ Verst&auml;rken von Zynismus
+- _(gemeinsames)_ Meckern als soziale Bindung
+- _(hoch)_ quengelig &uuml;ber total banale Sachen jammern
+- _(indirekte)_ Online-Beschwerden ohne Namensnennung
+- _(indirekte/subtile)_ Beleidigungen
+- _(indirektes)_ Andeuten von Unzufriedenheit
+- _(kleine)_ gezielte verbale Angriffe
+- _(kleine)_ Probleme dramatisch aufblasen
+- _(lockeres)_ Reden &uuml;ber das Privatleben anderer
+- _(meist)_ belangloses soziales Gerede mit Unterhaltungswert
+- _(negative oder peinliche)_ Infos über jemanden verbreiten, oft mit Schadenfreude
+- _(negatives)_ Hochschaukeln im Gespr&auml;ch
+- _(negatives)_ Kreisen ohne L&ouml;sungsorientierung
+- _(negatives)_ Online-Dauerkommentieren
+- _(pauschale)_ negative Haltung ohne konstruktiven Inhalt
+- _(provokantes)_ &Uuml;berschreiten sozialer Grenzen
+- _(provokantes)_ Herabreden, oft wettbewerbsbezogen
+- _(scheinbar)_ besorgtes Reden, das eigentlich schadet
+- _(scheinbar)_ harmlose Kommentare mit versteckter Spitze
+- _(sog.)_ &quot;Flurfunk&quot;
+- _(st&auml;ndig)_ neue Emp&ouml;rungsthemen suchen
+- _(st&auml;ndiges)_ Fordern emotionaler Best&auml;tigung
+- _(st&auml;ndiges)_ Suchen nach Konflikt und Emotion
+- _(stark)_ selbstmitleidiger Ton
+- _(systematische)_ verbale Herabsetzung
+- _(triviale)_ Beschwerden ohne echte Relevanz
+- _(wiederholtes)_ Darstellen eigener Machtlosigkeit
 - &ouml;ffentliches Anprangern von Fehlverhalten
 - &quot;Just joking&quot;-Beleidigungen
 - &quot;Spa&szlig;&quot;, der eigentlich aggressiv ist
@@ -64,7 +64,7 @@ tags:
 - aggressiv-negatives Beschweren
 - alles als &quot;Spaß&quot; verpacken &nbsp; _(Roasting-Style)_
 - alles als aussichtslos darstellen
-- alles am System (Gesellschaft/Politik/&hellip;) ist &quot;sch&hellip;e&quot;
+- alles am System _(Gesellschaft/Politik/&hellip;)_ ist &quot;sch&hellip;e&quot;
 - als &uuml;bertrieben oder unreif wahrgenommenes Klagen
 - andere herabsetzen, um Zugeh&ouml;rigkeit zu kontrollieren
 - andere kritisieren zur eigenen Aufwertung
@@ -147,7 +147,8 @@ tags:
 - Frust ablassen ohne zwingenden L&ouml;sungswunsch
 - Frustabbau mit emotionalem Entlastungsziel
 - Gatekeeping-Criticism
-- Ger&uuml;chte (verbreiten)
+- Generalisiserungen bzw. Pauschalisierungen
+- Ger&uuml;chte &nbsp; _(verbreiten)_
 - Ger&uuml;chtek&uuml;che
 - Gerede &uuml;ber andere
 - Gerede zur Kl&auml;rung sozialer Hierarchien
@@ -203,6 +204,7 @@ tags:
 - Konkurrenz-Bashing
 - Kritik ohne ehrliches Interesse
 - L&auml;stern
+- L&uuml;gen &nbsp; _(auch Notl&uuml;gen oder gesellschaftlich/sozial &quot;anerkannte&quot; L&uuml;gen)_
 - Learned-Helplessness(-Talking)
 - Leiden betonen, um Anerkennung zu bekommen
 - leises, konstantes Unzufriedensein
@@ -235,7 +237,7 @@ tags:
 - Nitpicking
 - obsessives Kritisieren von Details
 - Opfer-Whining
-- Opferhaltung (&quot;Das bin/kann/wei&szlig; ich nicht.&quot;)
+- Opferhaltung &nbsp; _(&quot;Das bin/kann/wei&szlig; ich nicht.&quot;)_
 - organisierte Diffamierung.
 - Outrage-Cycling
 - Parasocial-Gossipping
@@ -269,9 +271,9 @@ tags:
 - Roasting
 - Rumour-Baiting
 - Sarcastic-Undermining
-- Sarkasmus (zur Entwertung)
+- Sarkasmus &nbsp; _(zur Entwertung)_
 - Scandal-Talking
-- Schadenfreude (-Gossipping/-Talking)
+- Schadenfreude &nbsp; _(-Gossipping/-Talking)_
 - Schimpfen
 - Schlechtreden
 - schmollendes R&uuml;ckziehen mit implizitem Vorwurf
@@ -330,7 +332,7 @@ tags:
 - unbest&auml;tigte Informationen weitererz&auml;hlen
 - unfair-pers&ouml;nliche Angriffe
 - ungefiltertes Abladen emotionaler Last
-- ungefragt (extrem) private negative Dinge erz&auml;hlen und damit andere belasten
+- ungefragt _(extrem)_ private negative Dinge erz&auml;hlen und damit andere belasten
 - Unzufriedenheit &uuml;ber etwas ausdr&uuml;cken
 - Validation fishing
 - Ventilieren

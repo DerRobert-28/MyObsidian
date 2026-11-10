@@ -1422,6 +1422,7 @@ tags:
 					<i>
 						(Anstandsl&uuml;gen,
 						Besch&ouml;nigungen,
+						Generalisierungen bzw. Pauschalisierungen,
 						gesellschaftlich akzeptierte oder gar erwartete L&uuml;gen,
 						Halbwahrheiten,
 						&quot;kleine&quot; Unwahrheiten,
