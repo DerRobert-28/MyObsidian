@@ -106,6 +106,8 @@ tags:
 	- [N-Ergie AG](https://www.n-ergie.de/privatkunden)
 	- `[N-ERGIE Netz GmbH](https://www.nngksa.de/KSA-CP/)`
 - [Sparkasse Nürnberg](https://www.sparkasse-nuernberg.de/de/home.html?n=true&stref=logo)
+- [GoFundMe (1 Euro)](https://gofund.me/33495f10c)
+- [GoFundMe (Spenden)](https://www.gofundme.com/fundraisers)
 
 ## Games
 - [IGG Games](https://igg-games.com)
