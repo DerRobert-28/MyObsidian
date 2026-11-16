@@ -69,6 +69,7 @@ tags:
 	> [The GRIM Reset Protocol](https://www.grimweapon.com/)
 
 ## Downloads
+- [AlternativeTo](https://alternativeto.net)
 - [X2Download](https://x2download.com/de28)
 - [Y2DOWN.cc](https://y2down.cc/de/)
 - [YT1s.com](https://yt1s.com/en138)
@@ -377,6 +378,7 @@ tags:
 	> [ToO MuCh](https://www.tiktok.com/@usasiwoqlxv)
 	> [trickify01](https://www.tiktok.com/@trickify01)
 	> [Triggerzone(x)](https://www.tiktok.com/@triggerzonex)
+	> [tweaker.fr](https://www.tiktok.com/@tweaker.fr)
 	> [Ulrike kocht auch](https://www.tiktok.com/@ulrike.kocht.auch)
 	> [User8267963720372](https://www.tiktok.com/@user8267963720372)
 	> [Vanessa Ihmann (Poetry)](https://www.tiktok.com/@vanessa.ihmn)
