@@ -365,6 +365,7 @@ tags:
 	> [Stuart Knechtle](https://www.tiktok.com/@stuartknechtle)
 	> [Taco__Talks](https://www.tiktok.com/@taco__talks)
 	> [tavmindset](https://www.tiktok.com/@tavmindset)
+	> [Tech.freak](https://www.tiktok.com/@doktor.tech)
 	> [Tenebrix](https://www.tiktok.com/@tenebrix.mn)
 	> [The GRIM](https://www.tiktok.com/@thegrim.network)
 	> [The Mano Mannings Show](https://www.tiktok.com/@manomannings)
