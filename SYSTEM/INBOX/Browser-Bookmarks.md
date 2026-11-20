@@ -111,7 +111,15 @@ tags:
 - [GoFundMe (Spenden)](https://www.gofundme.com/fundraisers)
 
 ## Games
+- [ApexDrawn](https://apexdrawn.com)
 - [IGG Games](https://igg-games.com)
+- [Need for Speed (Carbon)](https://nfscrb.xyz)
+- [Need for Speed 2 (Special Edition)](https://nfs2se.xyz)
+- [Need for Speed 3 (Hot Pursuit)](https://nfs3.xyz)
+- [Need for Speed 4 (High Stakes)](https://nfs4.xyz)
+- [Need for Speed Underground 2 (Revived)](https://nfsu2.xyz)
+- [Need for Speed Underground](https://nfsu1.xyz)
+- [Need for Speed](https://playclassic.games/games/racing-driving-dos-games-online/play-the-need-for-speed-online/play/)
 - [World of Elder Scrolls](https://www.worldofelderscrolls.de/?go=5drachen)
 - [Yandex Games](https://yandex.com/games/?utm_medium=search&utm_source=google&utm_campaign=en-tier0_games_brand_all_google_search%7C18159028787&utm_content=k50id%7Ckwd-928932490765%7Ccid%7C18159028787%7Caid%7C618388209490%7Cgid%7C137819667782%7Cpos%7C%7Csrc%7Cg_%7Cdvc%7Cc%7Creg%7C9060719%7Crin%7C%7C&k50id=137819667782%7Ckwd-928932490765&utm_term=yandex%20games&gclid=Cj0KCQjwlPWgBhDHARIsAH2xdNd3XixLZKmery_XnQDjiaOwzxCqb4noIuXpMzDSe1kf5oe43IshqUkaAuJ0EALw_wcB)
 - Yu-Gi-Oh!
