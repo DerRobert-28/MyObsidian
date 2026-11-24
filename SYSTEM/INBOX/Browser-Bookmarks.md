@@ -112,6 +112,10 @@ tags:
 
 ## Games
 - [ApexDrawn.com](https://apexdrawn.com)
+- [ClassicGameZone](https://classicgamezone.com/de)
+- [Digger](https://www.futrega.org/digger/)
+- [Final Fantasi VIII (ClassicGameZone)](https://classicgamezone.com/de/games/final-fantasy-viii)
+- [Final Fantasi VIII (RetroOnline)](https://retroonline.net/Windows/Final%20Fantasy%20VIII?setculture=true#)
 - [IGG Games](https://igg-games.com)
 - [Need for Speed (Carbon)](https://nfscrb.xyz)
 - [Need for Speed 2 (Special Edition)](https://nfs2se.xyz)
@@ -119,6 +123,7 @@ tags:
 - [Need for Speed 4 (High Stakes)](https://nfs4.xyz)
 - [Need for Speed Underground 2 (Revived)](https://nfsu2.xyz)
 - [Need for Speed Underground](https://nfsu1.xyz)
+- [PlayOK](https://www.playok.com)
 - [SlowRoads.io](https://slowroads.io/)
 - [The Need for Speed](https://playclassic.games/games/racing-driving-dos-games-online/play-the-need-for-speed-online/play/)
 - [World of Elder Scrolls](https://www.worldofelderscrolls.de/?go=5drachen)
