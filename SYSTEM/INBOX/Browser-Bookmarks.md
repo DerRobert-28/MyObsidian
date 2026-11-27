@@ -246,6 +246,7 @@ tags:
 	> [Haleer](https://www.tiktok.com/@haleer05)
 	> [Hayman](https://www.tiktok.com/@haymanon)
 	> [HAYZEE](https://www.tiktok.com/@hayzea.ai)
+	> [Beast Tech](https://www.tiktok.com/@beasttechx)
 	> [Health Haven](https://www.tiktok.com/@healthhaven724)
 	> [Hidencase](https://www.tiktok.com/@hidencase)
 	> [Hilciaaa](https://www.tiktok.com/@hilciaaa)
