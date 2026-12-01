@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "fb903a32d859885b",
+        "id": "9628bfcfa50aa3fe",
         "type": "tabs",
         "children": [
           {
-            "id": "84a3d92834745b8b",
+            "id": "b89504e515b5d4f7",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -186,8 +186,9 @@
       "bases:Create new base": false
     }
   },
-  "active": "84a3d92834745b8b",
+  "active": "b89504e515b5d4f7",
   "lastOpenFiles": [
+    "SYSTEM/INBOX/Browser-Bookmarks.md",
     "SYSTEM/INBOX/Mathematik (Zahlen & Formeln).md",
     "SYSTEM/INBOX/KAPUTT.md",
     "SYSTEM/INBOX/Kalender.md",
@@ -221,7 +222,6 @@
     "MISCELLANEOUS/LIFESTILE/CHRISTLICH/10 REGELN für ein GUTES Leben.md",
     "SYSTEM/INBOX/irgendwelche unbekannten Zugangsdaten.md",
     "SYSTEM/INBOX/Bewusst sprechen #2.md",
-    "SYSTEM/INBOX/Bewusst sprechen #1.md",
     "SYSTEM/INBOX/Mathematik [Formelsammlung].pdf",
     "SYSTEM/INBOX/Mathematik (Zahlen & Formeln) [Hyperoperator].png",
     "SYSTEM/INBOX/Mathematik (Zahlen, Potenzen und mehr) [Hyperoperator].png",
