@@ -324,6 +324,7 @@ tags:
 	> [Lion Institute](https://www.tiktok.com/@lioninstitute)
 	> [Lion Theory](https://www.tiktok.com/@lion_theory)
 	> [lionfield](https://www.tiktok.com/@lionfieldmusic)
+	> [LogicLoop](https://www.tiktok.com/@thelogicloopp)
 	> [LostHistorie](https://www.tiktok.com/@losthistorie)
 	> [LostPlacesDiscovery](https://www.tiktok.com/@lostplacesdiscovery)
 	> [Lovepets_001](https://www.tiktok.com/@lovepets_001)
