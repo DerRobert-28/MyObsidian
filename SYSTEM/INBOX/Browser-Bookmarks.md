@@ -186,10 +186,7 @@ tags:
 
 ## Online Shopping
 - [Amazon](https://www.amazon.de/)
-- [BoostBoxx](https://www.boostboxx.com/)
-	> [Mein Account](https://www.boostboxx.com/customer/account)
-- [Noblego](https://www.noblego.de/)
-	> [Plasencia Reserva Original Cortez](https://www.noblego.de/plasencia-reserva-original-cortez-zigarren/?utm_source=chatgpt.com)
+- [BoostBoxx (Mein Account)](https://www.boostboxx.com/customer/account)
 - [OTTO](https://www.otto.de/)
 - Wein-Shops
 	> [Antik Wein](https://www.antikwein.de)
