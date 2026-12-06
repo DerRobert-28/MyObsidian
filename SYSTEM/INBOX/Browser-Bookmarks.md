@@ -79,6 +79,9 @@ tags:
 - [Cucumber](https://cucumber.io/)
 - [Functional Programming 1](https://mostly-adequate.gitbook.io/mostly-adequate-guide/)
 - [Functional Programming 2](https://drboolean.gitbooks.io/mostly-adequate-guide-old/content/)
+- Antonis
+	> [Antonis.de](http://www.antonis.de/)
+	> [Antonis](http://www.antonis.de/index.htm)
 - QB64
 	> [QB64 Project (Forum)](https://www.tapatalk.com/groups/qbasic/qb64-project-f585676/)
 	> [QB64 Releases](https://github.com/QB64Team/qb64/releases)
@@ -99,6 +102,7 @@ tags:
 
 ## Essen / Trinken
 - [Asiahappy](https://asiahappy.de/de/)
+- [CHEFKOCH.de](https://www.chefkoch.de)
 
 ## Finanzen / Organisatorisches
 - N-ERGIE AG
@@ -168,6 +172,7 @@ tags:
 - [Jobcenter (Antrag)](https://web.arbeitsagentur.de/sgb2ha/sgb2ha-ui/pd/nachreichen-gesendet/e7c19c07-246e-41f2-8910-f923b1450ff1?id=b97feaec-565a-4bd8-96b8-1ad140c9eefb)
 - [Linked-In (Jobsuche)](https://www.linkedin.com/jobs/)
 - [Linked-In (Profil)](https://www.linkedin.com/in/robert-lang-kirchhoefer)
+
 ## Mobilität
 - [VAG Nürnberg](https://www.vag.de/)
 - [VGN Onlineshop](https://meinabo.vag.de/Login.aspx)
@@ -213,8 +218,6 @@ tags:
 - [Alpha Coders](https://alphacoders.com/)
 - [Andy Weir](http://www.galactanet.com/writing.html)
 - [Animexx](https://www.animexx.de/datenbank-zuviel.phtml)
-- [Antonis.de](http://www.antonis.de/)
-- [Antonis](http://www.antonis.de/index.htm)
 - [Art Class](https://artclass.site/)
 - [ASL Tiddly](file:///H:/Documents/--%20SPRACHEN%20--/SigningTiddly.html)
 - [ASLU](https://lifeprint.com/)
