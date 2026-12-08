@@ -41,13 +41,6 @@ tags:
 - [Turbo AI](https://www.turbo.ai)
 - [Vocal Remover](https://vocalremover.org/de/)
 - [Watermark Remover](https://www.watermarkremover.io/)
-- `[AgentGPT](https://agentgpt.reworkd.ai/de)`
-- `[AI Kitchen](https://labs.google/fx)`
-- `[Arena AI](https://arena.ai)`
-- `[Grok](https://grok.com/imagine/post/240a8bed-bc2b-4876-b935-94b36167199b)`
-- `[Qwen](https://chat.qwen.ai/)`
-- `[Udio](https://www.udio.com/my-creations)`
-- `[Vizzy.io](https://vizzy.io/)`
 
 ## Christlich / Lifestyle / Spirituell
 - [1. Mose 1 - Lutherbibel 2017 (LU17) - die-bibel.de](https://www.die-bibel.de/bibeln/online-bibeln/lesen/LU17/GEN.1/1.-Mose-1)
@@ -110,7 +103,6 @@ tags:
 	- [N-ERGIE (Ableseservice)](https://ablesung.n-ergie-netz.de/)
 	- [N-Ergie (Online-Rechnung)](https://www.n-ergie.de/privatkunden/online-kundenkonto/online-rechnung/!ut/p/z1/nZDBDoIwEES_xS_oslqox1akwdjUqgXci-Fkmih6MH6_Hi0hSNzbJG9mJ8OINYy69hUu7TPcu_b60SdKz6ZcQaIsGFtUS3AbfsAj8l0lElb3ANAIMiuc4GuBWnBGU_wQnQS1RzUH0Bb_8X8nTfOPADQeXzOKXwhQOThutiqTHk22GAdcmvSBgQ0HWsQj_ar5uHnvGwhlkLM3VkxjAg!!/dz/d5/L2dBISEvZ0FBIS9nQSEh/)
 	- [N-Ergie AG](https://www.n-ergie.de/privatkunden)
-	- `[N-ERGIE Netz GmbH](https://www.nngksa.de/KSA-CP/)` 
 - [Sparkasse Nürnberg](https://www.sparkasse-nuernberg.de/de/home.html?n=true&stref=logo)
 - [GoFundMe (1 Euro)](https://gofund.me/33495f10c)
 - [GoFundMe (Spenden)](https://www.gofundme.com/fundraisers)
