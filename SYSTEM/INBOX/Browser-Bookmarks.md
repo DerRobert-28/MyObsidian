@@ -33,21 +33,21 @@ tags:
 # Kategorisch (A-Z)
 
 ## Artificial Intelligence
-- [AgentGPT](https://agentgpt.reworkd.ai/de)
 - [AHA Music (Recognition)](https://www.aha-music.com/identify-songs-music-recognition-online/upload/b1285e9d65c564998cdd9843e8521bc1#upload-div)
-- [AI Kitchen](https://labs.google/fx)
 - [AI Vocal Remover](https://remusic.ai/ai-vocal-remover)
-- [Arena AI](https://arena.ai)
 - [ChatGPT](https://chatgpt.com/)
 - [GeoSpy](https://geospy.ai)
-- [Grok](https://grok.com/imagine/post/240a8bed-bc2b-4876-b935-94b36167199b)
-- [Qwen](https://chat.qwen.ai/)
 - [ThisPersonDoesNotExist](https://this-person-does-not-exist.com/de)
 - [Turbo AI](https://www.turbo.ai)
-- [Udio](https://www.udio.com/my-creations)
-- [Vizzy.io](https://vizzy.io/)
 - [Vocal Remover](https://vocalremover.org/de/)
 - [Watermark Remover](https://www.watermarkremover.io/)
+- `[AgentGPT](https://agentgpt.reworkd.ai/de)`
+- `[AI Kitchen](https://labs.google/fx)`
+- `[Arena AI](https://arena.ai)`
+- `[Grok](https://grok.com/imagine/post/240a8bed-bc2b-4876-b935-94b36167199b)`
+- `[Qwen](https://chat.qwen.ai/)`
+- `[Udio](https://www.udio.com/my-creations)`
+- `[Vizzy.io](https://vizzy.io/)`
 
 ## Christlich / Lifestyle / Spirituell
 - [1. Mose 1 - Lutherbibel 2017 (LU17) - die-bibel.de](https://www.die-bibel.de/bibeln/online-bibeln/lesen/LU17/GEN.1/1.-Mose-1)
