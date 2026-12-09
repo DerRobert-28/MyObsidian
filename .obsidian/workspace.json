@@ -11,14 +11,12 @@
             "id": "b89504e515b5d4f7",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "pdf",
               "state": {
-                "file": "SYSTEM/INBOX/Browser-Bookmarks.md",
-                "mode": "preview",
-                "source": false
+                "file": "SYSTEM/FILES/Grim Execution Sheet.pdf"
               },
-              "icon": "lucide-file",
-              "title": "Browser-Bookmarks"
+              "icon": "lucide-file-text",
+              "title": "Grim Execution Sheet"
             }
           }
         ]
@@ -39,7 +37,10 @@
             "type": "leaf",
             "state": {
               "type": "bookmarks",
-              "state": {},
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
               "icon": "lucide-bookmark",
               "title": "Bookmarks"
             }
@@ -65,7 +66,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "path:\"SYSTEM/FILES/\" ",
                 "matchingCase": true,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -188,6 +189,8 @@
   },
   "active": "b89504e515b5d4f7",
   "lastOpenFiles": [
+    "SYSTEM/INBOX/Browser-Bookmarks.md",
+    "SYSTEM/FILES/Grim Execution Sheet.pdf",
     "SYSTEM/INBOX/Browser-Bookmarks.zip",
     "SYSTEM/INBOX/Browser-Bookmarks/Browser-Bookmarks.zip",
     "SYSTEM/INBOX/Browser-Bookmarks/2026-1208.zip",
@@ -206,7 +209,6 @@
     "MISCELLANEOUS/YOUTUBE/THE GRIM/VIDEOS/52zJ8I-7L8w.md",
     "MISCELLANEOUS/YOUTUBE/THE GRIM/Vocabulary.md",
     "MISCELLANEOUS/YOUTUBE/THE GRIM/GRIM Execution Sheet.pdf",
-    "SYSTEM/INBOX/Browser-Bookmarks.md",
     "SYSTEM/INBOX/Mathematik (Zahlen & Formeln).md",
     "SYSTEM/INBOX/KAPUTT.md",
     "SYSTEM/INBOX/Kalender.md",
@@ -216,8 +218,6 @@
     "MISCELLANEOUS/KOMMUNIKATION/Kommunikation und Respekt.md",
     "MISCELLANEOUS/KOMMUNIKATION/Antworten auf Angriffe und Fragen.md",
     "MISCELLANEOUS/KOMMUNIKATION/Aktiver Wortschatz.md",
-    "MISCELLANEOUS/YOUTUBE/RTL+/VIDEOS/aAuiz08iZFk.mp4",
-    "MISCELLANEOUS/YOUTUBE/MeniThings/VIDEOS/NngXzkgQmdA.mp4",
     "MISCELLANEOUS/YOUTUBE/MeniThings/VIDEOS/NngXzkgQmdA.md",
     "MISCELLANEOUS/YOUTUBE/MeniThings/VIDEOS/h4-KzZe9IpQ.md",
     "MISCELLANEOUS/YOUTUBE/MeniThings/VIDEOS/G2xXu8_2Exo.md",
