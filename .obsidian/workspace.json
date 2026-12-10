@@ -11,12 +11,14 @@
             "id": "b89504e515b5d4f7",
             "type": "leaf",
             "state": {
-              "type": "pdf",
+              "type": "markdown",
               "state": {
-                "file": "SYSTEM/FILES/Grim Execution Sheet.pdf"
+                "file": "SYSTEM/INBOX/Browser-Bookmarks.md",
+                "mode": "preview",
+                "source": false
               },
-              "icon": "lucide-file-text",
-              "title": "Grim Execution Sheet"
+              "icon": "lucide-file",
+              "title": "Browser-Bookmarks"
             }
           }
         ]
@@ -189,10 +191,14 @@
   },
   "active": "b89504e515b5d4f7",
   "lastOpenFiles": [
+    "SYSTEM/INBOX/Das allererste Videospiel.md",
+    "SYSTEM/INBOX/Gesund leben.md",
+    "SYSTEM/INBOX/KAPUTT.md",
+    "SYSTEM/FILES/Grim Execution Sheet.pdf",
+    "SYSTEM/FILES/~$Grim Execution Sheet.xlsx",
     "SYSTEM/FILES/Grim Execution Sheet.xlsx",
     "SYSTEM/FILES/Grim Execution Sheet 1.xlsx",
     "SYSTEM/INBOX/Browser-Bookmarks.md",
-    "SYSTEM/FILES/Grim Execution Sheet.pdf",
     "SYSTEM/INBOX/Browser-Bookmarks.zip",
     "SYSTEM/INBOX/Browser-Bookmarks/Browser-Bookmarks.zip",
     "SYSTEM/INBOX/Browser-Bookmarks/2026-1208.zip",
@@ -205,14 +211,11 @@
     "MISCELLANEOUS/YOUTUBE/THE GRIM/Be honourable!.md",
     "MISCELLANEOUS/YOUTUBE/THE GRIM/VIDEOS/X6ddB1z1SuA.md",
     "MISCELLANEOUS/YOUTUBE/THE GRIM/VIDEOS/Td9tYfG8cpQ.md",
-    "MISCELLANEOUS/YOUTUBE/THE GRIM/VIDEOS/qKXAzllD4ds.mp3",
     "MISCELLANEOUS/YOUTUBE/THE GRIM/VIDEOS/qKXAzllD4ds.md",
     "MISCELLANEOUS/YOUTUBE/THE GRIM/VIDEOS/IKuopdptVuY.md",
     "MISCELLANEOUS/YOUTUBE/THE GRIM/VIDEOS/52zJ8I-7L8w.md",
     "MISCELLANEOUS/YOUTUBE/THE GRIM/Vocabulary.md",
-    "MISCELLANEOUS/YOUTUBE/THE GRIM/GRIM Execution Sheet.pdf",
     "SYSTEM/INBOX/Mathematik (Zahlen & Formeln).md",
-    "SYSTEM/INBOX/KAPUTT.md",
     "SYSTEM/INBOX/Kalender.md",
     "SYSTEM/INBOX/Grundrechte.md",
     "MISCELLANEOUS/KOMMUNIKATION/Sprachen.md",
@@ -224,7 +227,6 @@
     "MISCELLANEOUS/YOUTUBE/MeniThings/VIDEOS/G2xXu8_2Exo.md",
     "MISCELLANEOUS/YOUTUBE/MeniThings/VIDEOS/7TE6frpygVY.md",
     "MISCELLANEOUS/YOUTUBE/Curiosa/VIDEOS/dQLKVAPrtlc.md",
-    "MISCELLANEOUS/TIKTOK/Tenebrix/VIDEOS/1780013490932.md",
     "SYSTEM/INBOX/Mathematik (Zahlen & Formeln) [Hyperoperator].png",
     "SYSTEM/INBOX/Mathematik (Zahlen, Potenzen und mehr) [Hyperoperator].png",
     "MISCELLANEOUS/YOUTUBE/THE GRIM/LOGOS/Be honorable [GRIM].png",
